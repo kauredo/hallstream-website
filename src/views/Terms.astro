@@ -1,0 +1,50 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { t } from "@/i18n";
+import { path, type Lang } from "@/i18n/routes";
+import { google, product } from "@/data/links";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const p = t(lang).terms;
+---
+
+<BaseLayout lang={lang} route="terms" title={`${p.title} | Hallstream`} description={p.description} og={`home-${lang}.png`}>
+  <article>
+    <header class="dk page-top">
+      <div class="wrap">
+        <div class="tt"></div>
+        <h1 class="display page-h1">{p.h1}</h1>
+        <p class="answer">{p.intro}</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="doc">
+        <h2>{p.licenceH2}</h2>
+        <p>{p.licence} <a href={product.license}>{p.licenceLink}</a>.</p>
+
+        <h2>{p.warrantyH2}</h2>
+        <p>{p.warranty}</p>
+
+        <h2>{p.clubH2}</h2>
+        <p>{p.club}</p>
+        <ul>
+          {p.clubList.map((item) => <li>{item}</li>)}
+        </ul>
+
+        <h2 id="youtube">{p.youtubeH2}</h2>
+        <p>{p.youtube} <a href={google.youtubeTerms}>{p.youtubeTerms}</a>.</p>
+        <p>{p.google} <a href={google.privacyPolicy}>{p.googleLink}</a>.</p>
+        <p>{p.ours} <a href={`${path("privacy", lang)}#youtube`}>{p.oursLink}</a>.</p>
+
+        <h2>{p.changesH2}</h2>
+        <p>{p.changes}</p>
+
+        <h2>{p.questionsH2}</h2>
+        <p>{p.questions} <a href={product.issues}>{p.questionsLink}</a>.</p>
+      </div>
+    </div>
+  </article>
+</BaseLayout>
