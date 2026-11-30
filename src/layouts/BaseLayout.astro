@@ -80,6 +80,32 @@ const graph = [
     <meta name="theme-color" content="#1C1A17" />
 
     <link rel="preload" href="/fonts/Archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Every consent type stays denied, so GA sets no cookies and sends
+         cookieless pings only. The privacy page's `ga` paragraph says so;
+         change both together. Loads after the page to keep it off TBT. -->
+    <script is:inline define:vars={{ gaId: import.meta.env.PUBLIC_GA_MEASUREMENT_ID }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied'
+      });
+      if (gaId) {
+        var loadGA = function() {
+          var s = document.createElement('script');
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+          s.async = true;
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', gaId);
+        };
+        if (document.readyState === 'complete') loadGA();
+        else window.addEventListener('load', loadGA);
+      }
+    </script>
     <script type="application/ld+json" set:html={jsonLd({ "@context": "https://schema.org", "@graph": graph })} />
   </head>
   <body>

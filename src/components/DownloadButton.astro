@@ -74,7 +74,11 @@ const c = downloadCopy(dl, s, note);
 <script>
   import { detectPlatform } from "@/utils/platform";
   const os = detectPlatform();
+  const gtag = (window as { gtag?: (...args: unknown[]) => void }).gtag;
   for (const get of document.querySelectorAll<HTMLElement>(".get")) {
+    for (const btn of get.querySelectorAll<HTMLAnchorElement>("[data-os] > .btn")) {
+      btn.addEventListener("click", () => gtag?.("event", "download", { platform: btn.parentElement?.dataset.os }));
+    }
     // Shows one system's button and lists the others under "Also for".
     const show = (want: string) => {
       for (const el of get.querySelectorAll<HTMLElement>("[data-os]")) el.hidden = el.dataset.os !== want;
