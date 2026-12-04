@@ -286,6 +286,13 @@ summary:focus-visible {
   display: inline-block;
   padding: 4px 8px;
 }
+/* Other languages' names in the system face: "Slovenščina" and "Lietuvių" in
+   Archivo would fetch its 84 KB Latin Extended file on every English page, and
+   Archivo has no Greek, so this way all eleven names share one face. */
+.lang a[lang],
+.langmenu__list a[lang] {
+  font-family: system-ui, sans-serif;
+}
 .lang-on {
   display: inline-block;
   transform: skewX(-9deg);
