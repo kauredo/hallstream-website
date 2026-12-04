@@ -37,7 +37,7 @@ const items = langs.map((code) => ({ code, name: t(code).common.lang.name, href:
       <summary>
         <span class="lang-on" aria-hidden="true"><span>{own.short}</span></span>
         <span class="sr-only">{own.label}: {own.name}</span>
-        <svg class="langmenu__chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+        <svg class="langmenu__chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" /></svg>
       </summary>
       <ul class="langmenu__list" aria-label={own.label}>
         {items.map(({ code, name, href }) =>
