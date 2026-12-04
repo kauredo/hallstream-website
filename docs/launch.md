@@ -12,7 +12,7 @@
 - [x] Lighthouse on the live domain, English and Portuguese, phone and desktop: accessibility, best practices and SEO all 100, no failing audit.
 - [x] Phone trace (Slow 4G, 4x CPU, no cache): CLS 0, LCP 2.35 s. The LCP element is the hero frame; it was 3.4 s until the hero got WebP copies (phone crop 134 KB to 78 KB, `scripts/webp.mjs`). Halving the maple texture did not move it.
 - [ ] Baseline the five spot-check prompts in `marketing-aeo.md` once the site is indexed.
-- [ ] Submit `https://hallstream.com/sitemap-index.xml` in Google Search Console and Bing Webmaster Tools (needs the owner's accounts).
+- [x] Sitemap in Google Search Console (submitted 2026-11-28, resubmitted 2026-12-04 through the analytics hub's service account) and IndexNow for Bing (2026-12-04). The hub's Monday IndexNow run picks the site up through `public/11333e70cd5f792b4bc1448d6d453d0b.txt`.
 
 ## After launch
 
