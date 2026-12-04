@@ -1,0 +1,269 @@
+{
+  "common": {
+    "homeLabel": "Hallstream Startseite",
+    "skip": "Zum Inhalt springen",
+    "nav": {
+      "label": "Hauptmenü",
+      "whatItDoes": "Was es kann",
+      "onAir": "Auf Sendung",
+      "runningOrder": "Ablauf",
+      "github": "GitHub"
+    },
+    "lang": {
+      "label": "Sprache",
+      "name": "Deutsch",
+      "short": "DE"
+    },
+    "download": {
+      "button": "Für Windows herunterladen",
+      "follow": "Verfolge die erste Version auf GitHub",
+      "released": "Kostenlos, Open Source. Version {version}, {size}, von GitHub Releases.",
+      "releasedShort": "Kostenlos, Open Source. Version {version}, {size}.",
+      "none": "Kostenlos und Open Source, für Windows, Mac und Linux. Noch keine Version veröffentlicht.",
+      "smartScreen": "Windows meldet vielleicht, dass die App von einem unbekannten Herausgeber stammt. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.",
+      "notWindows": "Hallstream läuft unter Windows. Versionen für macOS und Linux kommen noch.",
+      "windows": "Windows",
+      "other": "Auch für",
+      "later": "Auf Mac oder Linux kommen USB- und Capture-Karten-Kameras später. DroidCam und Handys über VDO.Ninja funktionieren. Die Stramatel Stream Box über Bluetooth ist unter Windows getestet; macOS und Linux sind ungetestet.",
+      "macos": {
+        "button": "Für Mac herunterladen",
+        "label": "Mac (Intel und Apple)",
+        "needs": "Eine App für Macs mit Apple Silicon und Intel, ab macOS 13. Zieh sie in den Ordner „Programme“. Beim ersten Start fragt sie nach Bluetooth-Zugriff."
+      },
+      "linux": {
+        "button": "Für Linux herunterladen",
+        "label": "Linux (64 Bit)",
+        "needs": "Für 64-Bit-PCs. Entpacken und Hallstream starten. Es braucht einen Desktop mit Infobereich und zenity für seine Dialoge."
+      }
+    },
+    "cta": "Streame das nächste Heimspiel.",
+    "og": {
+      "price": "Preis: kostenlos",
+      "platform": "Für Windows",
+      "guide": "Anleitung"
+    },
+    "footer": {
+      "contribute": "Wer mitmachen will, kann bei der Unterstützung für ein weiteres Bedienpult oder eine Sportart helfen, bei einer Übersetzung oder beim Testen in einem echten Spiel.",
+      "contributeLink": "Auf GitHub loslegen",
+      "maker": "Mehr vom Entwickler",
+      "product": "Produkt",
+      "github": "GitHub",
+      "issues": "Problem melden",
+      "releases": "Versionen",
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen",
+      "guides": "Anleitungen",
+      "consoles": "Unterstützte Bedienpulte",
+      "vsSl": "Hallstream vs. SL Live Stream",
+      "cameras": "Streamen mit zwei oder drei Kameras",
+      "language": "Sprache",
+      "licence": "Hallstream ist kostenlos und Open Source, unter AGPL-3.0."
+    }
+  },
+  "home": {
+    "title": "Hallstream: Heimspiele deines Vereins live auf YouTube",
+    "description": "Kostenlose Open-Source-App für Vereine: liest den Spielstand von der Anzeigetafel oder vom Handy, zeigt ihn im YouTube-Livestream und richtet OBS ein.",
+    "h1": "Die Heimspiele deines Vereins, live auf YouTube.",
+    "coverAlt": "Hallstream auf Sendung: die Spielstandsanzeige im Stil Klassisch und eine Bauchbinde für einen Spieler über einem Basketballfeld",
+    "coverCaption": "Auf Sendung im Stil Klassisch: die Spielstandsanzeige und eine Bauchbinde für den Spieler, der gerade gepunktet hat.",
+    "lede": "Eine Person bedient es am PC in der Halle. Es liest den Spielstand vom Bedienpult der Anzeigetafel, zeichnet die Grafik in den Farben deines Vereins und richtet OBS und die YouTube-Übertragung ein. Kein Konto, kein Tracking.",
+    "source": {
+      "h2": "Woher der Spielstand kommt",
+      "intro": "Hallstream liest den Spielstand vom Bedienpult der Halle, wenn es eins gibt. Für alle anderen Fälle gibt es ein Handy am Kampfgericht.",
+      "consoleH3": "Vom Bedienpult der Halle",
+      "console": "Eine Stramatel Stream Box, per Bluetooth gekoppelt. Spielstand, Uhr, Fouls und Auszeiten kommen von selbst. Bedienpulte von Daktronics und Bodet werden per seriellem Kabel angeschlossen, bisher ungetestet.",
+      "consoleLink": "Unterstützte Bedienpulte",
+      "phoneH3": "Von einem Handy am Kampfgericht",
+      "phone": "Quer gehalten, auf der Anschreiber-Seite, für Basketball, Futsal, Handball, Volleyball oder Fußball. Es springt auch ein, wenn das Bedienpult mitten im Spiel ausfällt.",
+      "scorerAlt": "Die Anschreiber-Seite auf einem quer gehaltenen Handy, mit Punkten, Uhr, Fouls und Auszeiten, die Uhr läuft",
+      "scorerCaption": "Die Anschreiber-Seite mit laufender Uhr. Punkte, Fouls und Auszeiten sind jeweils ein Tippen.",
+      "youthAlt": "Ein Jugend-Basketballspiel in einer Sporthalle, ein Trainer mit dem Ball und Eltern auf den Bänken"
+    },
+    "does": {
+      "h2": "Was es kann",
+      "rows": [
+        ["Spielstand", "Liest Spielstand, Uhr, Fouls und Auszeiten über Bluetooth von der Stramatel Stream Box der Halle. Die Spielstandsanzeige folgt der Anzeigetafel."],
+        ["Grafik", "Spielstandsanzeige, Bauchbinden für Spieler und Kommentatoren, Intro, Auszeit, Halbzeit, Endstand, Sponsoren, nächstes Spiel und „Gleich zurück“, in den Farben deines Vereins."],
+        ["YouTube", "Erstellt die Liveübertragung mit Titel und Vorschaubild. Nach dem Spiel setzt es das Video auf „Nicht gelistet“: Es bleibt unter seinem Link erreichbar, erscheint aber nicht auf der Startseite deines Kanals. Du streamst woanders hin? Gib stattdessen RTMP-Server und Schlüssel ein."],
+        ["Panel", "Wechsle die Bildschirme im Browser am Hallen-PC oder mit PIN von jedem Handy im selben Wi-Fi."]
+      ],
+      "more": [
+        ["Sportarten", "Basketball, Futsal, Handball, Volleyball und Fußball, jede mit eigenen Regeln für Spielabschnitte, Sätze, Fouls, Zeitstrafen und Karten. Das Handy deckt alle fünf ab. Am Bedienpult ist nur Basketball getestet."],
+        ["OBS", "OBS Studio, die kostenlose Streaming-App, übernimmt das Encoding. Installiere vorher Version 31 oder neuer. Hallstream richtet es über obs-websocket ein, mit einer Szene pro Kamera und dem Overlay darüber."],
+        ["Kameras", "Bis zu vier. Jede kann DroidCam sein, eine Webcam oder ein Capture-Gerät, eine Quelle, die schon in OBS ist, oder der Browser eines Handys über VDO.Ninja, geöffnet per QR-Code im Panel, ohne App-Installation. VDO.Ninja braucht Internet. Das Panel schaltet die Kamera auf Sendung und meldet, wenn ein Bild fehlt oder eingefroren ist. Während einer Auszeit kann eine Kamera an der Bank das Fenster im Auszeit-Bildschirm füllen."],
+        ["Kader und Spielplan", "Eintippen oder als CSV importieren. Portugiesische Basketballvereine können beides vom Verband holen. Das nächste Spiel füllt den Bildschirm „Nächstes Spiel“."],
+        ["Offline", "Nach dem ersten Laden funktionieren Grafik, Panel und Anschreiber-Seite weiter, auch wenn das Internet in der Halle ausfällt."],
+        ["Demomodus", "Spielt ein erfundenes Spiel ohne angeschlossenes Bedienpult ab, damit du es vor Samstag zu Hause lernen kannst."],
+        ["Sprachen", "Die App spricht elf Sprachen: britisches Englisch, europäisches Portugiesisch, Spanisch, Französisch, Deutsch, Italienisch, Slowenisch, Serbisch, Litauisch, Türkisch und Griechisch. Wähle eine in der Ersteinrichtung oder in den Einstellungen. Weitere können als Übersetzungen aus der Community folgen."]
+      ],
+      "licenceTerm": "Lizenz",
+      "licence": "Kostenlos und Open Source unter AGPL-3.0. Der Code liegt auf",
+      "licenceLink": "GitHub",
+      "panelAlt": "Die Einstellungen für das Aussehen auf Sendung im Panel: eine Vorschau mit Spielstandsanzeige und Bauchbinde, und die fünf Stile Klassisch, Buchrücken, Vereinsfarbe, Emailschild und Hallenboden, jeder mit einer Zeile Beschreibung",
+      "panelCaption": "Die Stilauswahl im Panel, unter „Aparência no ar“ (auf Deutsch „Aussehen auf Sendung“)."
+    },
+    "air": {
+      "h2": "Auf Sendung",
+      "intro": "Fünf Stile für die Grafik, von der Spielstandsanzeige bis zum Endstand. Wähle einen im Panel.",
+      "looksLabel": "Stile der Spielstandsanzeige",
+      "looks": [
+        ["classico", "Klassisch", "", "Die Spielstandsanzeige im Stil Klassisch und eine Bauchbinde für einen Spieler über einem Spielfeld", ""],
+        ["lombada", "Buchrücken", "", "Die Spielstandsanzeige im Stil Buchrücken über einem Spielfeld", ""],
+        ["cor-final", "Vereinsfarbe", "", "Der Endstand-Bildschirm im Stil Vereinsfarbe", "Der Endstand im Stil Vereinsfarbe, mit dem Ergebnis pro Viertel und den Sponsoren am unteren Rand."],
+        ["placa", "Emailschild", "", "Die Spielstandsanzeige im Stil Emailschild über einem Spielfeld", ""],
+        ["pavilhao", "Hallenboden", "", "Die Spielstandsanzeige im Stil Hallenboden über einem Spielfeld", ""]
+      ],
+      "options": "Setz die Anzeige an eine von sechs Stellen am oberen oder unteren Bildrand, in 85 % bis 125 % Größe, mit den Akzentfarben deines Vereins und einem Foto deiner Halle."
+    },
+    "order": {
+      "h2": "Ablauf",
+      "intro": "Ein Heimspiel mit Sprungball um 19:00, so wie es ein Ehrenamtlicher am PC in der Halle abwickelt.",
+      "steps": [
+        ["Eine Woche vorher", "Installieren", "Lade Hallstream auf den PC in der Halle und öffne es. Probier einmal den Demomodus, damit dir das Panel am Spieltag vertraut ist."],
+        ["18:15", "OBS verbinden", "Schalte obs-websocket ein. Hallstream baut eine Szene pro Kamera, mit dem Overlay darüber."],
+        ["18:30", "Spiel wählen", "Wähle das heutige Spiel aus deiner Liste, eingetippt, importiert oder vom Verband geholt."],
+        ["18:55", "Live gehen", "Hallstream erstellt die YouTube-Übertragung. Zeig das Intro, während sich die Mannschaften aufwärmen."]
+      ],
+      "tip": ["19:00", "Sprungball"]
+    },
+    "later": {
+      "h2": "Kommt später",
+      "intro": "Das ist in Arbeit:",
+      "items": [
+        "Fair-Play und weitere Bedienpulte per Kabel"
+      ]
+    }
+  },
+  "consoles": {
+    "title": "Unterstützte Bedienpulte: welche Anzeigetafeln Hallstream liest",
+    "ogTitle": "Unterstützte Bedienpulte",
+    "description": "Hallstream liest Stramatel-Anzeigetafeln über die Stream Box per Bluetooth, dazu Daktronics und Bodet per Kabel. Oder der Spielstand kommt vom Handy.",
+    "crumbHome": "Hallstream",
+    "crumbGuides": "Anleitungen",
+    "crumbLabel": "Brotkrumen",
+    "h1": "Unterstützte Bedienpulte",
+    "answer": "Hallstream liest Spielstand, Uhr, Fouls und Auszeiten von Stramatel-Anzeigetafeln über die Stramatel Stream Box per Bluetooth, und das ist in echten Basketballspielen getestet. Eine Halle ohne unterstütztes Bedienpult kann den Spielstand stattdessen auf einem Handy am Kampfgericht führen; diese Seite ist neu und wurde noch in keinem Spiel genutzt. Sie deckt Basketball, Futsal, Handball, Volleyball und Fußball ab. Am Bedienpult ist nur Basketball getestet. Futsal, Handball, Volleyball und Fußball bleiben ungetestet, bis jemand ein echtes Spiel aufnimmt. Hallstream liest außerdem ein Daktronics All Sport 5000 (Basketball, Volleyball) und ein Bodet Scorepad (Basketball, Handball) über ein serielles RS-232-Kabel; diese Codes stammen aus den Handbüchern, und noch kein echtes Bedienpult wurde gelesen. Fair-Play ist gesucht.",
+    "checked": "Zuletzt geprüft am 27. November 2026.",
+    "tableH2": "Bedienpult für Bedienpult",
+    "cols": ["Bedienpult", "Verbindung", "Sportarten", "Status"],
+    "rows": [
+      ["Stramatel-Anzeigetafeln, über die Stramatel Stream Box", "Bluetooth", "Basketball", "tested"],
+      ["Stramatel Stream Box, Modi für Handball, Volleyball und Hockey", "Bluetooth", "Handball, Volleyball, Hockey", "ready"],
+      ["Daktronics All Sport 5000", "Seriell RS-232, über einen USB-Adapter", "Basketball, Volleyball", "ready"],
+      ["Fair-Play", "Seriell RS-232", "Noch offen", "wanted"],
+      ["Bodet Scorepad", "Seriell RS-232, über eine RJ45-auf-RS232-Schnittstelle", "Basketball, Handball", "ready"],
+      ["Jedes Bedienpult oder keins: ein Handy am Kampfgericht, auf der Anschreiber-Seite", "Der Browser des Handys", "Basketball, Futsal, Handball, Volleyball, Fußball", "new"]
+    ],
+    "status": {
+      "tested": "In echten Spielen getestet",
+      "ready": "Codes gelesen, braucht ein aufgenommenes Spiel",
+      "new": "Neu, noch in keinem Spiel genutzt",
+      "wanted": "Gesucht, noch nicht begonnen"
+    },
+    "sportsH2": "Sportart für Sportart",
+    "sportsIntro": "Das Handy funktioniert für alle fünf Sportarten. Am Bedienpult ist nur Basketball getestet. Hilfe gesucht: Nimm ein Spiel in einer anderen Sportart auf und öffne ein Issue.",
+    "sportsCols": ["Sportart", "Handy", "Stramatel-Bedienpult", "Bedienpult per Kabel"],
+    "sportsRows": [
+      ["Basketball", "Ja", "In echten Spielen getestet", "Daktronics, Bodet: Codes gelesen, ungetestet"],
+      ["Futsal", "Ja", "Ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Noch kein Layout"],
+      ["Handball", "Ja", "Codes gelesen, ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Bodet: Codes gelesen, ungetestet"],
+      ["Volleyball", "Ja", "Codes gelesen, ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Daktronics: Codes gelesen, ungetestet"],
+      ["Fußball", "Ja", "Ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Nur Handy"]
+    ],
+    "missingH2": "Dein Bedienpult fehlt?",
+    "missing": "Hallstream lernt ein Bedienpult, indem es liest, was es während eines Spiels sendet. Um eins hinzuzufügen, braucht ein Mitwirkender Hersteller, Modell und Anschlussart, und später die Aufnahme einer echten Session, um den Decoder daran zu testen. „Bedienpult aufnehmen“ im Tab „Zählung“ der App speichert eine Session von der Stream Box oder vom Kabel; häng die Datei mit den Angaben unten an ein Issue. Futsal, Handball, Volleyball und Fußball am Bedienpult brauchen jeweils ein aufgenommenes Spiel, bevor sie als getestet gelten.",
+    "stepsBefore": "Öffne ein Issue auf",
+    "stepsLink": "GitHub",
+    "stepsAfter": "mit Hersteller und Modell des Bedienpults.",
+    "steps": [
+      "Schreib, wie es angeschlossen wird (Bluetooth, seriell oder eine Box dazwischen) und welche Sportarten deine Halle damit betreibt.",
+      "Später, sobald der Aufnahmemodus verfügbar ist, nimm ein Spiel auf und häng die Datei an das Issue."
+    ],
+    "relatedH2": "Verwandte Anleitungen",
+    "relatedScore": "Woher der Spielstand kommt: Bedienpult oder Handy"
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "description": "Was hallstream.com und die Hallstream-App erfassen: Besuchszahlen ohne Cookies auf der Website, in der App nur, womit du sie verbindest.",
+    "h1": "Datenschutz",
+    "intro": "Hallstream sendet nichts an uns. Es spricht nur mit YouTube, dem Kalender des Verbands und OBS, wenn du sie einrichtest. Diese Website setzt keine Cookies. Aktualisiert am 1. Dezember 2026.",
+    "siteH2": "Auf dieser Website",
+    "site": "Vercel Web Analytics zählt Besuche. Es erfasst die Seite, die verweisende Website, dein Land sowie deinen Browser- und Gerätetyp. Einen Besuch erkennt es an einem Hash der Anfrage, den Vercel nach 24 Stunden löscht, und es setzt keine Cookies. Es gibt keine Werbung.",
+    "siteLink": "Details bei Vercel",
+    "ga": "Google Analytics läuft mit abgeschaltetem Speicher (Consent Mode, alle Typen abgelehnt), setzt also keine Cookies und kann einen Besuch nicht vom nächsten unterscheiden. Google erhält trotzdem jede Anfrage, mit IP-Adresse und Browserdetails, und zählt daraus Seitenaufrufe und Klicks auf den Download-Button.",
+    "count": "Der Server zählt außerdem jede Seite, die du öffnest, in unserer eigenen Tagesstatistik. Er speichert die Seite und die Tagessumme, und nichts über dich: keine Adresse, kein Cookie, keine Browserdetails. Bei einem Besuch über einen KI-Assistenten wie ChatGPT speichert er auch den Namen des Assistenten.",
+    "hosting": "Die Website wird bei Vercel gehostet, das die üblichen Server-Logs (IP-Adresse, Uhrzeit, Seite) speichert, um den Dienst zu betreiben und zu schützen.",
+    "appH2": "In der App",
+    "app": "Die App hat kein Konto. Sie läuft auf dem PC in der Halle und speichert Einstellungen, Kader, Spiele und Protokolle des Vereins in ihrem eigenen Ordner. Dieser Ordner liegt unter Windows und Linux neben dem Programm, am Mac unter „Application Support“.",
+    "appSends": "Mit anderen Diensten verbindet sie sich nur, wenn du sie einrichtest:",
+    "appList": [
+      "YouTube, wenn du dich anmeldest, um Übertragungen zu erstellen.",
+      "Die Daten des portugiesischen Basketballverbands über calendariofpb.pt, wenn ein portugiesischer Verein Kader und Spielplan von dort holen will.",
+      "OBS, auf demselben PC oder im selben Netz, über obs-websocket.",
+      "GitHub, einmal am Tag, um nachzusehen, ob es eine neuere Version gibt, nur wenn du in den Einstellungen „Sag mir, wenn eine neue Version da ist“ einschaltest. Eine neue Installation fragt einmal. Sie sendet ihre Versionsnummer und nichts über den Verein. Wenn du auf „Jetzt aktualisieren“ klickst, lädt sie diese Version von GitHub Releases herunter und installiert sie.",
+      "Der Feedback-Dienst von Hallstream, nur wenn du aus der Hilfe eine Nachricht sendest. Er legt ein öffentliches GitHub-Issue an, mit deiner Nachricht, der Version, dem System, der Zählung und der Sportart, also schreib nichts Persönliches hinein."
+    ],
+    "logs": "Der Quellcode kann die Protokolle jedes Spiels nach dem Stream an einen Server senden, aber nur, wenn er mit einem Upload-Schlüssel gebaut wurde, und die öffentlichen Versionen werden ohne gebaut. Ein Programm ohne Schlüssel schreibt das in sein eigenes Protokoll.",
+    "phone": "Panel und Anschreiber-Seite lassen sich von einem Handy im Wi-Fi der Halle öffnen. Dieser Verkehr bleibt im lokalen Netz und braucht die PIN.",
+    "googleH2": "Dein YouTube-Konto",
+    "googleUse": "Wenn du auf „Mit YouTube verbinden“ klickst, bittet Google dich, Hallstream die Verwaltung deines YouTube-Kontos zu erlauben (der Scope https://www.googleapis.com/auth/youtube). Die App nutzt diesen Zugriff nur für das, was dir das Panel zeigt:",
+    "googleList": [
+      "Sie liest Namen und Bild des Kanals, um zu zeigen, welcher Kanal verbunden ist.",
+      "Sie findet oder erstellt einen wiederverwendbaren Stream namens „Hallstream“ und trägt dessen Server und Schlüssel in OBS ein.",
+      "Sie erstellt die Liveübertragung jedes Spiels mit Titel, Beschreibung und Vorschaubild und verknüpft sie mit diesem Stream.",
+      "Nach dem Spiel setzt sie das Video auf „Nicht gelistet“, und der Tab „Streams“ listet die bisherigen Übertragungen des Kanals."
+    ],
+    "googleStore": "Die Anmeldung, der Streamschlüssel und die Liste der Übertragungen bleiben auf dem PC in der Halle, im Ordner der App. Unter Windows verschlüsselt die App diese Datei für den Windows-Benutzer, auf Mac oder Linux kann nur dieser Benutzer sie lesen. Nichts davon erreicht uns oder sonst jemanden. Hallstream hat keinen Server, der es empfängt, zeigt keine Werbung, verkauft nichts und trainiert damit keine KI. Die App erstellt keine aggregierten oder anonymisierten Kopien dieser Daten.",
+    "googleDelete": "„Trennen“ unter Einstellungen > YouTube widerruft die Anmeldung bei Google und löscht sie vom PC. Du kannst den Zugriff von Hallstream auch in deinem Google-Konto entfernen. Wenn du den Ordner der App löschst, ist der Rest gelöscht. Bis du eins davon tust, behält die App die Anmeldung, damit sie die Übertragung des nächsten Spiels erstellen kann, und sie lädt die Liste der Übertragungen jedes Mal neu, wenn du den Tab „Streams“ öffnest.",
+    "googleDeleteLink": "Berechtigungen im Google-Konto",
+    "googleLimited": "Die Nutzung und Übertragung von Informationen, die Hallstream von Google APIs erhält, entspricht der",
+    "googleLimitedLink": "Nutzerdatenrichtlinie für Google API-Dienste",
+    "googleLimitedEnd": ", einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).",
+    "googleYt": "Hallstream nutzt die YouTube API-Dienste. Wenn du einen Kanal verbindest, gelten für dich die",
+    "googleYtTerms": "Nutzungsbedingungen von YouTube",
+    "googleYtAnd": ", und die",
+    "googleYtPrivacy": "Datenschutzerklärung von Google",
+    "googleYtEnd": "regelt, was Google mit deinen Daten macht.",
+    "questionsH2": "Fragen",
+    "questions": "Öffne ein Issue auf",
+    "questionsLink": "GitHub"
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "description": "Die Bedingungen für die Nutzung von Hallstream: freie Software unter AGPL-3.0, ohne Gewährleistung, und die Bedingungen von YouTube, wenn du einen Kanal verbindest.",
+    "h1": "Nutzungsbedingungen",
+    "intro": "Hallstream ist freie Open-Source-Software. Jeder kann sie unter der Lizenz AGPL-3.0 nutzen, ändern und weitergeben, ohne etwas zu bezahlen und ohne ein Konto anzulegen. Aktualisiert am 30. November 2026.",
+    "licenceH2": "Die Lizenz",
+    "licence": "Die GNU Affero General Public License, Version 3, legt fest, was du mit dem Programm und seinem Quellcode tun darfst. Wenn du Hallstream änderst und deine Version weitergibst oder andere sie über ein Netzwerk nutzen lässt, gibst du deine Änderungen unter derselben Lizenz weiter.",
+    "licenceLink": "Lizenz auf GitHub lesen",
+    "warrantyH2": "Keine Gewährleistung",
+    "warranty": "Hallstream wird so bereitgestellt, wie es ist, ohne Gewährleistung. Eine Person entwickelt es in ihrer Freizeit. Ein Stream kann abbrechen, ein Spielstand kann falsch sein, und eine neue Version kann Fehler haben. Soweit gesetzlich zulässig, haften die Menschen, die Hallstream entwickeln, nicht für Schäden, die aus seiner Nutzung entstehen.",
+    "clubH2": "Wofür der Verein sorgt",
+    "club": "Der Verein, der ein Spiel streamt, ist verantwortlich für:",
+    "clubList": [
+      "Das Recht, es zu streamen. Kläre das mit deinem Verband, deiner Liga und dem Gastverein.",
+      "Die Information der Menschen in der Halle, dass das Spiel auf YouTube läuft, und die Einwilligungen, die das Recht deines Landes verlangt, vor allem für Spieler unter 18.",
+      "Alles, was der Stream zeigt und abspielt, auch Musik in der Halle, die YouTube stummschalten oder sperren kann.",
+      "Den YouTube-Kanal des Vereins und seinen Streamschlüssel."
+    ],
+    "youtubeH2": "YouTube",
+    "youtube": "Hallstream nutzt die YouTube API-Dienste. Wenn du einen Kanal verbindest, gelten für dich die",
+    "youtubeTerms": "Nutzungsbedingungen von YouTube",
+    "google": "Was Google mit deinen Daten macht, steht in der",
+    "googleLink": "Datenschutzerklärung von Google",
+    "ours": "Was die App mit deinem YouTube-Konto macht, steht auf der",
+    "oursLink": "Datenschutzseite",
+    "changesH2": "Änderungen",
+    "changes": "Diese Bedingungen können sich ändern. Das Datum oben zeigt, wann sie zuletzt geändert wurden.",
+    "questionsH2": "Fragen",
+    "questions": "Öffne ein Issue auf",
+    "questionsLink": "GitHub"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Diese Seite gibt es auf hallstream.com nicht.",
+    "h1": "Seite nicht gefunden",
+    "body": "Diese Seite ist nicht hier. Der Link ist vielleicht alt oder enthält einen Tippfehler.",
+    "home": "Zur Startseite"
+  }
+}

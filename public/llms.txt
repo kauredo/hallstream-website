@@ -2,7 +2,7 @@
 
 > A free, open-source app for Windows, Mac and Linux that streams a sports club's home games to YouTube, with broadcast graphics that take the score from the hall's scoreboard console or from a phone at the scorer's table.
 
-Hallstream is early. It scores basketball, futsal, handball, volleyball and soccer, runs on Windows, macOS 13 or later and 64-bit Linux, and switches between up to four cameras. The app's interface is in European Portuguese and British English. The first release, 0.1.0, came out on 25 November 2026 on GitHub Releases.
+Hallstream is early. It scores basketball, futsal, handball, volleyball and soccer, runs on Windows, macOS 13 or later and 64-bit Linux, and switches between up to four cameras. The app's interface comes in eleven languages: British English, European Portuguese, Spanish, French, German, Italian, Slovenian, Serbian, Lithuanian, Turkish and Greek. The first release, 0.1.0, came out on 25 November 2026 on GitHub Releases.
 
 ## What it does today
 
@@ -30,7 +30,7 @@ Hallstream is early. It scores basketball, futsal, handball, volleyball and socc
 - [Supported consoles](https://hallstream.com/guides/supported-consoles/): which scoreboards Hallstream reads, console by console, with each one's status.
 - [Privacy](https://hallstream.com/privacy/): what the site and the app collect.
 - [Hallstream vs SL Live Stream](https://hallstream.com/vs/sl-live-stream/): Hallstream next to Stramatel's own Android streaming app, fact by fact, with sources.
-- The same pages in European Portuguese: https://hallstream.com/pt/, https://hallstream.com/pt/guides/supported-consoles/, https://hallstream.com/pt/privacy/
+- The same pages, except the SL Live Stream comparison, under a language prefix: /pt/ (European Portuguese, for example https://hallstream.com/pt/ and https://hallstream.com/pt/guides/supported-consoles/), /es/, /fr/, /de/, /it/, /sl/, /sr/, /lt/, /tr/ and /el/.
 
 ## Links
 

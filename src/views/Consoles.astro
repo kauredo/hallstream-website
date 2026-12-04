@@ -5,7 +5,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import RuleHead from "@/components/RuleHead.astro";
 import StatusMark from "@/components/StatusMark.astro";
 import { t } from "@/i18n";
-import { path, type Lang } from "@/i18n/routes";
+import { path, htmlLang, type Lang } from "@/i18n/routes";
 import { pageDates } from "@/data/pageDates";
 import { camerasGuide, product } from "@/data/links";
 import { getDownload, operatingSystem } from "@/utils/release";
@@ -25,7 +25,7 @@ const schema = [
     "@type": "TechArticle",
     headline: c.ogTitle,
     description: c.description,
-    inLanguage: lang === "pt" ? "pt-PT" : "en",
+    inLanguage: htmlLang[lang],
     url: new URL(here, Astro.site).href,
     datePublished: dates.published,
     dateModified: dates.modified,
@@ -42,7 +42,7 @@ const schema = [
 ];
 ---
 
-<BaseLayout lang={lang} route="consoles" title={c.title} description={c.description} og={`consoles-${lang}.png`} type="article" schema={schema}>
+<BaseLayout lang={lang} route="consoles" title={c.title} description={c.description} og="consoles" type="article" schema={schema}>
   <article>
     <section class="dk page-top">
       <div class="wrap">
@@ -136,7 +136,7 @@ const schema = [
       <ul class="lined" style="margin-top:18px">
         <li><a href={`${path("home", lang)}#score-source`}>{c.relatedScore}</a></li>
         <li><a href={path("vsSlLiveStream", lang)} hreflang="en">{t(lang).common.footer.vsSl}</a></li>
-        <li><a href={camerasGuide[lang]}>{t(lang).common.footer.cameras}</a></li>
+        <li><a href={camerasGuide(lang)}>{t(lang).common.footer.cameras}</a></li>
       </ul>
     </section>
   </article>

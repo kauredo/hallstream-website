@@ -11,10 +11,8 @@
     },
     "lang": {
       "label": "Language",
-      "short": "EN",
-      "otherShort": "PT",
       "name": "English",
-      "otherName": "Português"
+      "short": "EN"
     },
     "download": {
       "button": "Download for Windows",
@@ -39,6 +37,11 @@
       }
     },
     "cta": "Stream the next home game.",
+    "og": {
+      "price": "Price: free",
+      "platform": "For Windows",
+      "guide": "Guide"
+    },
     "footer": {
       "contribute": "Contributors can help with support for another console or sport, a translation, or testing at a real game.",
       "contributeLink": "Start on GitHub",
@@ -91,7 +94,7 @@
         ["Squads and fixtures", "Type them in or import a CSV. Portuguese basketball clubs can pull both from the federation. The next fixture fills the “next game” screen."],
         ["Offline", "After the first load, the graphics, the panel and the scoring page keep working if the hall’s internet goes."],
         ["Demo mode", "Plays an invented game with no console attached, so you can learn it at home before Saturday."],
-        ["Languages", "The app speaks European Portuguese and British English. Pick one in the first-time setup or in Settings. Other languages can follow as community translations."]
+        ["Languages", "The app speaks eleven languages: British English, European Portuguese, Spanish, French, German, Italian, Slovenian, Serbian, Lithuanian, Turkish and Greek. Pick one in the first-time setup or in Settings. More can follow as community translations."]
       ],
       "licenceTerm": "Licence",
       "licence": "Free and open source under AGPL-3.0. The code is on",

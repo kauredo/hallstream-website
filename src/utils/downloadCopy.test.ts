@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { downloadCopy } from "./downloadCopy.ts";
 import { fallbackDownload, RELEASES_URL } from "./fallback.ts";
 import { fill } from "./fill.ts";
+import { langs } from "../i18n/routes.ts";
 
 const strings = (lang: string) =>
   JSON.parse(readFileSync(new URL(`../i18n/${lang}.json`, import.meta.url), "utf8")).common.download;
@@ -17,7 +18,7 @@ const withOthers = {
   ],
 };
 
-for (const lang of ["en", "pt"]) {
+for (const lang of langs) {
   const s = strings(lang);
 
   test(`${lang}: with no release the button follows the releases page under one note`, () => {

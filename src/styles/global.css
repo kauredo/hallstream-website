@@ -131,7 +131,8 @@ a {
   }
 }
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+summary:focus-visible {
   outline: 3px solid var(--lampada);
   outline-offset: 3px;
 }
@@ -268,7 +269,8 @@ button:focus-visible {
 }
 
 /* Language switch: the current language is a Soalho fill leaning 9deg, like
-   the panel's active nav item. */
+   the panel's active nav item. The masthead folds the languages into a menu
+   under that fill; the footer lists them in two columns. */
 .lang {
   display: flex;
   align-items: center;
@@ -284,6 +286,13 @@ button:focus-visible {
   display: inline-block;
   padding: 4px 8px;
 }
+/* Other languages' names in the system face: "Slovenščina" and "Lietuvių" in
+   Archivo would fetch its 84 KB Latin Extended file on every English page, and
+   Archivo has no Greek, so this way all eleven names share one face. */
+.lang a[lang],
+.langmenu__list a[lang] {
+  font-family: system-ui, sans-serif;
+}
 .lang-on {
   display: inline-block;
   transform: skewX(-9deg);
@@ -294,6 +303,77 @@ button:focus-visible {
   display: inline-block;
   transform: skewX(9deg);
   color: var(--marcador);
+}
+
+.langmenu {
+  position: relative;
+  font-size: 14px;
+  font-weight: 700;
+}
+.langmenu summary {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  list-style: none;
+  cursor: pointer;
+}
+.langmenu summary::-webkit-details-marker {
+  display: none;
+}
+.langmenu__chev {
+  width: 12px;
+  height: 7px;
+}
+.langmenu[open] .langmenu__chev {
+  rotate: 180deg;
+}
+.langmenu__list {
+  position: absolute;
+  /* Below the label's 3px focus ring and its 3px offset. */
+  inset-block-start: calc(100% + 8px);
+  inset-inline-end: 0;
+  z-index: 20;
+  min-width: 13rem;
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+  background: color-mix(in oklab, var(--marcador), white 6%);
+  border: 1px solid var(--rule-dark);
+  border-radius: var(--radius);
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.55);
+  font-size: 16px;
+  font-weight: 560;
+}
+.langmenu__list a,
+.langmenu__on {
+  display: block;
+  padding: 8px 16px;
+}
+/* The current language wears the same skewed Soalho chip as the masthead and the footer. */
+.langmenu__on {
+  position: relative;
+  isolation: isolate;
+  font-weight: 760;
+  color: var(--marcador);
+}
+.langmenu__on::before {
+  content: "";
+  position: absolute;
+  inset: 2px 10px;
+  z-index: -1;
+  background: var(--soalho);
+  transform: skewX(-9deg);
+}
+@media (hover: hover) and (pointer: fine) {
+  .langmenu__list a:hover {
+    background: var(--marcador-lift);
+    color: var(--soalho);
+    text-decoration: none;
+  }
+}
+.langmenu__list a:focus-visible {
+  outline-offset: -3px;
 }
 
 /* Download button: Soalho on Marcador, Marcador on Soalho, never Lâmpada. */
@@ -989,13 +1069,32 @@ figure {
   gap: 6px;
 }
 .foot ul.lang {
-  display: flex;
-  gap: 4px;
+  grid-template-columns: repeat(2, max-content);
+  align-items: baseline;
+  gap: 6px 24px;
+  font-size: 16px;
+  font-weight: 560;
 }
-/* The first name lines up with the "Language" label above it. The current
-   language's fill starts at the label too, inside the page gutter. */
-.foot .lang > li:first-child > a {
-  padding-inline-start: 0;
+/* The names line up with the "Language" label above them; the current
+   language's fill reaches into the space before it. */
+.foot .lang a {
+  padding-inline: 0;
+}
+.foot .lang-on {
+  justify-self: start;
+  margin-inline-start: -10px;
+  /* The links' 4px padding, as margin: the row keeps its height and baseline
+     when the current language sits alone in it, and the fill stays short. */
+  margin-block: 4px;
+  padding-block: 0;
+  font-weight: 760;
+}
+@media (max-width: 480px) {
+  /* A shorter hang keeps the fill off the screen edge on phones. */
+  .foot .lang-on {
+    margin-inline-start: -6px;
+    padding-inline: 6px;
+  }
 }
 .foot-mark {
   align-self: start;
@@ -1003,10 +1102,10 @@ figure {
 /* On touch, the footer's stacked links get hit areas about 35px tall instead
    of 18px. The maker list stays inline: its notes run on after the link. */
 @media (pointer: coarse) {
-  .foot ul:not(.lang) {
+  .foot ul {
     gap: 0;
   }
-  .foot ul:not(.lang) a {
+  .foot ul a {
     display: inline-block;
     padding-block: 5px;
   }

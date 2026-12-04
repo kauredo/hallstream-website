@@ -1,0 +1,416 @@
+{
+  "common": {
+    "homeLabel": "Hallstream pradžia",
+    "skip": "Pereiti prie turinio",
+    "nav": {
+      "label": "Pagrindinis",
+      "whatItDoes": "Ką ji daro",
+      "onAir": "Eteryje",
+      "runningOrder": "Eiga",
+      "github": "GitHub"
+    },
+    "lang": {
+      "label": "Kalba",
+      "name": "Lietuvių",
+      "short": "LT"
+    },
+    "download": {
+      "button": "Atsisiųsti Windows",
+      "follow": "Sekite pirmąjį leidimą GitHub",
+      "released": "Nemokama, atvirojo kodo. Versija {version}, {size}, iš GitHub Releases.",
+      "releasedShort": "Nemokama, atvirojo kodo. Versija {version}, {size}.",
+      "none": "Nemokama ir atvirojo kodo, skirta Windows, Mac ir Linux. Leidimo dar nėra.",
+      "smartScreen": "Windows gali pranešti, kad programos leidėjas nežinomas. Spustelėkite More info, tada Run anyway.",
+      "notWindows": "Hallstream veikia Windows. macOS ir Linux versijos ruošiamos.",
+      "windows": "Windows",
+      "other": "Taip pat",
+      "later": "Mac ir Linux kompiuteriuose USB ir vaizdo įvesties plokščių kameros bus vėliau. DroidCam ir telefonai per VDO.Ninja veikia. Stramatel Stream Box per Bluetooth išbandytas Windows, macOS ir Linux dar neišbandyti.",
+      "macos": {
+        "button": "Atsisiųsti Mac",
+        "label": "Mac (Intel ir Apple)",
+        "needs": "Viena programa Apple Silicon ir Intel Mac kompiuteriams, su macOS 13 ar naujesne. Nutempkite ją į Applications. Pirmą kartą paleista ji paprašys Bluetooth prieigos."
+      },
+      "linux": {
+        "button": "Atsisiųsti Linux",
+        "label": "Linux (64 bitų)",
+        "needs": "64 bitų kompiuteriams. Išskleiskite ir paleiskite Hallstream. Reikia darbalaukio su sistemos dėklu ir zenity dialogams."
+      }
+    },
+    "cta": "Transliuokite kitas namų rungtynes.",
+    "og": {
+      "price": "Kaina: nemokama",
+      "platform": "Windows",
+      "guide": "Vadovas"
+    },
+    "footer": {
+      "contribute": "Prisidėti galima padedant palaikyti kitą pultą ar sporto šaką, verčiant arba išbandant tikrose rungtynėse.",
+      "contributeLink": "Pradėkite GitHub",
+      "maker": "Daugiau iš to paties kūrėjo",
+      "product": "Produktas",
+      "github": "GitHub",
+      "issues": "Pranešti apie problemą",
+      "releases": "Leidimai",
+      "privacy": "Privatumas",
+      "terms": "Naudojimo sąlygos",
+      "guides": "Vadovai",
+      "consoles": "Palaikomi pultai",
+      "vsSl": "Hallstream ir SL Live Stream",
+      "cameras": "Transliacija su dviem ar trimis kameromis",
+      "language": "Kalba",
+      "licence": "Hallstream yra nemokama atvirojo kodo programa, licencijuota AGPL-3.0."
+    }
+  },
+  "home": {
+    "title": "Hallstream: klubo rungtynių transliacija į YouTube",
+    "description": "Nemokama programa krepšinio, futsalo, rankinio, tinklinio ir futbolo klubams: rezultatas iš salės pulto ar telefono, grafika ir YouTube transliacija.",
+    "h1": "Jūsų klubo namų rungtynės tiesiogiai YouTube.",
+    "coverAlt": "Hallstream eteryje: Klasikinė rezultatų lentelė ir žaidėjo vardo juosta virš krepšinio aikštelės",
+    "coverCaption": "Eteryje su Klasikiniu stiliumi: rezultatų lentelė ir ką tik taškų pelniusio žaidėjo vardo juosta.",
+    "lede": "Ją valdo vienas žmogus salės kompiuteryje. Programa nuskaito rezultatą iš švieslentės pulto, piešia grafiką jūsų klubo spalvomis ir paruošia OBS bei YouTube transliaciją. Paskyros kurti nereikia, jokio sekimo.",
+    "source": {
+      "h2": "Iš kur ateina rezultatas",
+      "intro": "Jei salėje yra pultas, Hallstream nuskaito rezultatą iš jo. Visais kitais atvejais padeda telefonas prie sekretoriato stalo.",
+      "consoleH3": "Iš salės pulto",
+      "console": "Stramatel Stream Box, susieta per Bluetooth. Rezultatas, laikrodis, pražangos ir pertraukėlės ateina savaime. Daktronics ir Bodet pultai jungiami nuosekliuoju kabeliu, kol kas neišbandyti.",
+      "consoleLink": "Palaikomi pultai",
+      "phoneH3": "Iš telefono prie sekretoriato stalo",
+      "phone": "Laikomas gulsčiai, rezultato puslapyje, krepšiniui, futsalui, rankiniui, tinkliniui ar futbolui. Jis perima darbą ir tada, kai pultas rungtynių viduryje nustoja veikti.",
+      "scorerAlt": "Gulsčiai laikomas telefono rezultato puslapis su taškais, laikrodžiu, pražangomis ir pertraukėlėmis, laikrodis eina",
+      "scorerCaption": "Rezultato puslapis, laikrodis eina. Taškai, pražangos ir pertraukėlės pridedami vienu bakstelėjimu.",
+      "youthAlt": "Jaunimo krepšinio rungtynės sporto salėje, treneris su kamuoliu, tėvai ant suolų"
+    },
+    "does": {
+      "h2": "Ką ji daro",
+      "rows": [
+        [
+          "Rezultatas",
+          "Nuskaito rezultatą, laikrodį, pražangas ir pertraukėles iš salės Stramatel Stream Box per Bluetooth. Rezultatų lentelė eteryje seka švieslentę."
+        ],
+        [
+          "Grafika",
+          "Rezultatų lentelė, žaidėjų ir komentatoriaus vardo juostos, pradžios ekranas, pertraukėlė, pertrauka, galutinis rezultatas, rėmėjai, kitos rungtynės ir „netrukus grįšime“, viskas jūsų klubo spalvomis."
+        ],
+        [
+          "YouTube",
+          "Sukuria tiesioginę transliaciją su pavadinimu ir miniatiūra. Po rungtynių vaizdo įrašą padaro neįtrauktą į sąrašą, todėl jis pasiekiamas per nuorodą, bet nerodomas kanalo pradžioje. Transliuojate kitur? Tada įveskite RTMP serverį ir raktą."
+        ],
+        [
+          "Skydelis",
+          "Perjunkite ekranus naršyklėje salės kompiuteryje arba bet kuriame telefone tame pačiame Wi-Fi tinkle, su PIN."
+        ]
+      ],
+      "more": [
+        [
+          "Sporto šakos",
+          "Krepšinis, futsalas, rankinis, tinklinis ir futbolas, kiekviena su savo kėlinių, setų, pražangų, pašalinimų ir kortelių taisyklėmis. Telefono rezultato puslapis tinka visoms penkioms. Su pultu išbandytas tik krepšinis."
+        ],
+        [
+          "OBS",
+          "Kodavimą atlieka OBS Studio, nemokama transliacijų programa. Pirmiausia įdiekite 31 ar naujesnę versiją. Hallstream ją paruošia per obs-websocket: kiekvienai kamerai po sceną, grafika viršuje."
+        ],
+        [
+          "Kameros",
+          "Iki keturių. Kiekviena gali būti DroidCam, internetinė kamera ar vaizdo įvesties įrenginys, jau OBS esantis šaltinis arba telefono naršyklė per VDO.Ninja, atidaroma iš QR kodo skydelyje, be jokios programėlės. VDO.Ninja reikia interneto. Skydelis perjungia eteryje rodomą kamerą ir praneša, kai vaizdo nėra ar jis sustingo. Per pertraukėlę kamera prie suolo gali užpildyti pertraukėlės ekrano langą."
+        ],
+        [
+          "Sudėtys ir tvarkaraštis",
+          "Įveskite patys arba importuokite CSV. Portugalijos krepšinio klubai gali gauti abu iš federacijos. Kitos rungtynės užpildo ekraną „kitos rungtynės“."
+        ],
+        [
+          "Be interneto",
+          "Po pirmo įkėlimo grafika, skydelis ir rezultato puslapis veikia toliau, net jei salėje dingsta internetas."
+        ],
+        [
+          "Demonstracinis režimas",
+          "Rodo išgalvotas rungtynes be prijungto pulto, kad programą išmoktumėte namie dar prieš šeštadienį."
+        ],
+        [
+          "Kalbos",
+          "Programa kalba vienuolika kalbų: britų anglų, Europos portugalų, ispanų, prancūzų, vokiečių, italų, slovėnų, serbų, lietuvių, turkų ir graikų. Pasirinkite kalbą per pirminę sąranką arba nustatymuose. Bendruomenė gali išversti ir į daugiau kalbų."
+        ]
+      ],
+      "licenceTerm": "Licencija",
+      "licence": "Nemokama ir atvirojo kodo, licencija AGPL-3.0. Kodas yra",
+      "licenceLink": "GitHub",
+      "panelAlt": "Valdymo skydelio vaizdo eteryje nustatymai: peržiūra su rezultatų lentele ir vardo juosta bei penki stiliai, Klasikinis, Nugarėlė, Klubo spalva, Emaliuota lentelė ir Salės grindys, kiekvienas su vienos eilutės aprašymu",
+      "panelCaption": "Stiliaus pasirinkimas valdymo skydelyje, skiltyje „Aparência no ar“."
+    },
+    "air": {
+      "h2": "Eteryje",
+      "intro": "Penki grafikos stiliai, nuo rezultatų lentelės iki galutinio rezultato. Pasirinkite vieną valdymo skydelyje.",
+      "looksLabel": "Rezultatų lentelės stiliai",
+      "looks": [
+        [
+          "classico",
+          "Klasikinis",
+          "",
+          "Klasikinė rezultatų lentelė ir žaidėjo vardo juosta virš aikštelės",
+          ""
+        ],
+        [
+          "lombada",
+          "Nugarėlė",
+          "",
+          "Rezultatų lentelė Nugarėlė virš aikštelės",
+          ""
+        ],
+        [
+          "cor-final",
+          "Klubo spalva",
+          "",
+          "Galutinio rezultato ekranas su stiliumi Klubo spalva",
+          "Galutinis rezultatas su stiliumi Klubo spalva: rezultatas pagal kėlinius, apačioje rėmėjai."
+        ],
+        [
+          "placa",
+          "Emaliuota lentelė",
+          "",
+          "Rezultatų lentelė Emaliuota lentelė virš aikštelės",
+          ""
+        ],
+        [
+          "pavilhao",
+          "Salės grindys",
+          "",
+          "Rezultatų lentelė Salės grindys virš aikštelės",
+          ""
+        ]
+      ],
+      "options": "Rezultatų lentelę galite dėti į bet kurią iš šešių vietų vaizdo viršuje ar apačioje, 85–125 % dydžio, su klubo akcento spalvomis ir jūsų salės nuotrauka."
+    },
+    "order": {
+      "h2": "Eiga",
+      "intro": "Namų rungtynės, prasidedančios 19:00, kai jas iš salės kompiuterio transliuoja vienas savanoris.",
+      "steps": [
+        [
+          "Savaitę prieš",
+          "Įdiegti",
+          "Atsisiųskite Hallstream į salės kompiuterį ir atidarykite. Vieną kartą išbandykite demonstracinį režimą, kad rungtynių vakarą skydelis būtų pažįstamas."
+        ],
+        [
+          "18:15",
+          "Prijungti OBS",
+          "Įjunkite obs-websocket. Hallstream sukuria sceną kiekvienai kamerai su grafika viršuje."
+        ],
+        [
+          "18:30",
+          "Pasirinkti rungtynes",
+          "Pasirinkite šio vakaro rungtynes iš savo sąrašo: įvestas, importuotas ar gautas iš federacijos."
+        ],
+        [
+          "18:55",
+          "Į eterį",
+          "Hallstream sukuria YouTube transliaciją. Kol komandos apšyla, rodykite pradžios ekraną."
+        ]
+      ],
+      "tip": [
+        "19:00",
+        "Rungtynių pradžia"
+      ]
+    },
+    "later": {
+      "h2": "Bus vėliau",
+      "intro": "Ruošiama:",
+      "items": [
+        "Fair-Play ir daugiau kabeliu jungiamų pultų"
+      ]
+    }
+  },
+  "consoles": {
+    "title": "Palaikomi pultai: kurias švieslentes skaito Hallstream",
+    "ogTitle": "Palaikomi pultai",
+    "description": "Hallstream skaito Stramatel švieslentes per Stream Box ir Bluetooth, Daktronics ir Bodet pultus kabeliu (neišbandyta). Be pulto rezultatas vedamas telefonu.",
+    "crumbHome": "Hallstream",
+    "crumbGuides": "Vadovai",
+    "crumbLabel": "Naršymo kelias",
+    "h1": "Palaikomi pultai",
+    "answer": "Hallstream nuskaito rezultatą, laikrodį, pražangas ir pertraukėles iš Stramatel švieslenčių per Stramatel Stream Box ir Bluetooth, ir tai išbandyta tikrose krepšinio rungtynėse. Salėje be palaikomo pulto rezultatą galima vesti telefonu prie sekretoriato stalo, tačiau šis puslapis naujas ir rungtynėse dar nenaudotas. Jis tinka krepšiniui, futsalui, rankiniui, tinkliniui ir futbolui. Su pultu išbandytas tik krepšinis. Futsalas, rankinis, tinklinis ir futbolas lieka neišbandyti, kol kas nors neįrašys tikrų rungtynių. Hallstream taip pat skaito Daktronics All Sport 5000 (krepšinis, tinklinis) ir Bodet Scorepad (krepšinis, rankinis) nuosekliuoju RS-232 kabeliu; šie kodai paimti iš vadovų, o tikras pultas dar nebuvo nuskaitytas. Laukiamas Fair-Play.",
+    "checked": "Paskutinį kartą tikrinta 2026 m. lapkričio 27 d.",
+    "tableH2": "Kiekvienas pultas",
+    "cols": [
+      "Pultas",
+      "Jungimas",
+      "Sporto šakos",
+      "Būsena"
+    ],
+    "rows": [
+      [
+        "Stramatel švieslentės per Stramatel Stream Box",
+        "Bluetooth",
+        "Krepšinis",
+        "išbandyta"
+      ],
+      [
+        "Stramatel Stream Box, rankinio, tinklinio ir ledo ritulio režimai",
+        "Bluetooth",
+        "Rankinis, tinklinis, ledo ritulys",
+        "paruošta"
+      ],
+      [
+        "Daktronics All Sport 5000",
+        "Nuoseklusis RS-232, per USB adapterį",
+        "Krepšinis, tinklinis",
+        "paruošta"
+      ],
+      [
+        "Fair-Play",
+        "Nuoseklusis RS-232",
+        "Bus patvirtinta",
+        "laukiama"
+      ],
+      [
+        "Bodet Scorepad",
+        "Nuoseklusis RS-232, per RJ45–RS232 sąsają",
+        "Krepšinis, rankinis",
+        "paruošta"
+      ],
+      [
+        "Bet koks pultas arba jokio: telefonas prie sekretoriato stalo, rezultato puslapyje",
+        "Telefono naršyklė",
+        "Krepšinis, futsalas, rankinis, tinklinis, futbolas",
+        "nauja"
+      ]
+    ],
+    "status": {
+      "tested": "Išbandyta tikrose rungtynėse",
+      "ready": "Kodai perskaityti, reikia įrašytų rungtynių",
+      "new": "Nauja, rungtynėse dar nenaudota",
+      "wanted": "Laukiama, dar nepradėta"
+    },
+    "sportsH2": "Kiekviena sporto šaka",
+    "sportsIntro": "Telefono rezultato puslapis veikia visoms penkioms sporto šakoms. Su pultu išbandytas tik krepšinis. Reikia pagalbos: įrašykite bet kurios kitos sporto šakos rungtynes ir sukurkite užklausą.",
+    "sportsCols": [
+      "Sporto šaka",
+      "Telefonas",
+      "Stramatel pultas",
+      "Kabelinis pultas"
+    ],
+    "sportsRows": [
+      [
+        "Krepšinis",
+        "Taip",
+        "Išbandyta tikrose rungtynėse",
+        "Daktronics, Bodet: kodai perskaityti, neišbandyta"
+      ],
+      [
+        "Futsalas",
+        "Taip",
+        "Neišbandyta. Reikia pagalbos: įrašykite rungtynes.",
+        "Išdėstymo dar nėra"
+      ],
+      [
+        "Rankinis",
+        "Taip",
+        "Kodai perskaityti, neišbandyta. Reikia pagalbos: įrašykite rungtynes.",
+        "Bodet: kodai perskaityti, neišbandyta"
+      ],
+      [
+        "Tinklinis",
+        "Taip",
+        "Kodai perskaityti, neišbandyta. Reikia pagalbos: įrašykite rungtynes.",
+        "Daktronics: kodai perskaityti, neišbandyta"
+      ],
+      [
+        "Futbolas",
+        "Taip",
+        "Neišbandyta. Reikia pagalbos: įrašykite rungtynes.",
+        "Tik telefonas"
+      ]
+    ],
+    "missingH2": "Jūsų pulto sąraše nėra?",
+    "missing": "Hallstream išmoksta pultą skaitydamas, ką jis siunčia rungtynių metu. Kad pultą būtų galima pridėti, prisidedančiam žmogui reikia žinoti gamintoją, modelį ir kaip jis jungiamas, o vėliau tikros sesijos įrašo dekoderiui išbandyti. Programos skiltyje Rezultatas funkcija „Įrašyti pultą“ išsaugo sesiją iš Stream Box arba kabelio; pridėkite failą prie užklausos kartu su toliau nurodyta informacija. Futsalui, rankiniui, tinkliniui ir futbolui su pultu reikia po vienas įrašytas rungtynes, kad jie būtų laikomi išbandytais.",
+    "stepsBefore": "Sukurkite užklausą",
+    "stepsLink": "GitHub",
+    "stepsAfter": "nurodydami pulto gamintoją ir modelį.",
+    "steps": [
+      "Parašykite, kaip jis jungiamas (Bluetooth, nuoseklusis kabelis ar tarpinė dėžutė) ir kurioms sporto šakoms jūsų salė jį naudoja.",
+      "Vėliau, kai bus įrašymo režimas, įrašykite vienas rungtynes ir pridėkite failą prie užklausos."
+    ],
+    "relatedH2": "Susiję vadovai",
+    "relatedScore": "Iš kur ateina rezultatas: pultas ar telefonas"
+  },
+  "privacy": {
+    "title": "Privatumas",
+    "description": "Ką renka hallstream.com ir Hallstream programa: svetainėje apsilankymų skaičius be slapukų, o programoje tik tai, prie ko ją prijungiate.",
+    "h1": "Privatumas",
+    "intro": "Hallstream mums nieko nesiunčia. Ji jungiasi prie YouTube, federacijos kalendoriaus ir OBS tik tada, kai juos nustatote. Ši svetainė nenaudoja slapukų. Atnaujinta 2026 m. gruodžio 1 d.",
+    "siteH2": "Šioje svetainėje",
+    "site": "Vercel Web Analytics skaičiuoja apsilankymus. Ji fiksuoja puslapį, iš kurios svetainės atėjote, jūsų šalį, naršyklės ir įrenginio tipą. Apsilankymą ji atpažįsta pagal užklausos maišos reikšmę, kurią Vercel ištrina po 24 valandų, ir slapukų nenaudoja. Reklamų nėra.",
+    "siteLink": "Vercel informacija",
+    "ga": "Google Analytics veikia su išjungta saugykla (sutikimo režimas, visi tipai atmesti), todėl nenaudoja slapukų ir negali atskirti vieno apsilankymo nuo kito. Google vis tiek gauna kiekvieną užklausą su IP adresu ir naršyklės duomenimis ir pagal juos skaičiuoja puslapių peržiūras bei atsisiuntimo mygtuko paspaudimus.",
+    "count": "Serveris taip pat įtraukia kiekvieną atidarytą puslapį į mūsų pačių dienos skaičiavimą. Jis saugo puslapį ir dienos sumą, nieko apie jus: jokio adreso, slapuko ar naršyklės duomenų. Jei apsilankymas ateina iš dirbtinio intelekto asistento, pavyzdžiui, ChatGPT, įrašomas ir asistento pavadinimas.",
+    "hosting": "Svetainė talpinama Vercel, kuri saugo įprastus serverio žurnalus (IP adresą, laiką, puslapį), kad paslauga veiktų ir būtų apsaugota.",
+    "appH2": "Programoje",
+    "app": "Programa neturi paskyrų. Ji veikia salės kompiuteryje ir laiko klubo nustatymus, sudėtis, rungtynes ir žurnalus savo aplanke. Windows ir Linux sistemose tas aplankas yra šalia programos, o Mac kompiuteryje aplanke Application Support.",
+    "appSends": "Prie kitų paslaugų ji jungiasi tik tada, kai jas nustatote:",
+    "appList": [
+      "YouTube, kai prisijungiate, kad kurtumėte transliacijas.",
+      "Portugalijos krepšinio federacijos duomenys per calendariofpb.pt, kai Portugalijos klubas nusprendžia iš ten gauti sudėtis ir tvarkaraštį.",
+      "OBS, tame pačiame kompiuteryje ar tinkle, per obs-websocket.",
+      "GitHub, kartą per dieną, kad patikrintų, ar išėjo naujesnė versija, tik jei nustatymuose įjungiate „Pranešti, kai išeis nauja versija“. Naujai įdiegta programa paklausia vieną kartą. Ji siunčia savo versijos numerį ir nieko apie klubą. Kai spustelėjate „Atnaujinti dabar“, ji atsisiunčia tą versiją iš GitHub Releases ir ją įdiegia.",
+      "Hallstream atsiliepimų paslauga, tik kai siunčiate žinutę iš skilties Pagalba. Ji sukuria viešą GitHub užklausą su jūsų žinute, versija, sistema, rezultato šaltiniu ir sporto šaka, todėl nerašykite joje nieko asmeniško."
+    ],
+    "logs": "Pirminis kodas gali po transliacijos siųsti kiekvienų rungtynių žurnalus į serverį, bet tik jei programa sukompiliuota su siuntimo raktu, o vieši leidimai kompiliuojami be jo. Programa be rakto tai parašo savo žurnale.",
+    "phone": "Valdymo skydelį ir rezultato puslapį galima atidaryti telefonu per salės Wi-Fi. Šis srautas lieka vietiniame tinkle ir reikalauja PIN.",
+    "googleH2": "Jūsų YouTube paskyra",
+    "googleUse": "Kai spustelėjate „Prijungti YouTube“, Google prašo leisti Hallstream valdyti jūsų YouTube paskyrą (aprėptis https://www.googleapis.com/auth/youtube). Programa šią prieigą naudoja tik tam, ką jums rodo valdymo skydelis:",
+    "googleList": [
+      "Nuskaito kanalo pavadinimą ir paveikslėlį, kad parodytų, kuris kanalas prijungtas.",
+      "Suranda arba sukuria vieną pakartotinai naudojamą srautą „Hallstream“ ir įrašo jo serverį bei raktą į OBS.",
+      "Sukuria kiekvienų rungtynių tiesioginę transliaciją su pavadinimu, aprašymu ir miniatiūra ir susieja ją su tuo srautu.",
+      "Po rungtynių padaro vaizdo įrašą neįtrauktą į sąrašą, o skiltis Transliacijos rodo ankstesnes kanalo transliacijas."
+    ],
+    "googleStore": "Prisijungimas, transliacijos raktas ir transliacijų sąrašas lieka salės kompiuteryje, programos aplanke. Windows sistemoje programa šį failą užšifruoja Windows naudotojui, o Mac ir Linux sistemose jį gali skaityti tik tas naudotojas. Niekas iš to nepasiekia nei mūsų, nei kitų. Hallstream neturi serverio, kuris tai gautų, nerodo reklamų, nieko neparduoda ir nemoko dirbtinio intelekto. Programa nedaro jokių suvestinių ar anonimizuotų šių duomenų kopijų.",
+    "googleDelete": "Mygtukas „Atjungti“ skiltyje Nustatymai > YouTube atšaukia prisijungimą Google paskyroje ir ištrina jį iš kompiuterio. Hallstream prieigą taip pat galite pašalinti savo Google paskyroje. Ištrynus programos aplanką, ištrinama visa kita. Kol to nepadarote, programa saugo prisijungimą, kad galėtų sukurti kitų rungtynių transliaciją, ir kaskart atidarius skiltį Transliacijos iš naujo gauna transliacijų sąrašą.",
+    "googleDeleteLink": "Google paskyros leidimai",
+    "googleLimited": "Hallstream naudoja ir perduoda iš Google API gautą informaciją laikydamasi",
+    "googleLimitedLink": "Google API paslaugų naudotojų duomenų politikos",
+    "googleLimitedEnd": ", įskaitant ribotojo naudojimo reikalavimus.",
+    "googleYt": "Hallstream naudoja YouTube API paslaugas. Prijungdami kanalą sutinkate su",
+    "googleYtTerms": "YouTube paslaugų teikimo sąlygomis",
+    "googleYtAnd": ", o",
+    "googleYtPrivacy": "Google privatumo politika",
+    "googleYtEnd": "aprašo, ką Google daro su jūsų duomenimis.",
+    "questionsH2": "Klausimai",
+    "questions": "Sukurkite užklausą",
+    "questionsLink": "GitHub"
+  },
+  "terms": {
+    "title": "Naudojimo sąlygos",
+    "description": "Hallstream naudojimo sąlygos: nemokama programinė įranga pagal AGPL-3.0, be garantijų, o prijungus kanalą galioja YouTube sąlygos.",
+    "h1": "Naudojimo sąlygos",
+    "intro": "Hallstream yra nemokama atvirojo kodo programinė įranga. Bet kas gali ją naudoti, keisti ir platinti pagal AGPL-3.0 licenciją, nieko nemokėdamas ir nekurdamas paskyros. Atnaujinta 2026 m. lapkričio 30 d.",
+    "licenceH2": "Licencija",
+    "licence": "GNU Affero General Public License, 3 versija, nustato, ką galite daryti su programa ir jos pirminiu kodu. Jei pakeičiate Hallstream ir platinate savo versiją arba leidžiate kitiems ja naudotis per tinklą, savo pakeitimus platinate pagal tą pačią licenciją.",
+    "licenceLink": "Skaityti licenciją GitHub",
+    "warrantyH2": "Jokių garantijų",
+    "warranty": "Hallstream teikiama tokia, kokia yra, be jokių garantijų. Ją kuria vienas žmogus laisvalaikiu. Transliacija gali nutrūkti, rezultatas gali būti neteisingas, o naujoje versijoje gali būti klaidų. Kiek leidžia įstatymai, Hallstream kūrėjai neatsako už jokius nuostolius, kilusius ja naudojantis.",
+    "clubH2": "Už ką atsako klubas",
+    "club": "Rungtynes transliuojantis klubas atsako už:",
+    "clubList": [
+      "Teisę jas transliuoti. Pasitikrinkite su savo federacija, lyga ir svečių klubu.",
+      "Pranešimą salėje esantiems žmonėms, kad rungtynės rodomos YouTube, ir jūsų šalies įstatymų reikalaujamą sutikimą, ypač žaidėjų iki 18 metų.",
+      "Viską, ką transliacija rodo ir groja, įskaitant muziką salėje, kurią YouTube gali nutildyti ar užblokuoti.",
+      "Klubo YouTube kanalą ir jo transliacijos raktą."
+    ],
+    "youtubeH2": "YouTube",
+    "youtube": "Hallstream naudoja YouTube API paslaugas. Prijungdami kanalą sutinkate laikytis",
+    "youtubeTerms": "YouTube paslaugų teikimo sąlygų",
+    "google": "Ką Google daro su jūsų duomenimis, aprašyta",
+    "googleLink": "Google privatumo politikoje",
+    "ours": "Ką programa daro su jūsų YouTube paskyra, aprašyta",
+    "oursLink": "privatumo puslapyje",
+    "changesH2": "Pakeitimai",
+    "changes": "Šios sąlygos gali keistis. Data viršuje rodo, kada jos keitėsi paskutinį kartą.",
+    "questionsH2": "Klausimai",
+    "questions": "Sukurkite užklausą",
+    "questionsLink": "GitHub"
+  },
+  "notFound": {
+    "title": "Puslapis nerastas",
+    "description": "Šio puslapio hallstream.com nėra.",
+    "h1": "Puslapis nerastas",
+    "body": "Šio puslapio čia nėra. Nuoroda gali būti sena arba su klaida.",
+    "home": "Eiti į pradžios puslapį"
+  }
+}

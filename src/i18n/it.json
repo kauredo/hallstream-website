@@ -1,0 +1,416 @@
+{
+  "common": {
+    "homeLabel": "Hallstream, home page",
+    "skip": "Vai al contenuto",
+    "nav": {
+      "label": "Principale",
+      "whatItDoes": "Cosa fa",
+      "onAir": "In onda",
+      "runningOrder": "Scaletta",
+      "github": "GitHub"
+    },
+    "lang": {
+      "label": "Lingua",
+      "name": "Italiano",
+      "short": "IT"
+    },
+    "download": {
+      "button": "Scarica per Windows",
+      "follow": "Segui la prima release su GitHub",
+      "released": "Gratis e open source. Versione {version}, {size}, da GitHub Releases.",
+      "releasedShort": "Gratis e open source. Versione {version}, {size}.",
+      "none": "Gratis e open source, per Windows, Mac e Linux. Nessuna release per ora.",
+      "smartScreen": "Windows potrebbe dire che l’app è di un editore sconosciuto. Clicca Ulteriori informazioni, poi Esegui comunque.",
+      "notWindows": "Hallstream gira su Windows. Le versioni per macOS e Linux sono in arrivo.",
+      "windows": "Windows",
+      "other": "Anche per",
+      "later": "Su Mac o Linux, le telecamere USB e le schede di acquisizione arriveranno più avanti. DroidCam e i telefoni tramite VDO.Ninja funzionano. Lo Stramatel Stream Box via Bluetooth è provato su Windows; su macOS e Linux non è ancora provato.",
+      "macos": {
+        "button": "Scarica per Mac",
+        "label": "Mac (Intel e Apple)",
+        "needs": "Un’unica app per Mac con Apple Silicon e Intel, su macOS 13 o successivo. Trascinala in Applicazioni. Al primo avvio chiede l’accesso al Bluetooth."
+      },
+      "linux": {
+        "button": "Scarica per Linux",
+        "label": "Linux (64 bit)",
+        "needs": "Per PC a 64 bit. Estrai l’archivio e avvia Hallstream. Serve un desktop con area di notifica e zenity per le finestre di dialogo."
+      }
+    },
+    "cta": "Trasmetti in diretta la prossima partita in casa.",
+    "og": {
+      "price": "Prezzo: gratis",
+      "platform": "Per Windows",
+      "guide": "Guida"
+    },
+    "footer": {
+      "contribute": "Chi vuole contribuire può aiutare con il supporto per un’altra console o un altro sport, una traduzione, o una prova durante una partita vera.",
+      "contributeLink": "Inizia su GitHub",
+      "maker": "Altro dallo stesso autore",
+      "product": "Prodotto",
+      "github": "GitHub",
+      "issues": "Segnala un problema",
+      "releases": "Release",
+      "privacy": "Privacy",
+      "terms": "Condizioni d’uso",
+      "guides": "Guide",
+      "consoles": "Console supportate",
+      "vsSl": "Hallstream e SL Live Stream a confronto",
+      "cameras": "Diretta con due o tre telecamere",
+      "language": "Lingua",
+      "licence": "Hallstream è gratuito e open source, con licenza AGPL-3.0."
+    }
+  },
+  "home": {
+    "title": "Hallstream: le partite del tuo club in diretta su YouTube",
+    "description": "App gratuita e open source per Windows, Mac e Linux, per club di basket, calcio a 5, pallamano, pallavolo e calcio. Legge il punteggio dalla console Stramatel, Daktronics o Bodet del palazzetto o da un telefono, lo mette in diretta nei colori del club e configura OBS e YouTube.",
+    "h1": "Le partite in casa del tuo club, in diretta su YouTube.",
+    "coverAlt": "Hallstream in onda: la grafica del punteggio Classico e il sottopancia di un giocatore sopra un campo da basket",
+    "coverCaption": "In onda con lo stile Classico: la grafica del punteggio e il sottopancia del giocatore che ha appena segnato.",
+    "lede": "Basta una persona al PC del palazzetto. Hallstream legge il punteggio dalla console del tabellone, disegna la grafica nei colori del tuo club e configura OBS e la diretta YouTube. Non serve creare un account e non c’è nessun tracciamento.",
+    "source": {
+      "h2": "Da dove arriva il punteggio",
+      "intro": "Hallstream legge il punteggio dalla console del palazzetto, quando c’è. In tutti gli altri casi basta un telefono al tavolo del segnapunti.",
+      "consoleH3": "Dalla console del palazzetto",
+      "console": "Uno Stramatel Stream Box, abbinato via Bluetooth. Punteggio, cronometro, falli e timeout arrivano da soli. Le console Daktronics e Bodet si collegano con un cavo seriale, ancora da provare.",
+      "consoleLink": "Console supportate",
+      "phoneH3": "Da un telefono al tavolo del segnapunti",
+      "phone": "In orizzontale, sulla pagina del segnapunti, per basket, calcio a 5, pallamano, pallavolo o calcio. Prende anche il posto della console se questa si blocca a metà partita.",
+      "scorerAlt": "La pagina del segnapunti sul telefono in orizzontale, con punti, cronometro, falli e timeout, e il cronometro in corsa",
+      "scorerCaption": "La pagina del segnapunti con il cronometro in corsa. Punti, falli e timeout si segnano con un tocco.",
+      "youthAlt": "Una partita di basket giovanile in un palazzetto, un allenatore con il pallone e i genitori in tribuna"
+    },
+    "does": {
+      "h2": "Cosa fa",
+      "rows": [
+        [
+          "Punteggio",
+          "Legge punteggio, cronometro, falli e timeout dallo Stramatel Stream Box del palazzetto via Bluetooth. La grafica del punteggio segue il tabellone."
+        ],
+        [
+          "Grafica",
+          "Grafica del punteggio, sottopancia per giocatori e telecronista, apertura, timeout, intervallo, risultato finale, sponsor, prossima partita e “torniamo subito”, nei colori del tuo club."
+        ],
+        [
+          "YouTube",
+          "Crea la diretta con titolo e miniatura. Dopo la partita rende il video non in elenco, così resta raggiungibile dal suo link ma fuori dalla home del canale. Trasmetti altrove? Inserisci invece il server RTMP e la chiave."
+        ],
+        [
+          "Pannello",
+          "Cambi schermata dal browser sul PC del palazzetto, o da qualsiasi telefono sullo stesso Wi-Fi con un PIN."
+        ]
+      ],
+      "more": [
+        [
+          "Sport",
+          "Basket, calcio a 5, pallamano, pallavolo e calcio, ognuno con le sue regole per periodi, set, falli, esclusioni e cartellini. Il segnapunti sul telefono copre tutti e cinque. La console è provata solo sul basket."
+        ],
+        [
+          "OBS",
+          "OBS Studio, l’app di streaming gratuita, si occupa della codifica. Prima installa la versione 31 o successiva. Hallstream la configura tramite obs-websocket, con una scena per ogni telecamera e la grafica sopra."
+        ],
+        [
+          "Telecamere",
+          "Fino a quattro. Ognuna può essere DroidCam, una webcam o una scheda di acquisizione, una sorgente già presente in OBS, o il browser di un telefono tramite VDO.Ninja, aperto da un codice QR nel pannello senza installare app. VDO.Ninja ha bisogno di internet. Il pannello cambia la telecamera in onda e ti avvisa quando un’immagine manca o è bloccata. Durante un timeout, una telecamera sulla panchina può riempire la finestra della schermata del timeout."
+        ],
+        [
+          "Rose e calendario",
+          "Scrivile tu o importa un CSV. I club di basket portoghesi possono scaricare entrambi dalla federazione. La prossima partita in calendario riempie la schermata “prossima partita”."
+        ],
+        [
+          "Offline",
+          "Dopo il primo caricamento, la grafica, il pannello e la pagina del segnapunti continuano a funzionare se internet nel palazzetto cade."
+        ],
+        [
+          "Modalità demo",
+          "Riproduce una partita inventata senza console collegata, così puoi impararlo a casa prima di sabato."
+        ],
+        [
+          "Lingue",
+          "L’app parla undici lingue: inglese britannico, portoghese europeo, spagnolo, francese, tedesco, italiano, sloveno, serbo, lituano, turco e greco. Scegline una nella prima configurazione o in Impostazioni. Altre possono arrivare come traduzioni della community."
+        ]
+      ],
+      "licenceTerm": "Licenza",
+      "licence": "Gratuito e open source con licenza AGPL-3.0. Il codice è su",
+      "licenceLink": "GitHub",
+      "panelAlt": "Le impostazioni dell’aspetto in onda nel pannello di controllo: un’anteprima con la grafica del punteggio e un sottopancia, e i cinque stili, Classico, Dorso, Colore del club, Targa smaltata e Parquet, ognuno con una riga di descrizione",
+      "panelCaption": "La scelta dello stile nel pannello di controllo, in “Aspetto in onda”."
+    },
+    "air": {
+      "h2": "In onda",
+      "intro": "Cinque stili per la grafica, dalla grafica del punteggio al risultato finale. Scegline uno nel pannello di controllo.",
+      "looksLabel": "Stili della grafica del punteggio",
+      "looks": [
+        [
+          "classico",
+          "Classico",
+          "",
+          "La grafica del punteggio Classico e il sottopancia di un giocatore sopra un campo",
+          ""
+        ],
+        [
+          "lombada",
+          "Dorso",
+          "",
+          "La grafica del punteggio Dorso sopra un campo",
+          ""
+        ],
+        [
+          "cor-final",
+          "Colore del club",
+          "",
+          "La schermata del risultato finale nello stile Colore del club",
+          "Il risultato finale nello stile Colore del club, con il punteggio per quarto e gli sponsor in basso."
+        ],
+        [
+          "placa",
+          "Targa smaltata",
+          "",
+          "La grafica del punteggio Targa smaltata sopra un campo",
+          ""
+        ],
+        [
+          "pavilhao",
+          "Parquet",
+          "",
+          "La grafica del punteggio Parquet sopra un campo",
+          ""
+        ]
+      ],
+      "options": "Metti la grafica in uno dei sei punti lungo il bordo superiore o inferiore dell’immagine, dall’85% al 125% della dimensione, con i colori di risalto del tuo club e una foto del tuo palazzetto."
+    },
+    "order": {
+      "h2": "Scaletta",
+      "intro": "Una partita in casa con palla a due alle 19:00, gestita da un solo volontario al PC del palazzetto.",
+      "steps": [
+        [
+          "La settimana prima",
+          "Installa",
+          "Scarica Hallstream sul PC del palazzetto e aprilo. Prova una volta la modalità demo, così la sera della partita il pannello ti è già familiare."
+        ],
+        [
+          "18:15",
+          "Collega OBS",
+          "Attiva obs-websocket. Hallstream crea una scena per ogni telecamera, con la grafica sopra."
+        ],
+        [
+          "18:30",
+          "Scegli la partita",
+          "Scegli la partita di stasera dal tuo elenco, scritto a mano, importato o scaricato dalla federazione."
+        ],
+        [
+          "18:55",
+          "Vai in diretta",
+          "Hallstream crea la diretta YouTube. Metti in onda l’apertura mentre le squadre si riscaldano."
+        ]
+      ],
+      "tip": [
+        "19:00",
+        "Palla a due"
+      ]
+    },
+    "later": {
+      "h2": "In arrivo",
+      "intro": "Queste sono in lavorazione:",
+      "items": [
+        "Fair-Play e altre console via cavo"
+      ]
+    }
+  },
+  "consoles": {
+    "title": "Console supportate: quali tabelloni legge Hallstream",
+    "ogTitle": "Console supportate",
+    "description": "Hallstream legge i tabelloni Stramatel tramite lo Stramatel Stream Box via Bluetooth, provato solo in partite di basket vere, e le console Daktronics e Bodet via cavo seriale, ancora da provare. Ogni palazzetto può invece segnare tutti e cinque gli sport su un telefono.",
+    "crumbHome": "Hallstream",
+    "crumbGuides": "Guide",
+    "crumbLabel": "Percorso",
+    "h1": "Console supportate",
+    "answer": "Hallstream legge punteggio, cronometro, falli e timeout dai tabelloni Stramatel tramite lo Stramatel Stream Box, via Bluetooth, e questo è provato in partite di basket vere. Un palazzetto senza una console supportata può tenere il punteggio su un telefono al tavolo del segnapunti; quella pagina è nuova e non è ancora stata usata in una partita. Copre basket, calcio a 5, pallamano, pallavolo e calcio. Sulla console è provato solo il basket. Calcio a 5, pallamano, pallavolo e calcio restano da provare finché qualcuno non registra una partita vera. Hallstream legge anche una Daktronics All Sport 5000 (basket, pallavolo) e una Bodet Scorepad (basket, pallamano) con un cavo seriale RS-232; quei codici vengono dai manuali e nessuna console vera è ancora stata letta. Cerchiamo aiuto per Fair-Play.",
+    "checked": "Ultimo controllo: 27 novembre 2026.",
+    "tableH2": "Console per console",
+    "cols": [
+      "Console",
+      "Collegamento",
+      "Sport",
+      "Stato"
+    ],
+    "rows": [
+      [
+        "Tabelloni Stramatel, tramite lo Stramatel Stream Box",
+        "Bluetooth",
+        "Basket",
+        "provata"
+      ],
+      [
+        "Stramatel Stream Box, modalità pallamano, pallavolo e hockey",
+        "Bluetooth",
+        "Pallamano, pallavolo, hockey",
+        "pronta"
+      ],
+      [
+        "Daktronics All Sport 5000",
+        "Seriale RS-232, tramite un adattatore USB",
+        "Basket, pallavolo",
+        "pronta"
+      ],
+      [
+        "Fair-Play",
+        "Seriale RS-232",
+        "Da confermare",
+        "cercata"
+      ],
+      [
+        "Bodet Scorepad",
+        "Seriale RS-232, tramite un’interfaccia da RJ45 a RS232",
+        "Basket, pallamano",
+        "pronta"
+      ],
+      [
+        "Qualsiasi console, o nessuna: un telefono al tavolo del segnapunti, sulla pagina del segnapunti",
+        "Il browser del telefono",
+        "Basket, calcio a 5, pallamano, pallavolo, calcio",
+        "nuova"
+      ]
+    ],
+    "status": {
+      "tested": "Provata in partite vere",
+      "ready": "Codici letti, serve una partita registrata",
+      "new": "Nuova, non ancora usata in una partita",
+      "wanted": "Cercata, non ancora iniziata"
+    },
+    "sportsH2": "Sport per sport",
+    "sportsIntro": "Il segnapunti sul telefono funziona per tutti e cinque gli sport. Solo il basket è stato provato su una console. Cerchiamo aiuto: registra una partita di un altro sport e apri una issue.",
+    "sportsCols": [
+      "Sport",
+      "Segnapunti sul telefono",
+      "Console Stramatel",
+      "Console via cavo"
+    ],
+    "sportsRows": [
+      [
+        "Basket",
+        "Sì",
+        "Provata in partite vere",
+        "Daktronics, Bodet: codici letti, da provare"
+      ],
+      [
+        "Calcio a 5",
+        "Sì",
+        "Da provare. Cerchiamo aiuto: registra una partita.",
+        "Nessun formato per ora"
+      ],
+      [
+        "Pallamano",
+        "Sì",
+        "Codici letti, da provare. Cerchiamo aiuto: registra una partita.",
+        "Bodet: codici letti, da provare"
+      ],
+      [
+        "Pallavolo",
+        "Sì",
+        "Codici letti, da provare. Cerchiamo aiuto: registra una partita.",
+        "Daktronics: codici letti, da provare"
+      ],
+      [
+        "Calcio",
+        "Sì",
+        "Da provare. Cerchiamo aiuto: registra una partita.",
+        "Solo telefono"
+      ]
+    ],
+    "missingH2": "La tua console non è nell’elenco?",
+    "missing": "Hallstream impara una console leggendo quello che invia durante una partita. Per aggiungerne una, chi contribuisce deve conoscere marca, modello e tipo di collegamento, e più avanti avere la registrazione di una sessione vera su cui provare il decoder. “Registra la console”, nella scheda Punteggio dell’app, salva una sessione dallo Stream Box o dal cavo; allega il file a una issue con i dettagli qui sotto. Calcio a 5, pallamano, pallavolo e calcio sulla console hanno bisogno ciascuno di una partita registrata prima di contare come provati.",
+    "stepsBefore": "Apri una issue su",
+    "stepsLink": "GitHub",
+    "stepsAfter": "con marca e modello della console.",
+    "steps": [
+      "Indica come si collega (Bluetooth, seriale, o un box in mezzo) e quali sport ci gestisce il tuo palazzetto.",
+      "Più avanti, quando arriverà la modalità di registrazione, registra una partita e allega il file alla issue."
+    ],
+    "relatedH2": "Guide correlate",
+    "relatedScore": "Da dove arriva il punteggio: console o telefono"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "Cosa raccolgono hallstream.com e l’app Hallstream: conteggi delle visite senza cookie sul sito e, nell’app, solo ciò a cui la colleghi.",
+    "h1": "Privacy",
+    "intro": "Hallstream non ci invia niente. Parla con YouTube, il calendario della federazione e OBS solo quando li configuri. Questo sito non usa cookie. Aggiornato il 1° dicembre 2026.",
+    "siteH2": "Su questo sito",
+    "site": "Vercel Web Analytics conta le visite. Registra la pagina, il sito di provenienza, il tuo paese, e il tipo di browser e di dispositivo. Riconosce una visita da un hash della richiesta che Vercel cancella dopo 24 ore, e non usa cookie. Non c’è pubblicità.",
+    "siteLink": "I dettagli di Vercel",
+    "ga": "Google Analytics funziona con l’archiviazione disattivata (modalità di consenso, tutti i tipi negati), quindi non usa cookie e non distingue una visita dall’altra. Google riceve comunque ogni richiesta, con l’indirizzo IP e i dati del browser, e da queste conta le pagine viste e i clic sul pulsante di download.",
+    "count": "Il server aggiunge anche ogni pagina che apri al nostro conteggio giornaliero. Tiene la pagina e il totale del giorno, e niente su di te: nessun indirizzo, nessun cookie, nessun dato del browser. Una visita che arriva da un assistente AI, come ChatGPT, registra anche il nome dell’assistente.",
+    "hosting": "Il sito è ospitato su Vercel, che tiene i normali log del server (indirizzo IP, ora, pagina) per far funzionare e proteggere il servizio.",
+    "appH2": "Nell’app",
+    "app": "L’app non ha account. Gira sul PC del palazzetto e tiene le impostazioni del club, le rose, le partite e i log in una sua cartella. Quella cartella sta accanto al programma su Windows e Linux, e in Application Support su Mac.",
+    "appSends": "Si collega ad altri servizi solo quando li configuri:",
+    "appList": [
+      "YouTube, quando accedi per creare le dirette.",
+      "I dati della federazione portoghese di basket, tramite calendariofpb.pt, quando un club portoghese sceglie di scaricare da lì rose e calendario.",
+      "OBS, sullo stesso PC o sulla stessa rete, tramite obs-websocket.",
+      "GitHub, una volta al giorno, per vedere se è uscita una versione più recente, solo se attivi “Avvisami quando esce una nuova versione” in Impostazioni. Una nuova installazione lo chiede una volta. Invia il suo numero di versione e niente sul club. Quando clicchi “Aggiorna ora”, scarica quella versione da GitHub Releases e la installa.",
+      "Il servizio di feedback di Hallstream, solo quando invii un messaggio da Aiuto. Apre una issue pubblica su GitHub con il tuo messaggio, la versione, il sistema, la fonte del punteggio e lo sport, quindi non scriverci niente di personale."
+    ],
+    "logs": "Il codice sorgente può inviare i log di ogni partita a un server dopo la diretta, ma solo se viene compilato con una chiave di invio, e le release pubbliche sono compilate senza. Un programma compilato senza la chiave lo scrive nel proprio log.",
+    "phone": "Il pannello di controllo e la pagina del segnapunti si possono aprire da un telefono sul Wi-Fi del palazzetto. Quel traffico resta sulla rete locale e richiede il PIN.",
+    "googleH2": "Il tuo account YouTube",
+    "googleUse": "Quando clicchi Collega a YouTube, Google ti chiede di permettere a Hallstream di gestire il tuo account YouTube (l’ambito https://www.googleapis.com/auth/youtube). L’app usa quell’accesso solo per ciò che ti mostra il pannello di controllo:",
+    "googleList": [
+      "Legge il nome e l’immagine del canale, per mostrare quale canale è collegato.",
+      "Trova o crea uno stream riutilizzabile chiamato “Hallstream” e mette il suo server e la sua chiave in OBS.",
+      "Crea la diretta di ogni partita con titolo, descrizione e miniatura, e la collega a quello stream.",
+      "Dopo la partita rende il video non in elenco, e la scheda Dirette elenca le dirette passate del canale."
+    ],
+    "googleStore": "L’accesso, la chiave dello stream e l’elenco delle dirette restano sul PC del palazzetto, nella cartella dell’app. Su Windows l’app cifra quel file per l’utente Windows, e su Mac o Linux solo quell’utente può leggerlo. Niente di tutto questo arriva a noi o ad altri. Hallstream non ha un server che lo riceve, non mostra pubblicità, non vende niente e non ci addestra nessuna AI. L’app non crea copie aggregate o anonimizzate di questi dati.",
+    "googleDelete": "Scollega, in Impostazioni > YouTube, revoca l’accesso presso Google e lo cancella dal PC. Puoi anche rimuovere l’accesso di Hallstream dal tuo Account Google. Eliminando la cartella dell’app si cancella il resto. Finché non fai una di queste cose, l’app tiene l’accesso per poter creare la diretta della partita successiva, e scarica di nuovo l’elenco delle dirette ogni volta che apri la scheda Dirette.",
+    "googleDeleteLink": "Autorizzazioni dell’Account Google",
+    "googleLimited": "L’uso e il trasferimento da parte di Hallstream delle informazioni ricevute dalle API di Google rispettano le",
+    "googleLimitedLink": "Norme relative ai dati utente dei servizi API di Google",
+    "googleLimitedEnd": ", inclusi i requisiti di Uso limitato.",
+    "googleYt": "Hallstream usa i servizi API di YouTube. Collegando un canale accetti i",
+    "googleYtTerms": "Termini di servizio di YouTube",
+    "googleYtAnd": ", e le",
+    "googleYtPrivacy": "Norme sulla privacy di Google",
+    "googleYtEnd": "spiegano cosa fa Google con i tuoi dati.",
+    "questionsH2": "Domande",
+    "questions": "Apri una issue su",
+    "questionsLink": "GitHub"
+  },
+  "terms": {
+    "title": "Condizioni d’uso",
+    "description": "Le condizioni per usare Hallstream: software libero con licenza AGPL-3.0, senza garanzia, e i termini di YouTube quando colleghi un canale.",
+    "h1": "Condizioni d’uso",
+    "intro": "Hallstream è software libero e open source. Chiunque può usarlo, modificarlo e condividerlo con la licenza AGPL-3.0, senza pagare niente e senza creare un account. Aggiornate il 30 novembre 2026.",
+    "licenceH2": "La licenza",
+    "licence": "La GNU Affero General Public License, versione 3, stabilisce cosa puoi fare con il programma e il suo codice sorgente. Se modifichi Hallstream e condividi la tua versione, o la fai usare ad altri tramite una rete, condividi le tue modifiche con la stessa licenza.",
+    "licenceLink": "Leggi la licenza su GitHub",
+    "warrantyH2": "Nessuna garanzia",
+    "warranty": "Hallstream è fornito così com’è, senza garanzia. Lo fa una persona nel tempo libero. Una diretta può cadere, un punteggio può essere sbagliato e una nuova versione può avere dei bug. Nei limiti consentiti dalla legge, chi fa Hallstream non risponde di alcuna perdita derivante dal suo uso.",
+    "clubH2": "Di cosa si occupa il club",
+    "club": "Il club che trasmette una partita è responsabile di:",
+    "clubList": [
+      "Avere il diritto di trasmetterla. Verifica con la tua federazione, la tua lega e il club ospite.",
+      "Avvisare le persone nel palazzetto che la partita è su YouTube, e raccogliere il consenso che chiede la legge del tuo paese, soprattutto per i giocatori minorenni.",
+      "Tutto ciò che la diretta mostra e riproduce, compresa la musica nel palazzetto, che YouTube può silenziare o bloccare.",
+      "Il canale YouTube del club e la sua chiave dello stream."
+    ],
+    "youtubeH2": "YouTube",
+    "youtube": "Hallstream usa i servizi API di YouTube. Collegando un canale, accetti di essere vincolato dai",
+    "youtubeTerms": "Termini di servizio di YouTube",
+    "google": "Cosa fa Google con i tuoi dati è spiegato nelle",
+    "googleLink": "Norme sulla privacy di Google",
+    "ours": "Cosa fa l’app con il tuo account YouTube è spiegato nella",
+    "oursLink": "pagina sulla privacy",
+    "changesH2": "Modifiche",
+    "changes": "Queste condizioni possono cambiare. La data in alto indica l’ultima modifica.",
+    "questionsH2": "Domande",
+    "questions": "Apri una issue su",
+    "questionsLink": "GitHub"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "description": "Questa pagina non esiste su hallstream.com.",
+    "h1": "Pagina non trovata",
+    "body": "Questa pagina non c’è. Il link potrebbe essere vecchio o contenere un errore di battitura.",
+    "home": "Vai alla home page"
+  }
+}

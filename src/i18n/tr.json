@@ -1,0 +1,416 @@
+{
+  "common": {
+    "homeLabel": "Hallstream ana sayfa",
+    "skip": "İçeriğe geç",
+    "nav": {
+      "label": "Ana menü",
+      "whatItDoes": "Ne yapar",
+      "onAir": "Yayında",
+      "runningOrder": "Akış",
+      "github": "GitHub"
+    },
+    "lang": {
+      "label": "Dil",
+      "name": "Türkçe",
+      "short": "TR"
+    },
+    "download": {
+      "button": "Windows için indir",
+      "follow": "İlk sürümü GitHub’da takip edin",
+      "released": "Ücretsiz, açık kaynak. Sürüm {version}, {size}, GitHub Releases’tan.",
+      "releasedShort": "Ücretsiz, açık kaynak. Sürüm {version}, {size}.",
+      "none": "Windows, Mac ve Linux için ücretsiz ve açık kaynak. Henüz sürüm yok.",
+      "smartScreen": "Windows uygulamanın bilinmeyen bir yayımcıdan geldiğini söyleyebilir. Ek bilgi’ye, sonra Yine de çalıştır’a tıklayın.",
+      "notWindows": "Hallstream Windows’ta çalışır. macOS ve Linux sürümleri geliyor.",
+      "windows": "Windows",
+      "other": "Diğer sistemler",
+      "later": "Mac veya Linux’ta USB ve yakalama kartı kameraları daha sonra gelecek. DroidCam ve VDO.Ninja üzerinden telefonlar çalışıyor. Bluetooth ile Stramatel Stream Box Windows’ta test edildi; macOS ve Linux’ta test edilmedi.",
+      "macos": {
+        "button": "Mac için indir",
+        "label": "Mac (Intel ve Apple)",
+        "needs": "Apple Silicon ve Intel Mac’ler için tek uygulama, macOS 13 veya üstü. Uygulamalar klasörüne sürükleyin. İlk açılışta Bluetooth erişimi ister."
+      },
+      "linux": {
+        "button": "Linux için indir",
+        "label": "Linux (64 bit)",
+        "needs": "64 bit bilgisayarlar için. Arşivi çıkarın ve Hallstream’i çalıştırın. Sistem tepsisi olan bir masaüstü ve iletişim kutuları için zenity gerekir."
+      }
+    },
+    "cta": "Bir sonraki iç saha maçını yayınlayın.",
+    "og": {
+      "price": "Fiyat: ücretsiz",
+      "platform": "Windows için",
+      "guide": "Kılavuz"
+    },
+    "footer": {
+      "contribute": "Katkıda bulunmak isteyenler başka bir konsol veya spor desteği, bir çeviri ya da gerçek bir maçta test ile yardım edebilir.",
+      "contributeLink": "GitHub’dan başlayın",
+      "maker": "Geliştiricinin diğer işleri",
+      "product": "Ürün",
+      "github": "GitHub",
+      "issues": "Sorun bildir",
+      "releases": "Sürümler",
+      "privacy": "Gizlilik",
+      "terms": "Kullanım şartları",
+      "guides": "Kılavuzlar",
+      "consoles": "Desteklenen konsollar",
+      "vsSl": "Hallstream ve SL Live Stream karşılaştırması",
+      "cameras": "İki veya üç kamerayla yayın",
+      "language": "Dil",
+      "licence": "Hallstream, AGPL-3.0 lisansıyla ücretsiz ve açık kaynaktır."
+    }
+  },
+  "home": {
+    "title": "Hallstream: iç saha maçlarını YouTube’da canlı yayınlayın",
+    "description": "Kulüpler için ücretsiz, açık kaynak canlı yayın uygulaması: skoru tabeladan veya telefondan okur, kulüp renklerinde yayına koyar, OBS ve YouTube’u kurar.",
+    "h1": "Kulübünüzün iç saha maçları, YouTube’da canlı.",
+    "coverAlt": "Yayında Hallstream: basketbol sahasının üzerinde Klasik skor kutusu ve oyuncu alt bandı",
+    "coverCaption": "Klasik görünümle yayında: skor kutusu ve az önce sayı atan oyuncunun alt bandı.",
+    "lede": "Salonun bilgisayarında tek bir kişi yönetir. Skoru skor tabelası konsolunuzdan okur, grafikleri kulübünüzün renklerinde çizer, OBS’yi ve YouTube yayınını kurar. Hesap açmanız gerekmez, takip de yok.",
+    "source": {
+      "h2": "Skor nereden geliyor",
+      "intro": "Salonda bir konsol varsa Hallstream skoru ondan okur. Diğer her durumda skor masasındaki bir telefon yeter.",
+      "consoleH3": "Salonun konsolundan",
+      "console": "Bluetooth ile eşleştirilmiş bir Stramatel Stream Box. Skor, saat, fauller ve molalar kendiliğinden gelir. Daktronics ve Bodet konsolları seri kabloyla bağlanır, henüz test edilmedi.",
+      "consoleLink": "Desteklenen konsollar",
+      "phoneH3": "Skor masasındaki bir telefondan",
+      "phone": "Telefon yan tutulur, skor sayfası açıktır; basketbol, futsal, hentbol, voleybol veya futbol için. Konsol maç ortasında devre dışı kalırsa telefon devralır.",
+      "scorerAlt": "Yatay tutulan telefonda skor sayfası: sayılar, saat, fauller ve molalar, saat işliyor",
+      "scorerCaption": "Saat işlerken skor sayfası. Sayı, faul ve mola birer dokunuşla girilir.",
+      "youthAlt": "Spor salonunda bir altyapı basketbol maçı, topu tutan bir antrenör ve tribünlerde veliler"
+    },
+    "does": {
+      "h2": "Ne yapar",
+      "rows": [
+        [
+          "Skor",
+          "Skoru, saati, faulleri ve molaları salonun Stramatel Stream Box’ından Bluetooth ile okur. Skor kutusu tabelayı takip eder."
+        ],
+        [
+          "Grafikler",
+          "Skor kutusu, oyuncu ve yorumcu alt bantları, açılış, mola, devre arası, maç sonucu, sponsorlar, sonraki maç ve “birazdan dönüyoruz”, hepsi kulübünüzün renklerinde."
+        ],
+        [
+          "YouTube",
+          "Canlı yayını başlığı ve küçük resmiyle oluşturur. Maçtan sonra videoyu liste dışı yapar, böylece video bağlantısında kalır ve kanalınızın ana sayfasında görünmez. Başka bir yere mi yayın yapıyorsunuz? Onun yerine RTMP sunucusunu ve anahtarını girin."
+        ],
+        [
+          "Panel",
+          "Ekranları salon bilgisayarındaki tarayıcıdan veya aynı Wi-Fi ağındaki herhangi bir telefondan PIN ile değiştirin."
+        ]
+      ],
+      "more": [
+        [
+          "Sporlar",
+          "Basketbol, futsal, hentbol, voleybol ve futbol; her birinin periyot, set, faul, uzaklaştırma ve kart kuralları ayrı. Telefonla skor tutma beşini de kapsar. Konsol yalnızca basketbolda test edildi."
+        ],
+        [
+          "OBS",
+          "Kodlamayı ücretsiz yayın uygulaması OBS Studio yapar. Önce 31 veya daha yeni bir sürümünü kurun. Hallstream onu obs-websocket üzerinden kurar: her kamera için bir sahne, üstünde overlay."
+        ],
+        [
+          "Kameralar",
+          "En fazla dört. Her biri DroidCam, bir web kamerası veya yakalama cihazı, OBS’de zaten olan bir kaynak ya da paneldeki QR koduyla açılan, uygulama kurmayı gerektirmeyen bir telefon tarayıcısı (VDO.Ninja) olabilir. VDO.Ninja internet ister. Panel yayındaki kamerayı değiştirir ve bir görüntü kaybolunca veya donunca size haber verir. Mola sırasında yedek kulübesindeki bir kamera, mola ekranındaki pencereyi doldurabilir."
+        ],
+        [
+          "Kadrolar ve fikstür",
+          "Elle girin veya bir CSV içe aktarın. Portekizli basketbol kulüpleri ikisini de federasyondan çekebilir. Sıradaki maç “sonraki maç” ekranını doldurur."
+        ],
+        [
+          "İnternetsiz",
+          "İlk yüklemeden sonra salonun interneti gitse de grafikler, panel ve skor sayfası çalışmaya devam eder."
+        ],
+        [
+          "Demo modu",
+          "Konsol bağlı olmadan uydurma bir maç oynatır, böylece cumartesiden önce evde öğrenebilirsiniz."
+        ],
+        [
+          "Diller",
+          "Uygulama on bir dil konuşur: İngiliz İngilizcesi, Avrupa Portekizcesi, İspanyolca, Fransızca, Almanca, İtalyanca, Slovence, Sırpça, Litvanca, Türkçe ve Yunanca. Birini ilk kurulumda veya Ayarlar’da seçin. Topluluk çevirileriyle başka diller de gelebilir."
+        ]
+      ],
+      "licenceTerm": "Lisans",
+      "licence": "AGPL-3.0 lisansıyla ücretsiz ve açık kaynak. Kaynak kodu şurada:",
+      "licenceLink": "GitHub",
+      "panelAlt": "Kontrol panelindeki yayın görünümü ayarları: skor kutusu ve alt bant içeren bir önizleme ve her biri tek satırlık açıklamalı beş stil: Klasik, Sırt, Kulüp Rengi, Emaye Tabela ve Salon Parkesi",
+      "panelCaption": "Kontrol panelindeki görünüm seçici, “Aparência no ar” başlığı altında."
+    },
+    "air": {
+      "h2": "Yayında",
+      "intro": "Skor kutusundan maç sonucuna kadar grafikler için beş görünüm. Birini kontrol panelinden seçin.",
+      "looksLabel": "Skor kutusu görünümleri",
+      "looks": [
+        [
+          "classico",
+          "Klasik",
+          "",
+          "Saha üzerinde Klasik skor kutusu ve oyuncu alt bandı",
+          ""
+        ],
+        [
+          "lombada",
+          "Sırt",
+          "",
+          "Saha üzerinde Sırt skor kutusu",
+          ""
+        ],
+        [
+          "cor-final",
+          "Kulüp Rengi",
+          "",
+          "Kulüp Rengi görünümünde maç sonucu ekranı",
+          "Kulüp Rengi görünümünde maç sonucu: periyot periyot skor ve altta sponsorlar."
+        ],
+        [
+          "placa",
+          "Emaye Tabela",
+          "",
+          "Saha üzerinde Emaye Tabela skor kutusu",
+          ""
+        ],
+        [
+          "pavilhao",
+          "Salon Parkesi",
+          "",
+          "Saha üzerinde Salon Parkesi skor kutusu",
+          ""
+        ]
+      ],
+      "options": "Skor kutusunu görüntünün üstünde veya altında altı konumdan birine, %85 ile %125 arası boyutta koyun; kulübünüzün vurgu renkleri ve salonunuzun bir fotoğrafıyla."
+    },
+    "order": {
+      "h2": "Akış",
+      "intro": "Başlama saati 19:00 olan bir iç saha maçı, salon bilgisayarında tek bir gönüllünün yönettiği haliyle.",
+      "steps": [
+        [
+          "Bir hafta önce",
+          "Kurulum",
+          "Hallstream’i salondaki bilgisayara indirip açın. Demo modunu bir kez deneyin, böylece maç akşamı panel size tanıdık gelir."
+        ],
+        [
+          "18:15",
+          "OBS’yi bağlayın",
+          "obs-websocket’i açın. Hallstream her kamera için üstünde overlay olan bir sahne kurar."
+        ],
+        [
+          "18:30",
+          "Maçı seçin",
+          "Bu akşamın maçını elle girdiğiniz, içe aktardığınız veya federasyondan çektiğiniz listeden seçin."
+        ],
+        [
+          "18:55",
+          "Yayına çıkın",
+          "Hallstream YouTube yayınını oluşturur. Takımlar ısınırken açılış ekranını gösterin."
+        ]
+      ],
+      "tip": [
+        "19:00",
+        "Başlama"
+      ]
+    },
+    "later": {
+      "h2": "Yakında",
+      "intro": "Yoldakiler:",
+      "items": [
+        "Fair-Play ve kabloyla bağlanan başka konsollar"
+      ]
+    }
+  },
+  "consoles": {
+    "title": "Desteklenen konsollar: hangi skor tabelaları okunuyor",
+    "ogTitle": "Desteklenen konsollar",
+    "description": "Hallstream, Stramatel tabelalarını Stream Box ile Bluetooth’tan okur; Daktronics ve Bodet seri kabloyla, henüz test edilmedi. Skor telefonla da tutulur.",
+    "crumbHome": "Hallstream",
+    "crumbGuides": "Kılavuzlar",
+    "crumbLabel": "Gezinti yolu",
+    "h1": "Desteklenen konsollar",
+    "answer": "Hallstream skoru, saati, faulleri ve molaları Stramatel skor tabelalarından Stramatel Stream Box aracılığıyla Bluetooth ile okur ve bu, gerçek basketbol maçlarında test edildi. Desteklenen bir konsolu olmayan salonlar skoru skor masasındaki bir telefonla tutabilir; bu sayfa yeni ve henüz bir maçta kullanılmadı. Basketbol, futsal, hentbol, voleybol ve futbolu kapsar. Konsolda yalnızca basketbol test edildi. Futsal, hentbol, voleybol ve futbol, biri gerçek bir maç kaydedene kadar test edilmemiş sayılır. Hallstream ayrıca seri RS-232 kabloyla bir Daktronics All Sport 5000 (basketbol, voleybol) ve bir Bodet Scorepad (basketbol, hentbol) okur; bu kodlar kılavuzlardan alındı ve henüz gerçek bir konsol okunmadı. Fair-Play için yardım aranıyor.",
+    "checked": "Son kontrol: 27 Kasım 2026.",
+    "tableH2": "Konsol konsol",
+    "cols": [
+      "Konsol",
+      "Bağlantı",
+      "Sporlar",
+      "Durum"
+    ],
+    "rows": [
+      [
+        "Stramatel Stream Box aracılığıyla Stramatel skor tabelaları",
+        "Bluetooth",
+        "Basketbol",
+        "tested"
+      ],
+      [
+        "Stramatel Stream Box, hentbol, voleybol ve hokey modları",
+        "Bluetooth",
+        "Hentbol, voleybol, hokey",
+        "ready"
+      ],
+      [
+        "Daktronics All Sport 5000",
+        "USB adaptörüyle seri RS-232",
+        "Basketbol, voleybol",
+        "ready"
+      ],
+      [
+        "Fair-Play",
+        "Seri RS-232",
+        "Netleşecek",
+        "wanted"
+      ],
+      [
+        "Bodet Scorepad",
+        "RJ45-RS232 arayüzüyle seri RS-232",
+        "Basketbol, hentbol",
+        "ready"
+      ],
+      [
+        "Herhangi bir konsol veya hiç konsol yok: skor masasında, skor sayfası açık bir telefon",
+        "Telefonun tarayıcısı",
+        "Basketbol, futsal, hentbol, voleybol, futbol",
+        "new"
+      ]
+    ],
+    "status": {
+      "tested": "Gerçek maçlarda test edildi",
+      "ready": "Kodlar okundu, kayıtlı bir maç gerekiyor",
+      "new": "Yeni, henüz bir maçta kullanılmadı",
+      "wanted": "Aranıyor, başlanmadı"
+    },
+    "sportsH2": "Spor spor",
+    "sportsIntro": "Telefonla skor tutma beş sporun hepsinde çalışır. Konsolda yalnızca basketbol test edildi. Yardım aranıyor: başka bir sporda bir maç kaydedin ve bir konu açın.",
+    "sportsCols": [
+      "Spor",
+      "Telefonla skor",
+      "Stramatel konsolu",
+      "Kablolu konsol"
+    ],
+    "sportsRows": [
+      [
+        "Basketbol",
+        "Evet",
+        "Gerçek maçlarda test edildi",
+        "Daktronics, Bodet: kodlar okundu, test edilmedi"
+      ],
+      [
+        "Futsal",
+        "Evet",
+        "Test edilmedi. Yardım aranıyor: bir maç kaydedin.",
+        "Henüz düzen yok"
+      ],
+      [
+        "Hentbol",
+        "Evet",
+        "Kodlar okundu, test edilmedi. Yardım aranıyor: bir maç kaydedin.",
+        "Bodet: kodlar okundu, test edilmedi"
+      ],
+      [
+        "Voleybol",
+        "Evet",
+        "Kodlar okundu, test edilmedi. Yardım aranıyor: bir maç kaydedin.",
+        "Daktronics: kodlar okundu, test edilmedi"
+      ],
+      [
+        "Futbol",
+        "Evet",
+        "Test edilmedi. Yardım aranıyor: bir maç kaydedin.",
+        "Yalnızca telefon"
+      ]
+    ],
+    "missingH2": "Konsolunuz listede yok mu?",
+    "missing": "Hallstream bir konsolu, maç sırasında gönderdiklerini okuyarak öğrenir. Yeni bir konsol eklemek için katkıda bulunacak kişinin markayı, modeli ve bağlantı şeklini, daha sonra da çözücüyü test etmek için gerçek bir oturumun kaydını bilmesi gerekir. Uygulamanın Skor kaynağı sekmesindeki “Konsolu kaydet”, Stream Box’tan veya kablodan gelen bir oturumu kaydeder; dosyayı aşağıdaki bilgilerle birlikte bir konuya ekleyin. Konsolda futsal, hentbol, voleybol ve futbolun test edilmiş sayılması için her biri kayıtlı bir maç gerektirir.",
+    "stepsBefore": "Konsolun markası ve modeliyle",
+    "stepsLink": "GitHub",
+    "stepsAfter": "üzerinde bir konu açın.",
+    "steps": [
+      "Nasıl bağlandığını (Bluetooth, seri veya araya giren bir kutu) ve salonunuzda hangi sporlar için kullanıldığını yazın.",
+      "Daha sonra, kayıt modu çıkınca bir maç kaydedin ve dosyayı konuya ekleyin."
+    ],
+    "relatedH2": "İlgili kılavuzlar",
+    "relatedScore": "Skor nereden gelir: konsol veya telefon"
+  },
+  "privacy": {
+    "title": "Gizlilik",
+    "description": "hallstream.com ve Hallstream uygulaması ne toplar: sitede çerezsiz ziyaret sayımı, uygulamada yalnızca bağladığınız servisler.",
+    "h1": "Gizlilik",
+    "intro": "Hallstream bize hiçbir şey göndermez. YouTube, federasyon takvimi ve OBS ile yalnızca siz bunları kurduğunuzda konuşur. Bu site çerez kullanmaz. Güncelleme: 1 Aralık 2026.",
+    "siteH2": "Bu web sitesinde",
+    "site": "Vercel Web Analytics ziyaretleri sayar. Sayfayı, yönlendiren siteyi, ülkenizi, tarayıcınızı ve cihaz türünüzü kaydeder. Bir ziyareti, Vercel’in 24 saat sonra sildiği bir istek özetiyle (hash) tanır ve çerez kullanmaz. Reklam yok.",
+    "siteLink": "Vercel’in açıklaması",
+    "ga": "Google Analytics depolama kapalıyken çalışır (onay modu, tüm türler reddedilmiş), bu yüzden çerez koymaz ve bir ziyareti diğerinden ayırt edemez. Google yine de her isteği IP adresi ve tarayıcı bilgileriyle alır ve bunlardan sayfa görüntülemelerini ve indirme düğmesine tıklamaları sayar.",
+    "count": "Sunucu ayrıca açtığınız her sayfayı kendi günlük sayımımıza ekler. Sayfayı ve günün toplamını tutar, sizinle ilgili hiçbir şeyi tutmaz: adres, çerez veya tarayıcı bilgisi yok. ChatGPT gibi bir yapay zekâ asistanından gelen ziyaretlerde asistanın adı da kaydedilir.",
+    "hosting": "Site Vercel’de barındırılır; Vercel hizmeti çalıştırmak ve korumak için olağan sunucu kayıtlarını (IP adresi, saat, sayfa) tutar.",
+    "appH2": "Uygulamada",
+    "app": "Uygulamada hesap yok. Salonun bilgisayarında çalışır ve kulübün ayarlarını, kadrolarını, maçlarını ve günlüklerini kendi klasöründe tutar. Bu klasör Windows ve Linux’ta programın yanında, Mac’te Application Support içinde durur.",
+    "appSends": "Diğer servislere yalnızca siz kurduğunuzda bağlanır:",
+    "appList": [
+      "YouTube’a, yayın oluşturmak için oturum açtığınızda.",
+      "Portekiz basketbol federasyonunun verilerine, calendariofpb.pt üzerinden, Portekizli bir kulüp kadroları ve fikstürü oradan çekmeyi seçtiğinde.",
+      "Aynı bilgisayardaki veya ağdaki OBS’ye, obs-websocket üzerinden.",
+      "GitHub’a, günde bir kez, yeni bir sürüm çıkıp çıkmadığını görmek için; yalnızca Ayarlar’da “Yeni sürüm çıkınca bana haber ver” seçeneğini açtıysanız. Yeni bir kurulum bunu bir kez sorar. Kendi sürüm numarasını gönderir, kulüp hakkında hiçbir şey göndermez. “Şimdi güncelle”ye tıkladığınızda o sürümü GitHub Releases’tan indirip kurar.",
+      "Hallstream’in geri bildirim servisine, yalnızca Yardım’dan bir mesaj gönderdiğinizde. Mesajınız, sürüm, sistem, skor kaynağı ve sporla herkese açık bir GitHub konusu açar, bu yüzden içine kişisel bir şey yazmayın."
+    ],
+    "logs": "Kaynak kodu, yayından sonra her maçın günlüklerini bir sunucuya gönderebilir, ama yalnızca bir yükleme anahtarıyla derlendiğinde; herkese açık sürümler anahtarsız derlenir. Anahtarsız derlenen bir program bunu kendi günlüğüne yazar.",
+    "phone": "Kontrol paneli ve skor sayfası salonun Wi-Fi ağındaki bir telefondan açılabilir. Bu trafik yerel ağda kalır ve PIN ister.",
+    "googleH2": "YouTube hesabınız",
+    "googleUse": "YouTube’a bağlan’a tıkladığınızda Google, Hallstream’in YouTube hesabınızı yönetmesine izin vermenizi ister (https://www.googleapis.com/auth/youtube kapsamı). Uygulama bu erişimi yalnızca kontrol panelinin size gösterdikleri için kullanır:",
+    "googleList": [
+      "Hangi kanalın bağlı olduğunu göstermek için kanalın adını ve resmini okur.",
+      "“Hallstream” adlı, yeniden kullanılabilen tek bir yayın akışı bulur veya oluşturur ve sunucusunu ve anahtarını OBS’ye koyar.",
+      "Her maçın canlı yayınını başlığı, açıklaması ve küçük resmiyle oluşturur ve o akışa bağlar.",
+      "Maçtan sonra videoyu liste dışı yapar; Yayınlar sekmesi de kanalın geçmiş yayınlarını listeler."
+    ],
+    "googleStore": "Oturum bilgisi, yayın anahtarı ve yayın listesi salonun bilgisayarında, uygulamanın klasöründe kalır. Windows’ta uygulama bu dosyayı Windows kullanıcısı için şifreler, Mac’te veya Linux’ta yalnızca o kullanıcı okuyabilir. Hiçbiri bize veya başka birine ulaşmaz. Hallstream’in bu verileri alan bir sunucusu yoktur; reklam göstermez, hiçbir şey satmaz ve bu verilerle yapay zekâ eğitmez. Uygulama bu verilerin toplu veya anonimleştirilmiş kopyalarını oluşturmaz.",
+    "googleDelete": "Ayarlar > YouTube bölümündeki Bağlantıyı kes, oturumu Google’da iptal eder ve bilgisayardan siler. Hallstream’in erişimini Google Hesabınızdan da kaldırabilirsiniz. Uygulamanın klasörünü silmek gerisini siler. Bunlardan birini yapana kadar uygulama, sonraki maçın yayınını oluşturabilmek için oturumu tutar ve Yayınlar sekmesini her açtığınızda yayın listesini yeniden alır.",
+    "googleDeleteLink": "Google Hesabı izinleri",
+    "googleLimited": "Hallstream’in Google API’lerinden aldığı bilgileri kullanması ve aktarması, şu politikaya uyar:",
+    "googleLimitedLink": "Google API Hizmetleri Kullanıcı Verileri Politikası",
+    "googleLimitedEnd": ", Sınırlı Kullanım şartları dahil.",
+    "googleYt": "Hallstream, YouTube API Hizmetlerini kullanır. Bir kanal bağlayarak şunu kabul etmiş olursunuz:",
+    "googleYtTerms": "YouTube Hizmet Şartları",
+    "googleYtAnd": ". Google’ın verilerinizle ne yaptığını",
+    "googleYtPrivacy": "Google Gizlilik Politikası",
+    "googleYtEnd": "açıklar.",
+    "questionsH2": "Sorular",
+    "questions": "Sorularınız için bir konu açın:",
+    "questionsLink": "GitHub"
+  },
+  "terms": {
+    "title": "Kullanım şartları",
+    "description": "Hallstream’in kullanım şartları: AGPL-3.0 lisanslı, garantisiz ücretsiz yazılım; kanal bağladığınızda YouTube’un şartları geçerli.",
+    "h1": "Kullanım şartları",
+    "intro": "Hallstream ücretsiz ve açık kaynak bir yazılımdır. Herkes onu AGPL-3.0 lisansıyla, hiçbir ücret ödemeden ve hesap açmadan kullanabilir, değiştirebilir ve paylaşabilir. Güncelleme: 30 Kasım 2026.",
+    "licenceH2": "Lisans",
+    "licence": "GNU Affero Genel Kamu Lisansı sürüm 3, programla ve kaynak koduyla neler yapabileceğinizi belirler. Hallstream’i değiştirip kendi sürümünüzü paylaşırsanız veya başkalarının onu bir ağ üzerinden kullanmasına izin verirseniz, değişikliklerinizi aynı lisansla paylaşırsınız.",
+    "licenceLink": "Lisansı GitHub’da okuyun",
+    "warrantyH2": "Garanti yok",
+    "warranty": "Hallstream olduğu gibi, hiçbir garanti olmadan sunulur. Onu tek bir kişi boş zamanında geliştiriyor. Bir yayın kesilebilir, bir skor yanlış olabilir, yeni bir sürümde hatalar olabilir. Yasaların izin verdiği ölçüde, Hallstream’i geliştirenler onu kullanmaktan doğan hiçbir kayıptan sorumlu değildir.",
+    "clubH2": "Kulübün sorumlulukları",
+    "club": "Bir maçı yayınlayan kulüp şunlardan sorumludur:",
+    "clubList": [
+      "Maçı yayınlama hakkına sahip olmak. Federasyonunuza, liginize ve konuk kulübe danışın.",
+      "Salondakilere maçın YouTube’da olduğunu bildirmek ve ülkenizin yasalarının istediği izni almak, özellikle 18 yaşından küçük oyuncular için.",
+      "Yayının gösterdiği ve çaldığı her şey, salondaki müzik dahil; YouTube bu müziği sessize alabilir veya engelleyebilir.",
+      "Kulübün YouTube kanalı ve yayın anahtarı."
+    ],
+    "youtubeH2": "YouTube",
+    "youtube": "Hallstream, YouTube API Hizmetlerini kullanır. Bir kanal bağlayarak şunlara bağlı kalmayı kabul edersiniz:",
+    "youtubeTerms": "YouTube Hizmet Şartları",
+    "google": "Google’ın verilerinizle ne yaptığı burada yazıyor:",
+    "googleLink": "Google Gizlilik Politikası",
+    "ours": "Uygulamanın YouTube hesabınızla ne yaptığı şu sayfada:",
+    "oursLink": "gizlilik sayfası",
+    "changesH2": "Değişiklikler",
+    "changes": "Bu şartlar değişebilir. En üstteki tarih son değişikliğin ne zaman yapıldığını gösterir.",
+    "questionsH2": "Sorular",
+    "questions": "Sorularınız için bir konu açın:",
+    "questionsLink": "GitHub"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Bu sayfa hallstream.com’da yok.",
+    "h1": "Sayfa bulunamadı",
+    "body": "Bu sayfa burada değil. Bağlantı eski olabilir veya içinde bir yazım hatası olabilir.",
+    "home": "Ana sayfaya git"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "common": {
+    "homeLabel": "Domača stran Hallstream",
+    "skip": "Preskoči na vsebino",
+    "nav": {
+      "label": "Glavno",
+      "whatItDoes": "Kaj zna",
+      "onAir": "V živo",
+      "runningOrder": "Potek večera",
+      "github": "GitHub"
+    },
+    "lang": {
+      "label": "Jezik",
+      "name": "Slovenščina",
+      "short": "SL"
+    },
+    "download": {
+      "button": "Prenesi za Windows",
+      "follow": "Spremljajte prvo izdajo na GitHubu",
+      "released": "Brezplačno, odprta koda. Različica {version}, {size}, z GitHub Releases.",
+      "releasedShort": "Brezplačno, odprta koda. Različica {version}, {size}.",
+      "none": "Brezplačno in odprtokodno, za Windows, Mac in Linux. Izdaje še ni.",
+      "smartScreen": "Windows lahko opozori, da je aplikacija neznanega izdajatelja. Kliknite Več informacij in nato Vseeno zaženi.",
+      "notWindows": "Hallstream deluje v sistemu Windows. Različici za macOS in Linux prihajata.",
+      "windows": "Windows",
+      "other": "Tudi za",
+      "later": "Na Macu ali Linuxu pridejo kamere USB in kartice za zajem pozneje. DroidCam in telefoni prek VDO.Ninja delujejo. Stramatel Stream Box prek Bluetootha je preizkušen v sistemu Windows, na macOS in Linuxu pa še ne.",
+      "macos": {
+        "button": "Prenesi za Mac",
+        "label": "Mac (Intel in Apple)",
+        "needs": "Ena aplikacija za Mace z Apple Silicon in Intel, macOS 13 ali novejši. Povlecite jo v Applications. Ob prvem zagonu zahteva dostop do Bluetootha."
+      },
+      "linux": {
+        "button": "Prenesi za Linux",
+        "label": "Linux (64-bitni)",
+        "needs": "Za 64-bitne računalnike. Razširite arhiv in zaženite Hallstream. Potrebuje namizje z vrstico ikon (tray) in zenity za pogovorna okna."
+      }
+    },
+    "cta": "Prenašajte naslednjo domačo tekmo.",
+    "og": {
+      "price": "Cena: brezplačno",
+      "platform": "Za Windows",
+      "guide": "Vodnik"
+    },
+    "footer": {
+      "contribute": "Sodelavci lahko pomagajo s podporo za drugo konzolo ali šport, s prevodom ali s preizkusom na pravi tekmi.",
+      "contributeLink": "Začnite na GitHubu",
+      "maker": "Še od avtorja",
+      "product": "Izdelek",
+      "github": "GitHub",
+      "issues": "Prijavite težavo",
+      "releases": "Izdaje",
+      "privacy": "Zasebnost",
+      "terms": "Pogoji uporabe",
+      "guides": "Vodniki",
+      "consoles": "Podprte konzole",
+      "vsSl": "Hallstream ali SL Live Stream",
+      "cameras": "Prenos z dvema ali tremi kamerami",
+      "language": "Jezik",
+      "licence": "Hallstream je brezplačen in odprtokoden, pod licenco AGPL-3.0."
+    }
+  },
+  "home": {
+    "title": "Hallstream: domače tekme kluba v živo na YouTubu",
+    "description": "Brezplačna odprtokodna aplikacija za Windows, Mac in Linux za košarkarske, futsal, rokometne, odbojkarske in nogometne klube. Rezultat prebere s konzole semaforja Stramatel, Daktronics ali Bodet ali s telefona, ga v barvah kluba postavi v prenos ter nastavi OBS in YouTube.",
+    "h1": "Domače tekme vašega kluba v živo na YouTubu.",
+    "coverAlt": "Hallstream v živo: semafor v slogu Klasičen in napis z imenom igralca nad košarkarskim igriščem",
+    "coverCaption": "V živo s slogom Klasičen: semafor in napis z imenom igralca, ki je pravkar zadel.",
+    "lede": "Upravlja ga ena oseba na računalniku v dvorani. Rezultat prebere s konzole semaforja, nariše grafiko v barvah kluba ter nastavi OBS in prenos na YouTubu. Računa ni treba ustvariti in nič vas ne sledi.",
+    "source": {
+      "h2": "Od kod prihaja rezultat",
+      "intro": "Hallstream rezultat prebere s konzole v dvorani, če ta obstaja. Za vse druge primere je tu telefon za zapisnikarsko mizo.",
+      "consoleH3": "S konzole v dvorani",
+      "console": "Stramatel Stream Box, povezan prek Bluetootha. Rezultat, ura, napake in minute odmora pridejo sami. Konzoli Daktronics in Bodet se povežeta s serijskim kablom, za zdaj nepreizkušeno.",
+      "consoleLink": "Podprte konzole",
+      "phoneH3": "S telefona za zapisnikarsko mizo",
+      "phone": "V ležečem položaju, na strani za vodenje rezultata, za košarko, futsal, rokomet, odbojko ali nogomet. Prevzame tudi, če konzola sredi tekme odpove.",
+      "scorerAlt": "Stran za vodenje rezultata na telefonu v ležečem položaju, s točkami, uro, napakami in minutami odmora, ura teče",
+      "scorerCaption": "Stran za vodenje rezultata s tekočo uro. Točke, napake in minute odmora so vsaka en dotik.",
+      "youthAlt": "Mladinska košarkarska tekma v športni dvorani, trener z žogo in starši na klopeh"
+    },
+    "does": {
+      "h2": "Kaj zna",
+      "rows": [
+        [
+          "Rezultat",
+          "Rezultat, uro, napake in minute odmora prebere s Stramatel Stream Box v dvorani prek Bluetootha. Semafor v prenosu sledi semaforju v dvorani."
+        ],
+        [
+          "Grafika",
+          "Semafor, napisi z imenom igralca in komentatorja, uvod, minuta odmora, polčas, končni rezultat, sponzorji, naslednja tekma in »takoj nazaj«, v barvah vašega kluba."
+        ],
+        [
+          "YouTube",
+          "Ustvari prenos v živo z naslovom in sličico. Po tekmi video nastavi kot nenaveden, tako da ostane na svoji povezavi, ne pa na naslovnici kanala. Prenašate drugam? Namesto tega mu dajte strežnik RTMP in ključ."
+        ],
+        [
+          "Nadzorna plošča",
+          "Zaslone preklapljate v brskalniku na računalniku v dvorani ali s katerega koli telefona v istem omrežju Wi-Fi, s PIN-om."
+        ]
+      ],
+      "more": [
+        [
+          "Športi",
+          "Košarka, futsal, rokomet, odbojka in nogomet, vsak s svojimi pravili za dele igre, nize, napake, izključitve in kartone. Telefon pokrije vseh pet. Konzola je preizkušena samo pri košarki."
+        ],
+        [
+          "OBS",
+          "Kodiranje opravi OBS Studio, brezplačna aplikacija za prenose. Najprej namestite različico 31 ali novejšo. Hallstream ga nastavi prek obs-websocket, s sceno za vsako kamero in grafiko na vrhu."
+        ],
+        [
+          "Kamere",
+          "Do štiri. Vsaka je lahko DroidCam, spletna kamera ali naprava za zajem, vir, ki je že v OBS, ali brskalnik telefona prek VDO.Ninja, odprt s kodo QR na nadzorni plošči, brez nameščanja aplikacije. VDO.Ninja potrebuje internet. Nadzorna plošča preklaplja kamero v živo in vas opozori, ko slika manjka ali zamrzne. Med minuto odmora lahko kamera pri klopi zapolni okno na zaslonu za minuto odmora."
+        ],
+        [
+          "Igralci in razpored",
+          "Vpišite jih ali uvozite CSV. Portugalski košarkarski klubi lahko oboje prenesejo iz zveze. Naslednja tekma iz razporeda zapolni zaslon »naslednja tekma«."
+        ],
+        [
+          "Brez povezave",
+          "Po prvem nalaganju grafika, nadzorna plošča in stran za vodenje rezultata delujejo naprej, tudi če internet v dvorani izpade."
+        ],
+        [
+          "Predstavitveni način",
+          "Predvaja izmišljeno tekmo brez priključene konzole, da se ga lahko naučite doma pred soboto."
+        ],
+        [
+          "Jeziki",
+          "Aplikacija govori enajst jezikov: britansko angleščino, evropsko portugalščino, španščino, francoščino, nemščino, italijanščino, slovenščino, srbščino, litovščino, turščino in grščino. Jezik izberete v prvi nastavitvi ali v Nastavitvah. Več jih lahko pride s prevodi skupnosti."
+        ]
+      ],
+      "licenceTerm": "Licenca",
+      "licence": "Brezplačno in odprtokodno pod licenco AGPL-3.0. Koda je na",
+      "licenceLink": "GitHubu",
+      "panelAlt": "Nastavitve videza v živo na nadzorni plošči: predogled s semaforjem in napisom z imenom ter pet slogov, Klasičen, Hrbet, Barva kluba, Emajlirana tabla in Parket dvorane, vsak z opisom v eni vrstici",
+      "panelCaption": "Izbira videza na nadzorni plošči, pod »Videz v živo«."
+    },
+    "air": {
+      "h2": "V živo",
+      "intro": "Pet videzov grafike, od semaforja do končnega rezultata. Enega izberete na nadzorni plošči.",
+      "looksLabel": "Videzi semaforja",
+      "looks": [
+        [
+          "classico",
+          "Klasičen",
+          "",
+          "Semafor v slogu Klasičen in napis z imenom igralca nad igriščem",
+          ""
+        ],
+        [
+          "lombada",
+          "Hrbet",
+          "",
+          "Semafor v slogu Hrbet nad igriščem",
+          ""
+        ],
+        [
+          "cor-final",
+          "Barva kluba",
+          "",
+          "Zaslon s končnim rezultatom v slogu Barva kluba",
+          "Končni rezultat v slogu Barva kluba, z rezultatom po četrtinah in sponzorji ob spodnjem robu."
+        ],
+        [
+          "placa",
+          "Emajlirana tabla",
+          "",
+          "Semafor v slogu Emajlirana tabla nad igriščem",
+          ""
+        ],
+        [
+          "pavilhao",
+          "Parket dvorane",
+          "",
+          "Semafor v slogu Parket dvorane nad igriščem",
+          ""
+        ]
+      ],
+      "options": "Semafor postavite na eno od šestih mest ob zgornjem ali spodnjem robu slike, v velikosti od 85 % do 125 %, z barvami vašega kluba in fotografijo vaše dvorane."
+    },
+    "order": {
+      "h2": "Potek večera",
+      "intro": "Domača tekma z začetkom ob 19:00, kot jo z računalnika v dvorani vodi en prostovoljec.",
+      "steps": [
+        [
+          "Teden prej",
+          "Namestitev",
+          "Prenesite Hallstream na računalnik v dvorani in ga odprite. Enkrat preizkusite predstavitveni način, da vam bo nadzorna plošča na večer tekme znana."
+        ],
+        [
+          "18:15",
+          "Povežite OBS",
+          "Vklopite obs-websocket. Hallstream zgradi sceno za vsako kamero, z grafiko na vrhu."
+        ],
+        [
+          "18:30",
+          "Izberite tekmo",
+          "Izberite današnjo tekmo s seznama, ki ste ga vpisali, uvozili ali prenesli iz zveze."
+        ],
+        [
+          "18:55",
+          "V živo",
+          "Hallstream ustvari prenos na YouTubu. Medtem ko se ekipi ogrevata, prikažite uvod."
+        ]
+      ],
+      "tip": [
+        "19:00",
+        "Začetek tekme"
+      ]
+    },
+    "later": {
+      "h2": "Prihaja pozneje",
+      "intro": "Na poti so:",
+      "items": [
+        "Fair-Play in še več konzol na kabel"
+      ]
+    }
+  },
+  "consoles": {
+    "title": "Podprte konzole: katere semaforje bere Hallstream",
+    "ogTitle": "Podprte konzole",
+    "description": "Hallstream bere semaforje Stramatel prek Stramatel Stream Box in Bluetootha, preizkušeno samo na pravih košarkarskih tekmah, ter konzole Daktronics in Bodet prek serijskega kabla, nepreizkušeno. Vsaka dvorana lahko rezultat vseh petih športov vodi tudi na telefonu.",
+    "crumbHome": "Hallstream",
+    "crumbGuides": "Vodniki",
+    "crumbLabel": "Drobtinice",
+    "h1": "Podprte konzole",
+    "answer": "Hallstream rezultat, uro, napake in minute odmora bere s semaforjev Stramatel prek Stramatel Stream Box in Bluetootha, kar je preizkušeno na pravih košarkarskih tekmah. Dvorana brez podprte konzole lahko rezultat vodi na telefonu za zapisnikarsko mizo; ta stran je nova in na tekmi še ni bila uporabljena. Pokriva košarko, futsal, rokomet, odbojko in nogomet. Na konzoli je preizkušena samo košarka. Futsal, rokomet, odbojka in nogomet ostanejo nepreizkušeni, dokler nekdo ne posname prave tekme. Hallstream bere tudi Daktronics All Sport 5000 (košarka, odbojka) in Bodet Scorepad (košarka, rokomet) prek serijskega kabla RS-232; te kode izhajajo iz priročnikov in nobena prava konzola še ni bila prebrana. Iščemo Fair-Play.",
+    "checked": "Nazadnje preverjeno 27. novembra 2026.",
+    "tableH2": "Konzola za konzolo",
+    "cols": [
+      "Konzola",
+      "Povezava",
+      "Športi",
+      "Stanje"
+    ],
+    "rows": [
+      [
+        "Semaforji Stramatel, prek Stramatel Stream Box",
+        "Bluetooth",
+        "Košarka",
+        "tested"
+      ],
+      [
+        "Stramatel Stream Box, načini za rokomet, odbojko in hokej",
+        "Bluetooth",
+        "Rokomet, odbojka, hokej",
+        "ready"
+      ],
+      [
+        "Daktronics All Sport 5000",
+        "Serijski RS-232, prek adapterja USB",
+        "Košarka, odbojka",
+        "ready"
+      ],
+      [
+        "Fair-Play",
+        "Serijski RS-232",
+        "Še ni potrjeno",
+        "wanted"
+      ],
+      [
+        "Bodet Scorepad",
+        "Serijski RS-232, prek vmesnika RJ45 v RS232",
+        "Košarka, rokomet",
+        "ready"
+      ],
+      [
+        "Katera koli konzola ali nobena: telefon za zapisnikarsko mizo, na strani za vodenje rezultata",
+        "Brskalnik telefona",
+        "Košarka, futsal, rokomet, odbojka, nogomet",
+        "new"
+      ]
+    ],
+    "status": {
+      "tested": "Preizkušeno na pravih tekmah",
+      "ready": "Kode prebrane, potrebna je posneta tekma",
+      "new": "Novo, na tekmi še ni bilo uporabljeno",
+      "wanted": "Iščemo, še ni začeto"
+    },
+    "sportsH2": "Šport za športom",
+    "sportsIntro": "Vodenje rezultata na telefonu deluje za vseh pet športov. Na konzoli je preizkušena samo košarka. Iščemo pomoč: posnemite tekmo katerega koli drugega športa in odprite issue.",
+    "sportsCols": [
+      "Šport",
+      "Telefon",
+      "Konzola Stramatel",
+      "Konzola na kabel"
+    ],
+    "sportsRows": [
+      [
+        "Košarka",
+        "Da",
+        "Preizkušeno na pravih tekmah",
+        "Daktronics, Bodet: kode prebrane, nepreizkušeno"
+      ],
+      [
+        "Futsal",
+        "Da",
+        "Nepreizkušeno. Iščemo pomoč: posnemite tekmo.",
+        "Postavitve še ni"
+      ],
+      [
+        "Rokomet",
+        "Da",
+        "Kode prebrane, nepreizkušeno. Iščemo pomoč: posnemite tekmo.",
+        "Bodet: kode prebrane, nepreizkušeno"
+      ],
+      [
+        "Odbojka",
+        "Da",
+        "Kode prebrane, nepreizkušeno. Iščemo pomoč: posnemite tekmo.",
+        "Daktronics: kode prebrane, nepreizkušeno"
+      ],
+      [
+        "Nogomet",
+        "Da",
+        "Nepreizkušeno. Iščemo pomoč: posnemite tekmo.",
+        "Samo telefon"
+      ]
+    ],
+    "missingH2": "Vaše konzole ni na seznamu?",
+    "missing": "Hallstream se konzole nauči tako, da bere, kaj pošilja med tekmo. Za dodajanje konzole mora sodelavec poznati znamko, model in način povezave, pozneje pa potrebuje še posnetek prave seje, na katerem preizkusi dekoder. »Snemaj konzolo« v zavihku Rezultat v aplikaciji shrani sejo s Stream Box ali kabla; datoteko priložite issueju s spodnjimi podatki. Futsal, rokomet, odbojka in nogomet na konzoli potrebujejo vsak po eno posneto tekmo, preden veljajo za preizkušene.",
+    "stepsBefore": "Odprite issue na",
+    "stepsLink": "GitHubu",
+    "stepsAfter": "z znamko in modelom konzole.",
+    "steps": [
+      "Navedite, kako se poveže (Bluetooth, serijsko ali prek vmesne naprave) in katere športe vaša dvorana vodi na njej.",
+      "Pozneje, ko bo način snemanja na voljo, posnemite eno tekmo in datoteko priložite issueju."
+    ],
+    "relatedH2": "Sorodni vodniki",
+    "relatedScore": "Od kod prihaja rezultat: konzola ali telefon"
+  },
+  "privacy": {
+    "title": "Zasebnost",
+    "description": "Kaj zbirata hallstream.com in aplikacija Hallstream: na spletni strani štetje obiskov brez piškotkov, v aplikaciji pa samo to, kar povežete.",
+    "h1": "Zasebnost",
+    "intro": "Hallstream nam ne pošilja ničesar. Z YouTubom, koledarjem zveze in OBS komunicira samo, ko jih nastavite. Ta spletna stran ne nastavlja piškotkov. Posodobljeno 1. decembra 2026.",
+    "siteH2": "Na tej spletni strani",
+    "site": "Vercel Web Analytics šteje obiske. Zabeleži stran, napotitveno spletno mesto, vašo državo ter vrsto brskalnika in naprave. Obisk prepozna po zgoščeni vrednosti zahteve, ki jo Vercel izbriše po 24 urah, in ne nastavlja piškotkov. Oglasov ni.",
+    "siteLink": "Podrobnosti pri Vercelu",
+    "ga": "Google Analytics deluje z izklopljeno shrambo (način privolitve, vse vrste zavrnjene), zato ne nastavlja piškotkov in ne loči enega obiska od drugega. Google vseeno prejme vsako zahtevo z naslovom IP in podatki o brskalniku ter iz njih šteje oglede strani in klike na gumb za prenos.",
+    "count": "Strežnik vsako stran, ki jo odprete, prišteje tudi k našemu dnevnemu štetju. Hrani stran in dnevni seštevek, o vas pa nič: ne naslova, ne piškotka, ne podatkov o brskalniku. Pri obisku, ki pride od pomočnika AI, kot je ChatGPT, zabeleži tudi ime pomočnika.",
+    "hosting": "Stran gostuje pri Vercelu, ki hrani običajne strežniške dnevnike (naslov IP, čas, stran) za delovanje in zaščito storitve.",
+    "appH2": "V aplikaciji",
+    "app": "Aplikacija nima računa. Teče na računalniku v dvorani in nastavitve kluba, igralce, tekme in dnevnike hrani v svoji mapi. Ta mapa je v sistemih Windows in Linux poleg programa, na Macu pa v Application Support.",
+    "appSends": "Z drugimi storitvami se poveže samo, ko jih nastavite:",
+    "appList": [
+      "YouTube, ko se prijavite za ustvarjanje prenosov.",
+      "Podatki portugalske košarkarske zveze prek calendariofpb.pt, ko se portugalski klub odloči, da iz njih prenese igralce in razpored tekem.",
+      "OBS na istem računalniku ali v istem omrežju, prek obs-websocket.",
+      "GitHub, enkrat na dan, da preveri, ali je izšla novejša različica, samo če v Nastavitvah vklopite »Obvesti me, ko izide nova različica«. Nova namestitev vpraša enkrat. Pošlje številko svoje različice in nič o klubu. Ko kliknete »Posodobi zdaj«, to različico prenese z GitHub Releases in jo namesti.",
+      "Storitev Hallstream za povratne informacije, samo ko pošljete sporočilo iz Pomoči. Ustvari javni issue na GitHubu z vašim sporočilom, različico, sistemom, virom rezultata in športom, zato vanj ne pišite ničesar osebnega."
+    ],
+    "logs": "Izvorna koda lahko po prenosu pošlje dnevnike vsake tekme na strežnik, vendar samo, če je zgrajena s ključem za pošiljanje, javne izdaje pa so zgrajene brez njega. Program, zgrajen brez ključa, to zapiše v svoj dnevnik.",
+    "phone": "Nadzorno ploščo in stran za vodenje rezultata lahko odprete s telefona v omrežju Wi-Fi dvorane. Ta promet ostane v lokalnem omrežju in zahteva PIN.",
+    "googleH2": "Vaš račun YouTube",
+    "googleUse": "Ko kliknete Poveži YouTube, vas Google prosi, da Hallstreamu dovolite upravljanje vašega računa YouTube (obseg https://www.googleapis.com/auth/youtube). Aplikacija ta dostop uporablja samo za to, kar vam pokaže nadzorna plošča:",
+    "googleList": [
+      "Prebere ime in sliko kanala, da pokaže, kateri kanal je povezan.",
+      "Najde ali ustvari en ponovno uporaben tok z imenom »Hallstream« ter njegov strežnik in ključ vpiše v OBS.",
+      "Za vsako tekmo ustvari prenos v živo z naslovom, opisom in sličico ter ga poveže s tem tokom.",
+      "Po tekmi video nastavi kot nenaveden, zavihek Prenosi pa prikaže pretekle prenose kanala."
+    ],
+    "googleStore": "Prijava, ključ prenosa in seznam prenosov ostanejo na računalniku v dvorani, v mapi aplikacije. V sistemu Windows aplikacija to datoteko šifrira za uporabnika sistema Windows, na Macu ali Linuxu pa jo lahko bere samo ta uporabnik. Nič od tega ne pride do nas ali do kogar koli drugega. Hallstream nima strežnika, ki bi to prejemal, ne prikazuje oglasov, ničesar ne prodaja in s tem ne uči nobene umetne inteligence. Aplikacija ne ustvarja združenih ali anonimiziranih kopij teh podatkov.",
+    "googleDelete": "Prekini povezavo v Nastavitve > YouTube prekliče prijavo pri Googlu in jo izbriše z računalnika. Dostop Hallstreama lahko odstranite tudi v svojem Google Računu. Če izbrišete mapo aplikacije, izbrišete še preostalo. Dokler ne storite enega od tega, aplikacija prijavo hrani, da lahko ustvari prenos naslednje tekme, seznam prenosov pa znova pridobi vsakič, ko odprete zavihek Prenosi.",
+    "googleDeleteLink": "Dovoljenja v Google Računu",
+    "googleLimited": "Hallstreamova uporaba in prenos podatkov, prejetih prek Google API-jev, sta skladna s",
+    "googleLimitedLink": "Pravilnikom o uporabniških podatkih storitev Google API",
+    "googleLimitedEnd": ", vključno z zahtevami za omejeno uporabo.",
+    "googleYt": "Hallstream uporablja storitve YouTube API. S povezavo kanala se strinjate s",
+    "googleYtTerms": "Pogoji storitve YouTube",
+    "googleYtAnd": ",",
+    "googleYtPrivacy": "Googlov pravilnik o zasebnosti",
+    "googleYtEnd": "pa določa, kaj Google počne z vašimi podatki.",
+    "questionsH2": "Vprašanja",
+    "questions": "Odprite issue na",
+    "questionsLink": "GitHubu"
+  },
+  "terms": {
+    "title": "Pogoji uporabe",
+    "description": "Pogoji uporabe Hallstreama: brezplačna programska oprema pod AGPL-3.0, brez garancije, in pogoji YouTuba, ko povežete kanal.",
+    "h1": "Pogoji uporabe",
+    "intro": "Hallstream je brezplačna in odprtokodna programska oprema. Kdor koli ga lahko uporablja, spreminja in deli pod licenco AGPL-3.0, brez plačila in brez ustvarjanja računa. Posodobljeno 30. novembra 2026.",
+    "licenceH2": "Licenca",
+    "licence": "GNU Affero General Public License, različica 3, določa, kaj smete početi s programom in njegovo izvorno kodo. Če Hallstream spremenite in delite svojo različico ali jo daste drugim v uporabo prek omrežja, svoje spremembe delite pod isto licenco.",
+    "licenceLink": "Preberite licenco na GitHubu",
+    "warrantyH2": "Brez garancije",
+    "warranty": "Hallstream je na voljo tak, kot je, brez garancije. Izdeluje ga ena oseba v prostem času. Prenos lahko pade, rezultat je lahko napačen in nova različica ima lahko napake. Kolikor dopušča zakon, ustvarjalci Hallstreama niso odgovorni za nobeno izgubo, ki izhaja iz njegove uporabe.",
+    "clubH2": "Za kaj skrbi klub",
+    "club": "Klub, ki prenaša tekmo, je odgovoren za:",
+    "clubList": [
+      "Pravico do prenosa. Preverite pri svoji zvezi, ligi in gostujočem klubu.",
+      "Obveščanje ljudi v dvorani, da je tekma na YouTubu, in pridobitev privolitev, ki jih zahteva zakon vaše države, predvsem za igralce, mlajše od 18 let.",
+      "Vse, kar prenos prikazuje in predvaja, vključno z glasbo v dvorani, ki jo lahko YouTube utiša ali blokira.",
+      "Klubski kanal YouTube in njegov ključ prenosa."
+    ],
+    "youtubeH2": "YouTube",
+    "youtube": "Hallstream uporablja storitve YouTube API. S povezavo kanala se zavezujete k spoštovanju",
+    "youtubeTerms": "Pogojev storitve YouTube",
+    "google": "Kaj Google počne z vašimi podatki, piše v",
+    "googleLink": "Googlovem pravilniku o zasebnosti",
+    "ours": "Kaj aplikacija počne z vašim računom YouTube, piše na",
+    "oursLink": "strani o zasebnosti",
+    "changesH2": "Spremembe",
+    "changes": "Ti pogoji se lahko spremenijo. Datum na vrhu pove, kdaj so se nazadnje.",
+    "questionsH2": "Vprašanja",
+    "questions": "Odprite issue na",
+    "questionsLink": "GitHubu"
+  },
+  "notFound": {
+    "title": "Strani ni mogoče najti",
+    "description": "Te strani ni na hallstream.com.",
+    "h1": "Strani ni mogoče najti",
+    "body": "Te strani ni tukaj. Povezava je morda stara ali pa ima tipkarsko napako.",
+    "home": "Na domačo stran"
+  }
+}
