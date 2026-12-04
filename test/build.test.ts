@@ -6,12 +6,14 @@
 import { after, before, test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { RELEASES_URL } from "../src/utils/fallback.ts";
 import { formatFileSize } from "../src/utils/platform.ts";
+import { htmlLang, langs, langsOf, ogLocale, path, prefixed, routes, type Lang, type RouteId } from "../src/i18n/routes.ts";
+import { pageDates } from "../src/data/pageDates.ts";
 
 const enabled = process.env.HALLSTREAM_BUILD_TESTS === "1";
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -22,14 +24,13 @@ const zipSize: number = release.platforms[0].size;
 const allFixture = join(root, "test/fixtures/release-mac-linux.json");
 const all = JSON.parse(readFileSync(allFixture, "utf8"));
 const allUrl = (platform: string): string => all.platforms.find((p: { platform: string }) => p.platform === platform).url;
-const strings = {
-  en: JSON.parse(readFileSync(join(root, "src/i18n/en.json"), "utf8")),
-  pt: JSON.parse(readFileSync(join(root, "src/i18n/pt.json"), "utf8")),
-};
-const homes = [
-  ["en", "index.html"],
-  ["pt", "pt/index.html"],
-] as const;
+const strings = Object.fromEntries(
+  langs.map((l) => [l, JSON.parse(readFileSync(join(root, `src/i18n/${l}.json`), "utf8"))]),
+) as Record<Lang, any>;
+// The built file for a page in a language. The English 404 is Vercel's 404.html.
+const fileOf = (id: RouteId, lang: Lang) =>
+  id === "notFound" && lang === "en" ? "404.html" : `${path(id, lang).slice(1)}index.html`;
+const homes = langs.map((l) => [l, fileOf("home", l)] as const);
 
 const out = { plain: "", release: "", all: "" };
 
@@ -169,8 +170,8 @@ for (const [lang, file] of homes) {
   for (const build of ["plain", "release"] as const) {
     test(`${build}: ${file} has five looks in the panel's order, Cor do Clube pressed and on screen`, opts, () => {
       const html = read(out[build], file);
-      // The English page shows the app in English (public/images/en/).
-      const dir = file.startsWith("pt/") ? "/images" : "/images/en";
+      // The Portuguese page shows the app in Portuguese, every other language in English (public/images/en/).
+      const dir = lang === "pt" ? "/images" : "/images/en";
       assert.match(html, /<ul class="looks"[^>]*\shidden>/);
       const looks = [...html.matchAll(/<button class="look"[^>]*>/g)].map(([tag]) => tag);
       assert.equal(looks.length, 5);
@@ -202,9 +203,15 @@ for (const build of ["plain", "release", "all"] as const) {
     }
   });
 
-  test(`${build}: the root 404 shows the Portuguese one under /pt/`, opts, () => {
-    assert.match(read(out[build], "404.html"), /fetch\("\/pt\/404\/"\)/);
-    assert.match(read(out[build], "pt/404/index.html"), /<html lang="pt-PT"/);
+  test(`${build}: the root 404 swaps in each language's 404 under its /<code>/`, opts, () => {
+    const html = read(out[build], "404.html");
+    const list = html.match(/const prefixed = (\[[^\]]*\]);/)?.[1];
+    assert.ok(list, "the root 404 has no language list");
+    assert.deepEqual(JSON.parse(list), prefixed);
+    assert.match(html, /fetch\("\/" \+ code \+ "\/404\/"\)/);
+    for (const lang of prefixed) {
+      assert.match(read(out[build], fileOf("notFound", lang)), new RegExp(`<html lang="${htmlLang[lang]}"`), lang);
+    }
   });
 
   test(`${build}: internal links resolve`, opts, () => {
@@ -215,3 +222,128 @@ for (const build of ["plain", "release", "all"] as const) {
     }
   });
 }
+
+// Per-page SEO and AEO: one build is enough, the pages differ only in the download.
+const site = "https://hallstream.com";
+const abs = (p: string) => `${site}${p}`;
+const titles: Record<RouteId, (s: any) => [string, string] | null> = {
+  home: (s) => [s.home.title, s.home.description],
+  consoles: (s) => [s.consoles.title, s.consoles.description],
+  privacy: (s) => [`${s.privacy.title} | Hallstream`, s.privacy.description],
+  terms: (s) => [`${s.terms.title} | Hallstream`, s.terms.description],
+  notFound: (s) => [`${s.notFound.title} | Hallstream`, s.notFound.description],
+  // English only, with its title in the template.
+  vsSlLiveStream: () => null,
+};
+const attr = (tag: string, name: string) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
+const tags = (html: string, re: RegExp) => [...html.matchAll(re)].map(([tag]) => tag);
+const graph = (html: string) =>
+  [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(([, json]) => {
+    const data = JSON.parse(json);
+    return data["@graph"] ?? [data];
+  });
+
+for (const id of Object.keys(routes) as RouteId[]) {
+  for (const lang of langsOf(id)) {
+    const file = fileOf(id, lang);
+    test(`seo: ${file} has its language, canonical, hreflang, og:locale and JSON-LD`, opts, () => {
+      const html = read(out.plain, file);
+      const here = path(id, lang);
+      const indexed = routes[id].indexed;
+      assert.match(html, new RegExp(`<html lang="${htmlLang[lang]}"`));
+
+      const copy = titles[id](strings[lang]);
+      if (copy) {
+        assert.equal(html.match(/<title>([^<]*)<\/title>/)?.[1], esc(copy[0]));
+        assert.equal(attr(tags(html, /<meta name="description"[^>]*>/g)[0] ?? "", "content"), esc(copy[1]));
+      }
+
+      const canonical = tags(html, /<link rel="canonical"[^>]*>/g);
+      const alternates = tags(html, /<link rel="alternate"[^>]*>/g).map((t) => [attr(t, "hreflang"), attr(t, "href")]);
+      if (indexed) {
+        assert.deepEqual(canonical.map((t) => attr(t, "href")), [abs(here)]);
+        const want = [...langsOf(id).map((l) => [htmlLang[l], abs(path(id, l))]), ["x-default", abs(path(id, "en"))]];
+        assert.deepEqual(alternates, want);
+        assert.ok(pageDates[here], `${here} is missing from pageDates`);
+      } else {
+        assert.deepEqual(canonical, []);
+        assert.deepEqual(alternates, []);
+      }
+
+      const locale = tags(html, /<meta property="og:locale"[^>]*>/g).map((t) => attr(t, "content"));
+      const others = tags(html, /<meta property="og:locale:alternate"[^>]*>/g).map((t) => attr(t, "content"));
+      assert.deepEqual(locale, [ogLocale[lang]]);
+      assert.deepEqual(others, langsOf(id).filter((l) => l !== lang).map((l) => ogLocale[l]));
+
+      // The share image is the page's own when rendered, else the English one.
+      const image = attr(tags(html, /<meta property="og:image"[^>]*>/g)[0] ?? "", "content") ?? "";
+      const page = id === "vsSlLiveStream" ? "vs-sl-live-stream" : id === "consoles" ? "consoles" : "home";
+      const own = `${page}-${lang}.png`;
+      assert.equal(image, abs(`/og/${existsSync(join(root, "public/og", own)) ? own : `${page}-en.png`}`));
+
+      const nodes = graph(html);
+      const website = nodes.find((n) => n["@type"] === "WebSite");
+      assert.deepEqual(website?.inLanguage, langs.map((l) => htmlLang[l]));
+      if (indexed) {
+        const webPage = nodes.find((n) => n["@type"] === "WebPage");
+        assert.equal(webPage?.inLanguage, htmlLang[lang]);
+        assert.equal(webPage?.url, abs(here));
+      }
+      if (id === "consoles") assert.equal(nodes.find((n) => n["@type"] === "TechArticle")?.inLanguage, htmlLang[lang]);
+      if (id === "home") assert.deepEqual(software(html).inLanguage, langs.map((l) => htmlLang[l]));
+    });
+  }
+}
+
+test("seo: the language switch links every language, marks the current one, and lists all names in the footer", opts, () => {
+  for (const id of ["home", "consoles", "vsSlLiveStream"] as RouteId[]) {
+    for (const lang of langsOf(id)) {
+      const html = read(out.plain, fileOf(id, lang));
+      const menu = html.match(/<details class="langmenu">([\s\S]*?)<\/details>/)?.[1];
+      const footer = html.match(/<footer[\s\S]*?<\/footer>/)?.[0];
+      assert.ok(menu && footer, `${id} ${lang}: no menu or footer`);
+      for (const block of [menu, footer]) {
+        const links = tags(block, /<a [^>]*hreflang="[^"]*"[^>]*>/g).filter((t) => !t.includes("/vs/sl-live-stream/"));
+        const current = tags(block, /<span[^>]*aria-current="page"[^>]*>/g);
+        assert.equal(current.length, 1, `${id} ${lang}: one current language`);
+        assert.equal(attr(current[0], "lang"), htmlLang[lang]);
+        const linked = links.map((t) => attr(t, "hreflang"));
+        assert.deepEqual(linked, langs.filter((l) => l !== lang).map((l) => htmlLang[l]), `${id} ${lang}`);
+        for (const t of links) assert.equal(attr(t, "lang"), attr(t, "hreflang"));
+        for (const l of langs) assert.ok(block.includes(`>${esc(strings[l].common.lang.name)}<`), `${id} ${lang}: no ${l} name`);
+      }
+      // A page in one language sends the switch to each language's home.
+      const target = (l: Lang) => (langsOf(id).includes(l) ? path(id, l) : path("home", l));
+      for (const l of langs.filter((l) => l !== lang)) {
+        assert.ok(menu.includes(`href="${target(l)}" lang="${htmlLang[l]}"`), `${id} ${lang}: menu link to ${l}`);
+      }
+    }
+  }
+});
+
+test("seo: the sitemap lists every indexed page with its dates and the alternates of its languages", opts, () => {
+  const xml = read(out.plain, "sitemap-0.xml");
+  const entries = new Map(
+    [...xml.matchAll(/<url><loc>([^<]+)<\/loc>([\s\S]*?)<\/url>/g)].map(([, loc, rest]) => [
+      loc,
+      {
+        lastmod: rest.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1] ?? "",
+        alternates: [...rest.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map(([, h, href]) => `${h} ${href}`).sort(),
+      },
+    ]),
+  );
+  let expected = 0;
+  for (const id of Object.keys(routes) as RouteId[]) {
+    if (!routes[id].indexed) continue;
+    for (const lang of langsOf(id)) {
+      expected++;
+      const here = path(id, lang);
+      const entry = entries.get(abs(here));
+      assert.ok(entry, `${here} is not in the sitemap`);
+      assert.ok(entry.lastmod.startsWith(pageDates[here].modified), `${here}: lastmod ${entry.lastmod}`);
+      const want = langsOf(id).length > 1 ? langsOf(id).map((l) => `${htmlLang[l]} ${abs(path(id, l))}`).sort() : [];
+      if (want.length) assert.deepEqual(entry.alternates, want, here);
+    }
+  }
+  assert.equal(entries.size, expected, "the sitemap has pages that routes.ts does not list");
+});

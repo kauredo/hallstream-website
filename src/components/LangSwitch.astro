@@ -1,36 +1,78 @@
 ---
-// Links to the same page in the other language. `long` spells the names
-// (the footer); the masthead uses PT and EN. PT comes first in both
-// languages, as the design shows.
+// Links to the same page in every language, each name in its own language
+// from its own catalog. The masthead folds them into a menu under the
+// current short label (a <details>, so it opens without JavaScript); the
+// footer (`long`) lists them all.
 import { t } from "@/i18n";
-import { path, htmlLang, type Lang, type RouteId } from "@/i18n/routes";
+import { path, htmlLang, langs, langsOf, type Lang, type RouteId } from "@/i18n/routes";
 interface Props {
   lang: Lang;
   route: RouteId;
   long?: boolean;
 }
 const { lang, route, long = false } = Astro.props;
-const s = t(lang).common.lang;
-const label = (code: Lang) => (code === lang ? (long ? s.name : s.short) : long ? s.otherName : s.otherShort);
-const order: Lang[] = ["pt", "en"];
-// A missing page has no twin, so its switch goes to the other home page.
-const target: RouteId = route === "notFound" ? "home" : route;
+const own = t(lang).common.lang;
+// A missing page, or one in English only, sends the other languages home.
+const target = (code: Lang): RouteId => (route !== "notFound" && langsOf(route).includes(code) ? route : "home");
+const items = langs.map((code) => ({ code, name: t(code).common.lang.name, href: path(target(code), code) }));
 ---
 
-<ul class="lang" aria-label={s.label}>
-  {
-    order.map((code) =>
-      code === lang ? (
-        <li class="lang-on">
-          <span aria-current="page">{label(code)}</span>
-        </li>
-      ) : (
-        <li>
-          <a href={path(target, code)} lang={htmlLang[code]} hreflang={htmlLang[code]}>
-            {label(code)}
-          </a>
-        </li>
-      ),
-    )
+{
+  long ? (
+    <ul class="lang" aria-label={own.label}>
+      {items.map(({ code, name, href }) =>
+        code === lang ? (
+          <li class="lang-on">
+            <span aria-current="page" lang={htmlLang[code]}>{name}</span>
+          </li>
+        ) : (
+          <li>
+            <a href={href} lang={htmlLang[code]} hreflang={htmlLang[code]}>{name}</a>
+          </li>
+        ),
+      )}
+    </ul>
+  ) : (
+    <details class="langmenu">
+      <summary>
+        <span class="lang-on" aria-hidden="true"><span>{own.short}</span></span>
+        <span class="sr-only">{own.label}: {own.name}</span>
+        <svg class="langmenu__chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+      </summary>
+      <ul class="langmenu__list" aria-label={own.label}>
+        {items.map(({ code, name, href }) =>
+          code === lang ? (
+            <li>
+              <span class="langmenu__on" aria-current="page" lang={htmlLang[code]}>{name}</span>
+            </li>
+          ) : (
+            <li>
+              <a href={href} lang={htmlLang[code]} hreflang={htmlLang[code]}>{name}</a>
+            </li>
+          ),
+        )}
+      </ul>
+    </details>
+  )
+}
+
+<script>
+  // Without this the menu still opens and closes from its label. With it,
+  // Escape closes it and returns focus to the label, and so does a click or
+  // a Tab that leaves it.
+  for (const menu of document.querySelectorAll<HTMLDetailsElement>("details.langmenu")) {
+    const label = menu.querySelector("summary");
+    menu.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || !menu.open) return;
+      menu.open = false;
+      label?.focus();
+    });
+    menu.addEventListener("focusout", (e) => {
+      const next = e.relatedTarget as Node | null;
+      if (next && !menu.contains(next)) menu.open = false;
+    });
+    document.addEventListener("click", (e) => {
+      if (menu.open && !menu.contains(e.target as Node)) menu.open = false;
+    });
   }
-</ul>
+</script>

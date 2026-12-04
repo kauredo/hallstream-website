@@ -11,11 +11,10 @@ export const product = {
   license: `${REPO}/blob/main/LICENSE`,
 } as const;
 
-// The app's guide to two and three cameras, one file per language.
-export const camerasGuide = {
-  pt: `${REPO}/blob/main/docs/cameras/GUIDE.md`,
-  en: `${REPO}/blob/main/docs/cameras/GUIDE.en.md`,
-} as const;
+// The app's guide to two and three cameras, in Portuguese and English. The
+// other languages link the English one.
+export const camerasGuide = (lang: string) =>
+  lang === "pt" ? `${REPO}/blob/main/docs/cameras/GUIDE.md` : `${REPO}/blob/main/docs/cameras/GUIDE.en.md`;
 
 // What the privacy page's YouTube section must link to for Google's verification.
 export const google = {

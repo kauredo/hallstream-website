@@ -2,10 +2,13 @@
 // Renders the share images (1200x630) into public/og/ from the two canvas
 // templates: OG-Home (dark, title left, the Clássico on-air frame right) and
 // OG-Guide (Soalho, kicker and title, an ink band with the lockup and the
-// domain). One image per page and language. Run it after changing a title.
+// domain). One image per page and language, public/og/<page>-<code>.png;
+// the layout falls back to the English image while a language has none.
+// Run it after changing a title, for every language or only the ones named:
 //   node scripts/og.mjs
+//   node scripts/og.mjs es fr
 import puppeteer from "puppeteer";
-import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -13,8 +16,13 @@ import { pathToFileURL } from "node:url";
 const root = resolve(".");
 const file = (p) => pathToFileURL(join(root, p)).href;
 const lockup = readFileSync("src/assets/brand/lockup.svg", "utf8").replace("<svg ", '<svg aria-hidden="true" ');
-const en = JSON.parse(readFileSync("src/i18n/en.json", "utf8"));
-const pt = JSON.parse(readFileSync("src/i18n/pt.json", "utf8"));
+// Every catalog in src/i18n/, or the languages named on the command line.
+const all = readdirSync("src/i18n").filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
+const asked = process.argv.slice(2);
+const unknown = asked.filter((code) => !all.includes(code));
+if (unknown.length) throw new Error(`no catalog for ${unknown.join(", ")}`);
+const codes = asked.length ? asked : all;
+const strings = (code) => JSON.parse(readFileSync(`src/i18n/${code}.json`, "utf8"));
 
 const head = `<meta charset="utf-8"><style>
 @font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;src:url("${file("public/fonts/Archivo-var-latin.woff2")}") format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
@@ -53,13 +61,16 @@ const guide = ({ kicker, title }) => `<!doctype html><html><head>${head}</head><
   </div>
 </div></body></html>`;
 
-const images = [
-  ["home-en.png", home({ title: en.home.h1, price: "Price: free", platform: "For Windows", alt: en.home.coverAlt })],
-  ["home-pt.png", home({ title: pt.home.h1, price: "Preço: grátis", platform: "Para Windows", alt: pt.home.coverAlt })],
-  ["consoles-en.png", guide({ kicker: en.consoles.crumbGuides.replace(/s$/, ""), title: en.consoles.ogTitle })],
-  ["consoles-pt.png", guide({ kicker: "Guia", title: pt.consoles.ogTitle })],
-  ["vs-sl-live-stream-en.png", guide({ kicker: en.consoles.crumbGuides.replace(/s$/, ""), title: "Hallstream vs SL Live Stream" })],
-];
+const images = codes.flatMap((code) => {
+  const s = strings(code);
+  const { price, platform, guide: kicker } = s.common.og;
+  return [
+    [`home-${code}.png`, home({ title: s.home.h1, price, platform, alt: s.home.coverAlt })],
+    [`consoles-${code}.png`, guide({ kicker, title: s.consoles.ogTitle })],
+    // The vs page is in English only.
+    ...(code === "en" ? [["vs-sl-live-stream-en.png", guide({ kicker, title: "Hallstream vs SL Live Stream" })]] : []),
+  ];
+});
 
 const dir = mkdtempSync(join(tmpdir(), "hs-og-"));
 const browser = await puppeteer.launch();

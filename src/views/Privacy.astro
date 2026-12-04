@@ -11,7 +11,7 @@ const { lang } = Astro.props;
 const p = t(lang).privacy;
 ---
 
-<BaseLayout lang={lang} route="privacy" title={`${p.title} | Hallstream`} description={p.description} og={`home-${lang}.png`}>
+<BaseLayout lang={lang} route="privacy" title={`${p.title} | Hallstream`} description={p.description} og="home">
   <article>
     <header class="dk page-top">
       <div class="wrap">

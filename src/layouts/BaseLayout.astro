@@ -3,8 +3,10 @@ import "@/styles/global.css";
 import Masthead from "@/components/Masthead.astro";
 import Footer from "@/components/Footer.astro";
 import Closing from "@/components/Closing.astro";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { t } from "@/i18n";
-import { routes, path, htmlLang, ogLocale, other, type Lang, type RouteId } from "@/i18n/routes";
+import { routes, path, htmlLang, ogLocale, langs, langsOf, type Lang, type RouteId } from "@/i18n/routes";
 import { pageDates } from "@/data/pageDates";
 import { jsonLd } from "@/utils/jsonLd";
 
@@ -13,7 +15,7 @@ interface Props {
   route: RouteId;
   title: string;
   description: string;
-  /** A file in public/og/, rendered by scripts/og.mjs. */
+  /** The page's share image, public/og/<og>-<lang>.png, rendered by scripts/og.mjs. */
   og: string;
   type?: "website" | "article";
   schema?: Record<string, unknown>[];
@@ -24,8 +26,10 @@ const indexed = routes[route].indexed;
 const site = Astro.site!;
 const here = path(route, lang);
 const canonical = new URL(here, site).href;
-const alternate = (l: Lang) => new URL(path(route, l), site).href;
-const image = new URL(`/og/${og}`, site).href;
+const others = langsOf(route).filter((l) => l !== lang);
+// A language whose image is not rendered yet shares the English one.
+const ogFile = [`${og}-${lang}.png`, `${og}-en.png`].find((f) => existsSync(join(process.cwd(), "public/og", f)));
+const image = new URL(`/og/${ogFile}`, site).href;
 const dates = pageDates[here];
 const s = t(lang).common;
 
@@ -35,9 +39,12 @@ const graph = [
     "@id": `${site.href}#website`,
     name: "Hallstream",
     url: site.href,
-    inLanguage: ["en", "pt-PT"],
+    inLanguage: langs.map((l) => htmlLang[l]),
     publisher: { "@type": "Person", name: "kauredo", url: "https://github.com/kauredo" },
   },
+  ...(indexed
+    ? [{ "@type": "WebPage", "@id": canonical, url: canonical, name: title, inLanguage: htmlLang[lang], isPartOf: { "@id": `${site.href}#website` } }]
+    : []),
   ...schema,
 ];
 ---
@@ -51,14 +58,13 @@ const graph = [
     <meta name="description" content={description} />
     <meta name="robots" content={indexed ? "index, follow" : "noindex, follow"} />
     {indexed && <link rel="canonical" href={canonical} />}
-    {indexed && <link rel="alternate" hreflang="en" href={alternate("en")} />}
-    {indexed && <link rel="alternate" hreflang="pt-PT" href={alternate("pt")} />}
-    {indexed && <link rel="alternate" hreflang="x-default" href={alternate("en")} />}
+    {indexed && langsOf(route).map((l) => <link rel="alternate" hreflang={htmlLang[l]} href={new URL(path(route, l), site).href} />)}
+    {indexed && <link rel="alternate" hreflang="x-default" href={new URL(path(route, "en"), site).href} />}
 
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content="Hallstream" />
     <meta property="og:locale" content={ogLocale[lang]} />
-    <meta property="og:locale:alternate" content={ogLocale[other(lang)]} />
+    {others.map((l) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
     {indexed && <meta property="og:url" content={canonical} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

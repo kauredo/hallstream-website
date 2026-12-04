@@ -5,7 +5,7 @@ import DownloadButton from "@/components/DownloadButton.astro";
 import Shot from "@/components/Shot.astro";
 import Tick from "@/components/Tick.astro";
 import { t } from "@/i18n";
-import { path, type Lang } from "@/i18n/routes";
+import { path, htmlLang, langs, type Lang } from "@/i18n/routes";
 import { product } from "@/data/links";
 import { getDownload, operatingSystem } from "@/utils/release";
 
@@ -15,8 +15,9 @@ interface Props {
 const { lang } = Astro.props;
 const s = t(lang);
 const h = s.home;
-// The app's own screenshots, in the page's language (scripts/app-shots.mjs).
-const shots = lang === "en" ? "/images/en" : "/images";
+// The app's own screenshots (scripts/app-shots.mjs): Portuguese for pt, English for
+// every other language.
+const shots = lang === "pt" ? "/images" : "/images/en";
 const dl = await getDownload();
 
 // The large On air frame opens on Cor do Clube (Club Colour), the look the panel crop shows
@@ -38,7 +39,7 @@ const schema = [
     description: h.description,
     applicationCategory: "MultimediaApplication",
     operatingSystem: operatingSystem(dl),
-    inLanguage: "pt-PT",
+    inLanguage: langs.map((l) => htmlLang[l]),
     isAccessibleForFree: true,
     license: "https://www.gnu.org/licenses/agpl-3.0.html",
     offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
@@ -51,7 +52,7 @@ const schema = [
 ];
 ---
 
-<BaseLayout lang={lang} route="home" title={h.title} description={h.description} og={`home-${lang}.png`} schema={schema}>
+<BaseLayout lang={lang} route="home" title={h.title} description={h.description} og="home" schema={schema}>
   <svg width="0" height="0" class="sprite" aria-hidden="true">
     <symbol id="colon" viewBox="262 205 70 168">
       <path fill-rule="evenodd" d="M314.88829,207.90555c8.39175,0 14.11716,6.80286 12.78803,15.19464l-6.70637,42.34237c-0.66456,4.19588 -4.60472,7.59732 -8.80062,7.59732h-25.3244c-4.19588,0 -7.05857,-3.40144 -6.39404,-7.59732l6.70637,-42.34237c1.32912,-8.39175 9.20947,-15.19464 17.60122,-15.19464zM308.15835,298.3643c4.19588,0 7.05857,3.40144 6.39404,7.59732l-7.73319,48.82543c-1.32912,8.39175 -9.20947,15.19464 -17.60122,15.19464h-10.12976c-8.39175,0 -14.11716,-6.80286 -12.78803,-15.19464l7.73319,-48.82543c0.66456,-4.19588 4.60472,-7.59732 8.80062,-7.59732z"></path>

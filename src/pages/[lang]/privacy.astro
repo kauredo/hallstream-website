@@ -1,0 +1,8 @@
+---
+import Privacy from "@/views/Privacy.astro";
+import { langPaths } from "@/i18n";
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+---
+
+<Privacy lang={lang} />

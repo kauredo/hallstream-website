@@ -11,10 +11,8 @@
     },
     "lang": {
       "label": "Língua",
-      "short": "PT",
-      "otherShort": "EN",
       "name": "Português",
-      "otherName": "English"
+      "short": "PT"
     },
     "download": {
       "button": "Descarregar para Windows",
@@ -39,6 +37,11 @@
       }
     },
     "cta": "Transmita o próximo jogo em casa.",
+    "og": {
+      "price": "Preço: grátis",
+      "platform": "Para Windows",
+      "guide": "Guia"
+    },
     "footer": {
       "contribute": "Quem quiser contribuir pode ajudar com outra consola ou outra modalidade, uma tradução, ou testes num jogo a sério.",
       "contributeLink": "Comece no GitHub",
@@ -91,7 +94,7 @@
         ["Plantéis e jogos", "Escreva-os à mão ou importe um CSV. Os clubes portugueses de basquetebol podem trazer os dois da federação. O próximo jogo aparece no ecrã «próximo jogo»."],
         ["Sem internet", "Depois do primeiro arranque, o grafismo, o painel e a página de marcação continuam a funcionar se a internet do pavilhão falhar."],
         ["Modo demonstração", "Joga um jogo a fingir sem consola ligada, para aprender em casa antes de sábado."],
-        ["Línguas", "A aplicação fala português europeu e inglês britânico. Escolha na configuração inicial ou nas Definições. Outras línguas podem chegar com traduções da comunidade."]
+        ["Línguas", "A aplicação fala onze línguas: português europeu, inglês britânico, espanhol, francês, alemão, italiano, esloveno, sérvio, lituano, turco e grego. Escolha uma na configuração inicial ou nas Definições. Outras podem chegar com traduções da comunidade."]
       ],
       "licenceTerm": "Licença",
       "licence": "Grátis e de código aberto, com licença AGPL-3.0. O código está no",

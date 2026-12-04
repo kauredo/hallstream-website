@@ -2,17 +2,32 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { pageDates } from "./pageDates.ts";
-import { routes } from "../i18n/routes.ts";
+import { langs, langsOf, path, routes, type RouteId } from "../i18n/routes.ts";
 import { jsonLd } from "../utils/jsonLd.ts";
 import { maker } from "./links.ts";
 
-test("every indexable route has dates, in both languages", () => {
-  for (const route of Object.values(routes)) {
-    if (!route.indexed) continue;
-    for (const path of [route.en, route.pt]) {
-      assert.ok(pageDates[path], `${path} is missing from pageDates`);
+test("every indexable route has dates, in every language it exists in", () => {
+  for (const id of Object.keys(routes) as RouteId[]) {
+    if (!routes[id].indexed) continue;
+    for (const lang of langsOf(id)) {
+      assert.ok(pageDates[path(id, lang)], `${path(id, lang)} is missing from pageDates`);
     }
   }
+});
+
+test("pageDates names no page that is not built", () => {
+  const built = new Set((Object.keys(routes) as RouteId[]).flatMap((id) => langsOf(id).map((l) => path(id, l))));
+  for (const p of Object.keys(pageDates)) assert.ok(built.has(p), `${p} is not a page`);
+});
+
+test("English and Portuguese keep their URLs, the other languages sit under /<code>/", () => {
+  assert.equal(path("home", "en"), "/");
+  assert.equal(path("home", "pt"), "/pt/");
+  assert.equal(path("consoles", "pt"), "/pt/guides/supported-consoles/");
+  assert.equal(path("consoles", "sr"), "/sr/guides/supported-consoles/");
+  assert.equal(path("notFound", "el"), "/el/404/");
+  for (const lang of langs) assert.equal(path("vsSlLiveStream", lang), "/vs/sl-live-stream/");
+  assert.deepEqual(langsOf("vsSlLiveStream"), ["en"]);
 });
 
 test("dates are ISO days and modified is not before published", () => {
@@ -45,12 +60,22 @@ const keys = (o: any, prefix = ""): string[] =>
     v && typeof v === "object" && !Array.isArray(v) ? keys(v, `${prefix}${k}.`) : [`${prefix}${k}`],
   );
 
-test("en.json and pt.json have the same keys", () => {
-  assert.deepEqual(keys(load("pt")).sort(), keys(load("en")).sort());
+test("every language has a catalog with exactly en.json's keys", () => {
+  const en = keys(load("en")).sort();
+  for (const lang of langs) assert.deepEqual(keys(load(lang)).sort(), en, `${lang}.json`);
+});
+
+test("each catalog names its own language, and no two share a name or label", () => {
+  const own = langs.map((lang) => load(lang).common.lang);
+  for (const [i, l] of own.entries()) {
+    assert.ok(l.name && l.short && l.label, `${langs[i]}.json: common.lang is incomplete`);
+  }
+  assert.equal(new Set(own.map((l) => l.name)).size, langs.length, "two catalogs share a language name");
+  assert.equal(new Set(own.map((l) => l.short)).size, langs.length, "two catalogs share a short label");
 });
 
 test("no string has an em dash", () => {
-  for (const lang of ["en", "pt"]) {
+  for (const lang of langs) {
     assert.ok(!JSON.stringify(load(lang)).includes("—"), `${lang}.json has an em dash`);
   }
 });
@@ -59,7 +84,7 @@ const strings = (o: any): string[] =>
   typeof o === "string" ? [o] : Object.values(o).flatMap(strings);
 
 test("no string has a straight quote or apostrophe", () => {
-  for (const lang of ["en", "pt"]) {
+  for (const lang of langs) {
     for (const s of strings(load(lang))) {
       assert.ok(!/['"]/.test(s), `${lang}.json: ${s}`);
     }

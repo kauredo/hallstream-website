@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { t } from "@/i18n";
-import { path, type Lang } from "@/i18n/routes";
+import { path, prefixed, type Lang } from "@/i18n/routes";
 
 interface Props {
   lang: Lang;
@@ -10,15 +10,17 @@ const { lang } = Astro.props;
 const n = t(lang).notFound;
 ---
 
-<BaseLayout lang={lang} route="notFound" title={`${n.title} | Hallstream`} description={n.description} og={`home-${lang}.png`}>
+<BaseLayout lang={lang} route="notFound" title={`${n.title} | Hallstream`} description={n.description} og="home">
   {
     lang === "en" && (
-      // Vercel answers every missing URL with this page and its 404 status. Under /pt/ it
-      // swaps in the Portuguese page, so the reader gets their language and the status stays.
-      <script is:inline>
-        if (location.pathname.indexOf("/pt/") === 0) {
+      // Vercel answers every missing URL with this page and its 404 status. Under /<code>/
+      // it swaps in that language's page, so the reader gets their language and the
+      // status stays.
+      <script is:inline define:vars={{ prefixed }}>
+        var code = location.pathname.split("/")[1];
+        if (prefixed.indexOf(code) !== -1) {
           document.documentElement.style.visibility = "hidden";
-          fetch("/pt/404/")
+          fetch("/" + code + "/404/")
             .then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
             .then(function (html) { document.open(); document.write(html); document.close(); })
             .catch(function () { document.documentElement.style.visibility = ""; });
