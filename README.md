@@ -2,7 +2,7 @@
 
 The website for [Hallstream](https://github.com/kauredo/hallstream), a free, open-source Windows app that streams a club's home games (basketball, futsal, handball, volleyball or soccer) to YouTube with the score on screen.
 
-It is a static Astro 5 site, in English at `/` and European Portuguese at `/pt/`, deployed on Vercel.
+It is a static Astro 5 site, in English at `/` and ten more languages under `/<code>/` (European Portuguese at `/pt/`), deployed on Vercel. `src/i18n/routes.ts` lists the languages and the pages.
 
 ## Commands
 
@@ -24,10 +24,12 @@ The build reads the latest release of `kauredo/hallstream` from the GitHub API. 
 
 | Route | Page |
 |---|---|
-| `/`, `/pt/` | Home |
-| `/guides/supported-consoles/`, `/pt/guides/supported-consoles/` | Supported consoles |
-| `/privacy/`, `/pt/privacy/` | Privacy |
-| `/404.html`, `/pt/404/` | Not found |
+| `/`, `/<code>/` | Home |
+| `/guides/supported-consoles/`, `/<code>/guides/supported-consoles/` | Supported consoles |
+| `/privacy/`, `/<code>/privacy/` | Privacy |
+| `/terms/`, `/<code>/terms/` | Terms of use |
+| `/vs/sl-live-stream/` | Hallstream vs SL Live Stream, English only |
+| `/404.html`, `/<code>/404/` | Not found |
 
 The "Hallstream vs …" template (`src/views/Vs.astro`) is built but not routed. `docs/vs-pages.md` says how to add one.
 

@@ -27,7 +27,7 @@ The page prints the oldest `checked` date as "details checked on …" and links 
 ## 2. Add the data and the route
 
 1. Put the object in `src/data/vs/<slug>.ts`, exporting a `VsAlternative`.
-2. Add the route to `src/i18n/routes.ts`. The template is English only, so give `pt` the same path as `en` until a Portuguese version exists, and keep `indexed: true`.
+2. Add the route to `src/i18n/routes.ts` with its English path, `indexed: true` and `englishOnly: true`. The template is English only, so every language links the English URL and the hreflang lists only `en`.
 3. Add the page, `src/pages/vs/<slug>.astro`:
 
    ```astro
