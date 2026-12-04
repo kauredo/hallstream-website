@@ -42,6 +42,19 @@ const p = t(lang).privacy;
         <ul>
           {p.googleList.map((item) => <li>{item}</li>)}
         </ul>
+
+        <h3 id="sharing">{p.shareH3}</h3>
+        <p>{p.share}</p>
+        <ul>
+          {p.shareList.map((item) => <li>{item}</li>)}
+        </ul>
+        <p>{p.shareEnd}</p>
+
+        <h3 id="protection">{p.protectH3}</h3>
+        <p>{p.protect}</p>
+        <ul>
+          {p.protectList.map((item) => <li>{item}</li>)}
+        </ul>
         <p>{p.googleStore}</p>
         <p>{p.googleDelete} <a href={google.permissions}>{p.googleDeleteLink}</a>.</p>
         <p>{p.googleLimited} <a href={google.userDataPolicy}>{p.googleLimitedLink}</a>{p.googleLimitedEnd}</p>

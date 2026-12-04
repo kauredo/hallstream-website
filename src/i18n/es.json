@@ -186,7 +186,7 @@
     "title": "Privacidad",
     "description": "Qué recogen hallstream.com y la app Hallstream: visitas contadas sin cookies en la web y, en la app, solo lo que tú conectes.",
     "h1": "Privacidad",
-    "intro": "Hallstream no nos envía nada. Solo habla con YouTube, el calendario de la federación y OBS cuando tú los configuras. Esta web no usa cookies. Actualizado el 1 de diciembre de 2026.",
+    "intro": "Hallstream no nos envía nada. Solo habla con YouTube, el calendario de la federación y OBS cuando tú los configuras. Esta web no usa cookies. Actualizado el 4 de diciembre de 2026.",
     "siteH2": "En esta web",
     "site": "Vercel Web Analytics cuenta las visitas. Registra la página, la web de procedencia, tu país y el tipo de navegador y de dispositivo. Reconoce una visita por un hash de la petición que Vercel borra a las 24 horas, y no usa cookies. No hay publicidad.",
     "siteLink": "Los detalles de Vercel",
@@ -213,7 +213,23 @@
       "Crea la emisión en directo de cada partido con su título, su descripción y su miniatura, y la vincula a esa emisión reutilizable.",
       "Después del partido pone el vídeo como oculto, y la pestaña Emisiones lista las emisiones anteriores del canal."
     ],
-    "googleStore": "El inicio de sesión, la clave de emisión y la lista de emisiones se quedan en el PC del pabellón, en la carpeta de la app. En Windows la app cifra ese archivo para el usuario de Windows, y en un Mac o en Linux solo ese usuario puede leerlo. Nada de eso nos llega a nosotros ni a nadie más. Hallstream no tiene ningún servidor que lo reciba, no muestra anuncios, no vende nada y no entrena ninguna IA con ello. La app no hace copias agregadas ni anonimizadas de estos datos.",
+    "shareH3": "Quién recibe tus datos de Google",
+    "share": "Hallstream no comparte, transfiere ni divulga datos de usuario de Google a terceros, y ninguno llega al desarrollador de Hallstream. La aplicación envía datos de tu cuenta de Google solo a dos sitios, ambos del lado del club:",
+    "shareList": [
+      "Al propio Google, a través de la YouTube Data API, para crear y actualizar las emisiones del club.",
+      "A OBS, en el mismo PC o la misma red, que recibe el servidor y la clave de la transmisión para enviar el vídeo a YouTube."
+    ],
+    "shareEnd": "El panel de control muestra el nombre y la imagen del canal y la lista de emisiones en el PC, y en un móvil solo si el club activó el acceso desde el móvil y el móvil tiene el PIN. Ningún anunciante, intermediario de datos ni empresa de IA recibe nada de esto.",
+    "protectH3": "Cómo se protegen los datos",
+    "protect": "La aplicación protege los datos de usuario de Google así:",
+    "protectList": [
+      "Habla con Google solo por HTTPS (TLS).",
+      "El inicio de sesión usa el flujo de Google para aplicaciones de escritorio. El navegador devuelve el código a la aplicación en 127.0.0.1, y un valor de estado aleatorio y PKCE impiden que otro programa lo use. La aplicación nunca ve tu contraseña de Google.",
+      "La sesión, la clave de la transmisión y la lista de emisiones están en un archivo en la carpeta de la aplicación. En Windows la aplicación cifra ese archivo con la API de protección de datos de Windows (DPAPI) para el usuario de Windows que la ejecuta. En Mac o Linux solo ese usuario puede leerlo (permisos 0600).",
+      "El panel de control solo responde en el propio PC, salvo que el club active el acceso desde el móvil, que exige un PIN de 4 dígitos en cada petición desde otro dispositivo.",
+      "Desconectar revoca la sesión en Google y la borra del PC."
+    ],
+    "googleStore": "Hallstream no tiene ningún servidor que reciba nada de esto. No muestra anuncios, no vende nada, no entrena ninguna IA con datos de usuario de Google y no hace copias agregadas ni anonimizadas de ellos.",
     "googleDelete": "Desconectar, en Ajustes > YouTube, revoca el inicio de sesión en Google y lo borra del PC. También puedes quitar el acceso de Hallstream desde tu cuenta de Google. Borrar la carpeta de la app borra el resto. Hasta que hagas una de estas cosas, la app guarda el inicio de sesión para poder crear la emisión del próximo partido, y vuelve a pedir la lista de emisiones cada vez que abres la pestaña Emisiones.",
     "googleDeleteLink": "Permisos de la cuenta de Google",
     "googleLimited": "El uso y la transferencia por parte de Hallstream de la información recibida de las API de Google cumplen la",

@@ -186,7 +186,7 @@
     "title": "Privatnost",
     "description": "Šta hallstream.com i aplikacija Hallstream prikupljaju: brojanje poseta bez kolačića na sajtu, a u aplikaciji samo ono sa čim je povežete.",
     "h1": "Privatnost",
-    "intro": "Hallstream nama ne šalje ništa. Razgovara sa YouTubeom, kalendarom saveza i OBS-om samo kada ih podesite. Ovaj sajt ne postavlja kolačiće. Ažurirano 1. decembra 2026.",
+    "intro": "Hallstream nama ne šalje ništa. Razgovara sa YouTubeom, kalendarom saveza i OBS-om samo kada ih podesite. Ovaj sajt ne postavlja kolačiće. Ažurirano 4. decembra 2026.",
     "siteH2": "Na ovom sajtu",
     "site": "Vercel Web Analytics broji posete. Beleži stranicu, sajt sa kog ste došli, vašu zemlju i vrstu pregledača i uređaja. Posetu prepoznaje po hešu zahteva, koji Vercel briše posle 24 sata, i ne postavlja kolačiće. Nema reklama.",
     "siteLink": "Detalji o Vercelu",
@@ -213,7 +213,23 @@
       "Pravi prenos uživo svake utakmice sa naslovom, opisom i sličicom, i povezuje ga sa tim streamom.",
       "Posle utakmice čini video nenavedenim, a kartica Prenosi prikazuje ranije prenose kanala."
     ],
-    "googleStore": "Prijava, ključ prenosa i lista prenosa ostaju na računaru u dvorani, u fascikli aplikacije. Na Windowsu aplikacija šifruje tu datoteku za korisnika Windowsa, a na Macu i Linuxu samo taj korisnik može da je čita. Ništa od toga ne stiže do nas ni do bilo koga drugog. Hallstream nema server koji to prima, ne prikazuje reklame, ništa ne prodaje i ne trenira AI na tim podacima. Aplikacija ne pravi zbirne ni anonimizovane kopije ovih podataka.",
+    "shareH3": "Ko prima vaše Google podatke",
+    "share": "Hallstream ne deli, ne prenosi i ne otkriva podatke Google korisnika trećim licima, i nijedan od njih ne stiže do programera Hallstreama. Aplikacija šalje podatke sa vašeg Google naloga samo na dva mesta, oba na strani kluba:",
+    "shareList": [
+      "Samom Googleu, preko YouTube Data API-ja, da napravi i ažurira prenose kluba.",
+      "OBS-u, na istom računaru ili u istoj mreži, koji prima adresu servera i ključ strima da bi poslao video na YouTube."
+    ],
+    "shareEnd": "Kontrolna tabla prikazuje ime i sliku kanala i spisak prenosa na računaru, a na telefonu samo ako je klub uključio pristup sa telefona i telefon ima PIN. Nijedan oglašivač, posrednik podataka ili AI kompanija ne prima ništa od toga.",
+    "protectH3": "Kako su podaci zaštićeni",
+    "protect": "Aplikacija štiti podatke Google korisnika na ove načine:",
+    "protectList": [
+      "Sa Googleom komunicira samo preko HTTPS-a (TLS).",
+      "Prijava koristi Googleov tok za desktop aplikacije. Pregledač vraća kod aplikaciji na 127.0.0.1, a nasumična vrednost stanja i PKCE sprečavaju da ga koristi bilo koji drugi program. Aplikacija nikada ne vidi vašu Google lozinku.",
+      "Prijava, ključ strima i spisak prenosa nalaze se u jednoj datoteci u folderu aplikacije. Na Windowsu aplikacija šifruje tu datoteku pomoću Windows Data Protection API-ja (DPAPI) za Windows korisnika koji pokreće aplikaciju. Na Macu ili Linuxu samo taj korisnik može da je čita (dozvole 0600).",
+      "Kontrolna tabla odgovara samo na samom računaru, osim ako klub ne uključi pristup sa telefona, koji za svaki zahtev sa drugog uređaja traži PIN od 4 cifre.",
+      "Prekini vezu opoziva prijavu kod Googlea i briše je sa računara."
+    ],
+    "googleStore": "Hallstream nema server koji bilo šta od ovoga prima. Ne prikazuje oglase, ništa ne prodaje, ne trenira nijedan AI na podacima Google korisnika i ne pravi zbirne ni anonimizovane kopije tih podataka.",
     "googleDelete": "Prekini vezu, u Podešavanja > YouTube, opoziva prijavu kod Googlea i briše je sa računara. Možete i da uklonite Hallstreamov pristup iz svog Google naloga. Brisanjem fascikle aplikacije brišete ostalo. Dok to ne uradite, aplikacija čuva prijavu da bi mogla da napravi prenos sledeće utakmice, i ponovo preuzima listu prenosa svaki put kada otvorite karticu Prenosi.",
     "googleDeleteLink": "Dozvole Google naloga",
     "googleLimited": "Hallstream koristi i prenosi podatke dobijene od Google API-ja u skladu sa dokumentom",

@@ -186,7 +186,7 @@
     "title": "Confidentialité",
     "description": "Ce que collectent hallstream.com et l’application : des visites comptées sans cookies sur le site, et dans l’application, seulement ce que vous connectez.",
     "h1": "Confidentialité",
-    "intro": "Hallstream ne nous envoie rien. Il ne communique avec YouTube, le calendrier de la fédération et OBS que si vous les configurez. Ce site ne pose aucun cookie. Mis à jour le 1er décembre 2026.",
+    "intro": "Hallstream ne nous envoie rien. Il ne communique avec YouTube, le calendrier de la fédération et OBS que si vous les configurez. Ce site ne pose aucun cookie. Mis à jour le 4 décembre 2026.",
     "siteH2": "Sur ce site",
     "site": "Vercel Web Analytics compte les visites. Il enregistre la page, le site d’origine, votre pays, ainsi que votre navigateur et votre type d’appareil. Il reconnaît une visite grâce à un hachage de la requête que Vercel supprime au bout de 24 heures, et il ne pose aucun cookie. Il n’y a aucune publicité.",
     "siteLink": "Les détails de Vercel",
@@ -213,7 +213,23 @@
       "Elle crée le direct de chaque match avec son titre, sa description et sa miniature, et le relie à ce flux.",
       "Après le match, elle passe la vidéo en non répertoriée, et l’onglet Directs liste les anciens directs de la chaîne."
     ],
-    "googleStore": "La connexion, la clé de flux et la liste des directs restent sur le PC de la salle, dans le dossier de l’application. Sous Windows, l’application chiffre ce fichier pour l’utilisateur Windows, et sur Mac ou Linux seul cet utilisateur peut le lire. Rien de tout cela ne nous parvient, ni à personne d’autre. Hallstream n’a aucun serveur qui le reçoive, n’affiche pas de publicité, ne vend rien et n’entraîne aucune IA avec. L’application ne fait aucune copie agrégée ou anonymisée de ces données.",
+    "shareH3": "Qui reçoit vos données Google",
+    "share": "Hallstream ne partage, ne transfère et ne divulgue aucune donnée utilisateur Google à des tiers, et aucune ne parvient au développeur de Hallstream. L’application envoie les données de votre compte Google à deux endroits seulement, tous deux du côté du club :",
+    "shareList": [
+      "Google lui-même, via la YouTube Data API, pour créer et mettre à jour les diffusions du club.",
+      "OBS, sur le même PC ou le même réseau, qui reçoit l’adresse du serveur et la clé du flux pour envoyer la vidéo à YouTube."
+    ],
+    "shareEnd": "Le panneau de contrôle affiche le nom et l’image de la chaîne et la liste des diffusions sur le PC, et sur un téléphone seulement si le club a activé l’accès par téléphone et que le téléphone a le code PIN. Aucun annonceur, courtier en données ou entreprise d’IA n’en reçoit quoi que ce soit.",
+    "protectH3": "Comment les données sont protégées",
+    "protect": "L’application protège les données utilisateur Google de ces façons :",
+    "protectList": [
+      "Elle communique avec Google uniquement en HTTPS (TLS).",
+      "La connexion utilise le flux de Google pour les applications de bureau. Le navigateur renvoie le code à l’application sur 127.0.0.1, et une valeur d’état aléatoire et PKCE empêchent tout autre programme de l’utiliser. L’application ne voit jamais votre mot de passe Google.",
+      "La connexion, la clé du flux et la liste des diffusions sont dans un seul fichier, dans le dossier de l’application. Sous Windows, l’application chiffre ce fichier avec l’API de protection des données de Windows (DPAPI) pour l’utilisateur Windows qui la lance. Sur Mac ou Linux, seul cet utilisateur peut le lire (droits 0600).",
+      "Le panneau de contrôle ne répond que sur le PC lui-même, sauf si le club active l’accès par téléphone, qui exige un code PIN à 4 chiffres pour chaque requête venant d’un autre appareil.",
+      "Déconnecter révoque la connexion chez Google et la supprime du PC."
+    ],
+    "googleStore": "Hallstream n’a aucun serveur qui reçoive ces données. Il n’affiche pas de publicité, ne vend rien, n’entraîne aucune IA avec des données utilisateur Google et n’en fait aucune copie agrégée ou anonymisée.",
     "googleDelete": "Déconnecter, dans Réglages > YouTube, révoque la connexion chez Google et la supprime du PC. Vous pouvez aussi retirer l’accès de Hallstream depuis votre compte Google. Supprimer le dossier de l’application supprime le reste. Tant que vous n’avez rien fait de tout cela, l’application garde la connexion pour pouvoir créer le direct du match suivant, et elle récupère à nouveau la liste des directs chaque fois que vous ouvrez l’onglet Directs.",
     "googleDeleteLink": "Autorisations du compte Google",
     "googleLimited": "L’utilisation et le transfert par Hallstream des informations reçues des API Google respectent le",

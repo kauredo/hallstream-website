@@ -333,7 +333,7 @@
     "title": "Gizlilik",
     "description": "hallstream.com ve Hallstream uygulaması ne toplar: sitede çerezsiz ziyaret sayımı, uygulamada yalnızca bağladığınız servisler.",
     "h1": "Gizlilik",
-    "intro": "Hallstream bize hiçbir şey göndermez. YouTube, federasyon takvimi ve OBS ile yalnızca siz bunları kurduğunuzda konuşur. Bu site çerez kullanmaz. Güncelleme: 1 Aralık 2026.",
+    "intro": "Hallstream bize hiçbir şey göndermez. YouTube, federasyon takvimi ve OBS ile yalnızca siz bunları kurduğunuzda konuşur. Bu site çerez kullanmaz. Güncelleme: 4 Aralık 2026.",
     "siteH2": "Bu web sitesinde",
     "site": "Vercel Web Analytics ziyaretleri sayar. Sayfayı, yönlendiren siteyi, ülkenizi, tarayıcınızı ve cihaz türünüzü kaydeder. Bir ziyareti, Vercel’in 24 saat sonra sildiği bir istek özetiyle (hash) tanır ve çerez kullanmaz. Reklam yok.",
     "siteLink": "Vercel’in açıklaması",
@@ -360,7 +360,23 @@
       "Her maçın canlı yayınını başlığı, açıklaması ve küçük resmiyle oluşturur ve o akışa bağlar.",
       "Maçtan sonra videoyu liste dışı yapar; Yayınlar sekmesi de kanalın geçmiş yayınlarını listeler."
     ],
-    "googleStore": "Oturum bilgisi, yayın anahtarı ve yayın listesi salonun bilgisayarında, uygulamanın klasöründe kalır. Windows’ta uygulama bu dosyayı Windows kullanıcısı için şifreler, Mac’te veya Linux’ta yalnızca o kullanıcı okuyabilir. Hiçbiri bize veya başka birine ulaşmaz. Hallstream’in bu verileri alan bir sunucusu yoktur; reklam göstermez, hiçbir şey satmaz ve bu verilerle yapay zekâ eğitmez. Uygulama bu verilerin toplu veya anonimleştirilmiş kopyalarını oluşturmaz.",
+    "shareH3": "Google verilerinizi kim alır",
+    "share": "Hallstream, Google kullanıcı verilerini hiçbir üçüncü tarafla paylaşmaz, aktarmaz veya ifşa etmez ve bu verilerin hiçbiri Hallstream geliştiricisine ulaşmaz. Uygulama Google hesabınızdaki verileri yalnızca iki yere gönderir, ikisi de kulübün tarafındadır:",
+    "shareList": [
+      "Kulübün yayınlarını oluşturmak ve güncellemek için YouTube Data API üzerinden Google’ın kendisine.",
+      "Videoyu YouTube’a gönderebilmesi için yayının sunucu adresini ve anahtarını alan, aynı bilgisayardaki veya ağdaki OBS’ye."
+    ],
+    "shareEnd": "Kontrol paneli kanalın adını, resmini ve yayın listesini bilgisayarda gösterir; telefonda ise yalnızca kulüp telefon erişimini açtıysa ve telefonda PIN varsa gösterir. Hiçbir reklamveren, veri simsarı veya yapay zekâ şirketi bunlardan hiçbirini almaz.",
+    "protectH3": "Veriler nasıl korunur",
+    "protect": "Uygulama Google kullanıcı verilerini şu yollarla korur:",
+    "protectList": [
+      "Google ile yalnızca HTTPS (TLS) üzerinden konuşur.",
+      "Oturum açma, Google’ın masaüstü uygulamaları için akışını kullanır. Tarayıcı kodu 127.0.0.1 üzerindeki uygulamaya geri verir; rastgele bir state değeri ve PKCE başka bir programın onu kullanmasını engeller. Uygulama Google şifrenizi hiçbir zaman görmez.",
+      "Oturum bilgisi, yayın anahtarı ve yayın listesi uygulamanın klasöründeki tek bir dosyada durur. Windows’ta uygulama bu dosyayı, uygulamayı çalıştıran Windows kullanıcısı için Windows Veri Koruma API’si (DPAPI) ile şifreler. Mac veya Linux’ta dosyayı yalnızca o kullanıcı okuyabilir (dosya izni 0600).",
+      "Kontrol paneli, kulüp telefon erişimini açmadıkça yalnızca bilgisayarın kendisinde yanıt verir; telefon erişimi başka bir cihazdan gelen her istek için 4 haneli bir PIN ister.",
+      "Bağlantıyı kes, Google’daki oturumu iptal eder ve bilgisayardan siler."
+    ],
+    "googleStore": "Hallstream’in bunların hiçbirini alan bir sunucusu yoktur. Reklam göstermez, hiçbir şey satmaz, Google kullanıcı verileriyle hiçbir yapay zekâ eğitmez ve bu verilerin toplu veya anonimleştirilmiş kopyalarını oluşturmaz.",
     "googleDelete": "Ayarlar > YouTube bölümündeki Bağlantıyı kes, oturumu Google’da iptal eder ve bilgisayardan siler. Hallstream’in erişimini Google Hesabınızdan da kaldırabilirsiniz. Uygulamanın klasörünü silmek gerisini siler. Bunlardan birini yapana kadar uygulama, sonraki maçın yayınını oluşturabilmek için oturumu tutar ve Yayınlar sekmesini her açtığınızda yayın listesini yeniden alır.",
     "googleDeleteLink": "Google Hesabı izinleri",
     "googleLimited": "Hallstream’in Google API’lerinden aldığı bilgileri kullanması ve aktarması, şu politikaya uyar:",

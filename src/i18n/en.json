@@ -186,7 +186,7 @@
     "title": "Privacy",
     "description": "What hallstream.com and the Hallstream app collect: cookieless visit counts on the site, and in the app only what you connect it to.",
     "h1": "Privacy",
-    "intro": "Hallstream sends nothing to us. It talks to YouTube, the federation calendar and OBS only when you set them up. This site sets no cookies. Updated 1 December 2026.",
+    "intro": "Hallstream sends nothing to us. It talks to YouTube, the federation calendar and OBS only when you set them up. This site sets no cookies. Updated 4 December 2026.",
     "siteH2": "On this website",
     "site": "Vercel Web Analytics counts visits. It records the page, the referring site, your country, and your browser and device type. It recognises a visit by a hash of the request that Vercel deletes after 24 hours, and it sets no cookies. There is no advertising.",
     "siteLink": "Vercel’s details",
@@ -213,7 +213,23 @@
       "It creates each game’s live broadcast with its title, description and thumbnail, and links it to that stream.",
       "After the game it makes the video unlisted, and the Streams tab lists the channel’s past broadcasts."
     ],
-    "googleStore": "The login, the stream key and the list of broadcasts stay on the hall’s PC, in the app’s folder. On Windows the app encrypts that file for the Windows user, and on a Mac or Linux only that user can read it. None of it reaches us or anyone else. Hallstream has no server that receives it, shows no ads, sells nothing and trains no AI with it. The app makes no aggregated or anonymized copies of this data.",
+    "shareH3": "Who receives your Google data",
+    "share": "Hallstream does not share, transfer or disclose Google user data to any third party, and none of it reaches Hallstream’s developer. The app sends data from your Google account to two places only, both on the club’s side:",
+    "shareList": [
+      "Google itself, through the YouTube Data API, to create and update the club’s broadcasts.",
+      "OBS, on the same PC or network, which receives the stream’s server address and key so it can send the video to YouTube."
+    ],
+    "shareEnd": "The control panel shows the channel’s name and picture and the list of broadcasts on the PC, and on a phone only if the club turned on phone access and the phone has the PIN. No advertiser, data broker or AI company receives any of it.",
+    "protectH3": "How the data is protected",
+    "protect": "The app protects Google user data in these ways:",
+    "protectList": [
+      "It talks to Google only over HTTPS (TLS).",
+      "Sign-in uses Google’s flow for desktop apps. The browser hands the code back to the app on 127.0.0.1, and a random state value and PKCE stop any other program from using it. The app never sees your Google password.",
+      "The login, the stream key and the list of broadcasts live in one file in the app’s folder. On Windows the app encrypts that file with the Windows Data Protection API (DPAPI) for the Windows user running the app. On a Mac or Linux only that user can read it (file mode 0600).",
+      "The control panel answers only on the PC itself unless the club turns on phone access, which requires a 4-digit PIN for every request from another device.",
+      "Disconnect revokes the login at Google and deletes it from the PC."
+    ],
+    "googleStore": "Hallstream has no server that receives any of this. It shows no ads, sells nothing, trains no AI with Google user data and makes no aggregated or anonymized copies of it.",
     "googleDelete": "Disconnect, in Settings > YouTube, revokes the login at Google and deletes it from the PC. You can also remove Hallstream’s access from your Google Account. Deleting the app’s folder deletes the rest. Until you do one of these, the app keeps the login so it can create the next game’s broadcast, and it fetches the list of broadcasts again each time you open the Streams tab.",
     "googleDeleteLink": "Google Account permissions",
     "googleLimited": "Hallstream’s use and transfer of information received from Google APIs adheres to the",
