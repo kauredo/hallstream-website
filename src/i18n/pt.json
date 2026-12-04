@@ -186,7 +186,7 @@
     "title": "Privacidade",
     "description": "O que o hallstream.com e a aplicação Hallstream recolhem: contagens de visitas sem cookies no site e, na aplicação, só aquilo a que a ligar.",
     "h1": "Privacidade",
-    "intro": "O Hallstream não nos envia nada. Só fala com o YouTube, o calendário da federação e o OBS quando os configura. Este site não usa cookies. Atualizado a 1 de dezembro de 2026.",
+    "intro": "O Hallstream não nos envia nada. Só fala com o YouTube, o calendário da federação e o OBS quando os configura. Este site não usa cookies. Atualizado a 4 de dezembro de 2026.",
     "siteH2": "Neste site",
     "site": "O Vercel Web Analytics conta as visitas. Regista a página, o site de onde veio, o país, e o tipo de browser e de dispositivo. Reconhece uma visita por um hash do pedido que a Vercel apaga ao fim de 24 horas, e não usa cookies. Não há publicidade.",
     "siteLink": "Os detalhes da Vercel",
@@ -213,7 +213,23 @@
       "Cria o direto de cada jogo com título, descrição e miniatura, e liga-o a essa transmissão.",
       "No fim do jogo deixa o vídeo não listado, e o separador Transmissões mostra os diretos anteriores do canal."
     ],
-    "googleStore": "A sessão, a chave da transmissão e a lista dos diretos ficam no computador do pavilhão, na pasta da aplicação. No Windows a aplicação cifra esse ficheiro para o utilizador do Windows, e no Mac ou no Linux só esse utilizador o pode ler. Nada disto chega até nós nem a mais ninguém. O Hallstream não tem servidor que o receba, não mostra anúncios, não vende nada e não treina nenhuma IA com isto. A aplicação não faz cópias agregadas nem anonimizadas destes dados.",
+    "shareH3": "Quem recebe os seus dados do Google",
+    "share": "O Hallstream não partilha, transfere nem divulga dados de utilizadores do Google a terceiros, e nenhum deles chega ao autor do Hallstream. A aplicação envia dados da sua conta Google para dois sítios apenas, ambos do lado do clube:",
+    "shareList": [
+      "O próprio Google, pela YouTube Data API, para criar e atualizar os diretos do clube.",
+      "O OBS, no mesmo computador ou na mesma rede, que recebe o servidor e a chave da transmissão para enviar o vídeo ao YouTube."
+    ],
+    "shareEnd": "O painel de controlo mostra o nome e a imagem do canal e a lista dos diretos no computador, e num telemóvel só se o clube ligou o acesso pelo telemóvel e o telemóvel tem o PIN. Nenhum anunciante, corretor de dados ou empresa de IA recebe nada disto.",
+    "protectH3": "Como os dados são protegidos",
+    "protect": "A aplicação protege os dados de utilizadores do Google assim:",
+    "protectList": [
+      "Fala com o Google apenas por HTTPS (TLS).",
+      "O início de sessão usa o fluxo do Google para aplicações de computador. O navegador devolve o código à aplicação em 127.0.0.1, e um valor de estado aleatório e o PKCE impedem que outro programa o use. A aplicação nunca vê a sua palavra-passe do Google.",
+      "A sessão, a chave da transmissão e a lista dos diretos ficam num ficheiro na pasta da aplicação. No Windows a aplicação cifra esse ficheiro com a API de proteção de dados do Windows (DPAPI), para o utilizador do Windows que corre a aplicação. No Mac ou no Linux só esse utilizador o pode ler (permissões 0600).",
+      "O painel de controlo só responde no próprio computador, a não ser que o clube ligue o acesso pelo telemóvel, que exige um PIN de 4 dígitos em cada pedido vindo de outro aparelho.",
+      "Desligar revoga a sessão no Google e apaga-a do computador."
+    ],
+    "googleStore": "O Hallstream não tem servidor que receba nada disto. Não mostra anúncios, não vende nada, não treina nenhuma IA com dados de utilizadores do Google e não faz cópias agregadas nem anonimizadas deles.",
     "googleDelete": "Desligar, em Definições > YouTube, revoga a sessão na Google e apaga-a do computador. Também pode retirar o acesso do Hallstream na sua Conta Google. Apagar a pasta da aplicação apaga o resto. Até fazer uma destas coisas, a aplicação guarda a sessão para criar o direto do jogo seguinte, e volta a pedir a lista dos diretos sempre que abre o separador Transmissões.",
     "googleDeleteLink": "Permissões da Conta Google",
     "googleLimited": "O uso e a transferência de informação recebida das APIs da Google pelo Hallstream cumprem a",

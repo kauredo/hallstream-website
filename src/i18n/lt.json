@@ -333,7 +333,7 @@
     "title": "Privatumas",
     "description": "Ką renka hallstream.com ir Hallstream programa: svetainėje apsilankymų skaičius be slapukų, o programoje tik tai, prie ko ją prijungiate.",
     "h1": "Privatumas",
-    "intro": "Hallstream mums nieko nesiunčia. Ji jungiasi prie YouTube, federacijos kalendoriaus ir OBS tik tada, kai juos nustatote. Ši svetainė nenaudoja slapukų. Atnaujinta 2026 m. gruodžio 1 d.",
+    "intro": "Hallstream mums nieko nesiunčia. Ji jungiasi prie YouTube, federacijos kalendoriaus ir OBS tik tada, kai juos nustatote. Ši svetainė nenaudoja slapukų. Atnaujinta 2026 m. gruodžio 4 d.",
     "siteH2": "Šioje svetainėje",
     "site": "Vercel Web Analytics skaičiuoja apsilankymus. Ji fiksuoja puslapį, iš kurios svetainės atėjote, jūsų šalį, naršyklės ir įrenginio tipą. Apsilankymą ji atpažįsta pagal užklausos maišos reikšmę, kurią Vercel ištrina po 24 valandų, ir slapukų nenaudoja. Reklamų nėra.",
     "siteLink": "Vercel informacija",
@@ -360,7 +360,23 @@
       "Sukuria kiekvienų rungtynių tiesioginę transliaciją su pavadinimu, aprašymu ir miniatiūra ir susieja ją su tuo srautu.",
       "Po rungtynių padaro vaizdo įrašą neįtrauktą į sąrašą, o skiltis Transliacijos rodo ankstesnes kanalo transliacijas."
     ],
-    "googleStore": "Prisijungimas, transliacijos raktas ir transliacijų sąrašas lieka salės kompiuteryje, programos aplanke. Windows sistemoje programa šį failą užšifruoja Windows naudotojui, o Mac ir Linux sistemose jį gali skaityti tik tas naudotojas. Niekas iš to nepasiekia nei mūsų, nei kitų. Hallstream neturi serverio, kuris tai gautų, nerodo reklamų, nieko neparduoda ir nemoko dirbtinio intelekto. Programa nedaro jokių suvestinių ar anonimizuotų šių duomenų kopijų.",
+    "shareH3": "Kas gauna jūsų Google duomenis",
+    "share": "Hallstream nesidalija, neperduoda ir neatskleidžia Google naudotojų duomenų jokioms trečiosioms šalims, ir nė vienas iš jų nepasiekia Hallstream kūrėjo. Programa siunčia duomenis iš jūsų Google paskyros tik į dvi vietas, abi klubo pusėje:",
+    "shareList": [
+      "Pačiai Google per YouTube Data API, kad sukurtų ir atnaujintų klubo transliacijas.",
+      "OBS tame pačiame kompiuteryje ar tinkle, kuri gauna srauto serverio adresą ir raktą, kad galėtų siųsti vaizdo įrašą į YouTube."
+    ],
+    "shareEnd": "Valdymo skydelis rodo kanalo pavadinimą, paveikslėlį ir transliacijų sąrašą kompiuteryje, o telefone tik tada, kai klubas įjungė prieigą telefonu ir telefonas turi PIN kodą. Joks reklamuotojas, duomenų tarpininkas ar DI įmonė nieko iš to negauna.",
+    "protectH3": "Kaip apsaugoti duomenys",
+    "protect": "Programa saugo Google naudotojų duomenis šiais būdais:",
+    "protectList": [
+      "Su Google ji bendrauja tik per HTTPS (TLS).",
+      "Prisijungimas naudoja Google srautą darbalaukio programoms. Naršyklė grąžina kodą programai adresu 127.0.0.1, o atsitiktinė būsenos reikšmė ir PKCE neleidžia jo panaudoti jokiai kitai programai. Programa niekada nemato jūsų Google slaptažodžio.",
+      "Prisijungimas, srauto raktas ir transliacijų sąrašas laikomi viename faile programos aplanke. Windows sistemoje programa šifruoja šį failą Windows duomenų apsaugos API (DPAPI) tam Windows naudotojui, kuris paleidžia programą. Mac ar Linux sistemoje jį gali skaityti tik tas naudotojas (failo teisės 0600).",
+      "Valdymo skydelis atsako tik pačiame kompiuteryje, nebent klubas įjungia prieigą telefonu, kuri kiekvienai užklausai iš kito įrenginio reikalauja 4 skaitmenų PIN kodo.",
+      "Atjungti atšaukia prisijungimą Google pusėje ir ištrina jį iš kompiuterio."
+    ],
+    "googleStore": "Hallstream neturi serverio, kuris gautų ką nors iš to. Ji nerodo reklamų, nieko neparduoda, nemoko jokio DI Google naudotojų duomenimis ir nedaro jų apibendrintų ar anonimizuotų kopijų.",
     "googleDelete": "Mygtukas „Atjungti“ skiltyje Nustatymai > YouTube atšaukia prisijungimą Google paskyroje ir ištrina jį iš kompiuterio. Hallstream prieigą taip pat galite pašalinti savo Google paskyroje. Ištrynus programos aplanką, ištrinama visa kita. Kol to nepadarote, programa saugo prisijungimą, kad galėtų sukurti kitų rungtynių transliaciją, ir kaskart atidarius skiltį Transliacijos iš naujo gauna transliacijų sąrašą.",
     "googleDeleteLink": "Google paskyros leidimai",
     "googleLimited": "Hallstream naudoja ir perduoda iš Google API gautą informaciją laikydamasi",

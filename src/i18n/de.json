@@ -186,7 +186,7 @@
     "title": "Datenschutz",
     "description": "Was hallstream.com und die Hallstream-App erfassen: Besuchszahlen ohne Cookies auf der Website, in der App nur, womit du sie verbindest.",
     "h1": "Datenschutz",
-    "intro": "Hallstream sendet nichts an uns. Es spricht nur mit YouTube, dem Kalender des Verbands und OBS, wenn du sie einrichtest. Diese Website setzt keine Cookies. Aktualisiert am 1. Dezember 2026.",
+    "intro": "Hallstream sendet nichts an uns. Es spricht nur mit YouTube, dem Kalender des Verbands und OBS, wenn du sie einrichtest. Diese Website setzt keine Cookies. Aktualisiert am 4. Dezember 2026.",
     "siteH2": "Auf dieser Website",
     "site": "Vercel Web Analytics zählt Besuche. Es erfasst die Seite, die verweisende Website, dein Land sowie deinen Browser- und Gerätetyp. Einen Besuch erkennt es an einem Hash der Anfrage, den Vercel nach 24 Stunden löscht, und es setzt keine Cookies. Es gibt keine Werbung.",
     "siteLink": "Details bei Vercel",
@@ -213,7 +213,23 @@
       "Sie erstellt die Liveübertragung jedes Spiels mit Titel, Beschreibung und Vorschaubild und verknüpft sie mit diesem Stream.",
       "Nach dem Spiel setzt sie das Video auf „Nicht gelistet“, und der Tab „Streams“ listet die bisherigen Übertragungen des Kanals."
     ],
-    "googleStore": "Die Anmeldung, der Streamschlüssel und die Liste der Übertragungen bleiben auf dem PC in der Halle, im Ordner der App. Unter Windows verschlüsselt die App diese Datei für den Windows-Benutzer, auf Mac oder Linux kann nur dieser Benutzer sie lesen. Nichts davon erreicht uns oder sonst jemanden. Hallstream hat keinen Server, der es empfängt, zeigt keine Werbung, verkauft nichts und trainiert damit keine KI. Die App erstellt keine aggregierten oder anonymisierten Kopien dieser Daten.",
+    "shareH3": "Wer deine Google-Daten erhält",
+    "share": "Hallstream gibt Google-Nutzerdaten nicht an Dritte weiter, überträgt sie nicht und legt sie nicht offen, und nichts davon erreicht den Entwickler von Hallstream. Die App sendet Daten aus deinem Google-Konto nur an zwei Stellen, beide auf der Seite des Vereins:",
+    "shareList": [
+      "An Google selbst, über die YouTube Data API, um die Übertragungen des Vereins anzulegen und zu ändern.",
+      "An OBS, auf demselben PC oder im selben Netz, das die Serveradresse und den Schlüssel des Streams erhält, um das Video an YouTube zu senden."
+    ],
+    "shareEnd": "Das Bedienfeld zeigt Namen und Bild des Kanals und die Liste der Übertragungen auf dem PC, und auf einem Handy nur, wenn der Verein den Handyzugriff eingeschaltet hat und das Handy die PIN kennt. Kein Werbetreibender, Datenhändler oder KI-Unternehmen erhält etwas davon.",
+    "protectH3": "Wie die Daten geschützt sind",
+    "protect": "Die App schützt Google-Nutzerdaten auf diese Weise:",
+    "protectList": [
+      "Sie spricht mit Google nur über HTTPS (TLS).",
+      "Die Anmeldung nutzt Googles Ablauf für Desktop-Apps. Der Browser gibt den Code an die App auf 127.0.0.1 zurück, und ein zufälliger State-Wert und PKCE verhindern, dass ein anderes Programm ihn nutzt. Die App sieht dein Google-Passwort nie.",
+      "Die Anmeldung, der Stream-Schlüssel und die Liste der Übertragungen liegen in einer Datei im Ordner der App. Unter Windows verschlüsselt die App diese Datei mit der Windows-Datenschutz-API (DPAPI) für den Windows-Benutzer, der die App ausführt. Auf einem Mac oder unter Linux kann nur dieser Benutzer sie lesen (Dateirechte 0600).",
+      "Das Bedienfeld antwortet nur auf dem PC selbst, außer der Verein schaltet den Handyzugriff ein, der für jede Anfrage von einem anderen Gerät eine 4-stellige PIN verlangt.",
+      "Trennen widerruft die Anmeldung bei Google und löscht sie vom PC."
+    ],
+    "googleStore": "Hallstream hat keinen Server, der etwas davon empfängt. Es zeigt keine Werbung, verkauft nichts, trainiert keine KI mit Google-Nutzerdaten und macht keine aggregierten oder anonymisierten Kopien davon.",
     "googleDelete": "„Trennen“ unter Einstellungen > YouTube widerruft die Anmeldung bei Google und löscht sie vom PC. Du kannst den Zugriff von Hallstream auch in deinem Google-Konto entfernen. Wenn du den Ordner der App löschst, ist der Rest gelöscht. Bis du eins davon tust, behält die App die Anmeldung, damit sie die Übertragung des nächsten Spiels erstellen kann, und sie lädt die Liste der Übertragungen jedes Mal neu, wenn du den Tab „Streams“ öffnest.",
     "googleDeleteLink": "Berechtigungen im Google-Konto",
     "googleLimited": "Die Nutzung und Übertragung von Informationen, die Hallstream von Google APIs erhält, entspricht der",

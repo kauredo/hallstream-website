@@ -333,7 +333,7 @@
     "title": "Privacy",
     "description": "Cosa raccolgono hallstream.com e l’app Hallstream: conteggi delle visite senza cookie sul sito e, nell’app, solo ciò a cui la colleghi.",
     "h1": "Privacy",
-    "intro": "Hallstream non ci invia niente. Parla con YouTube, il calendario della federazione e OBS solo quando li configuri. Questo sito non usa cookie. Aggiornato il 1° dicembre 2026.",
+    "intro": "Hallstream non ci invia niente. Parla con YouTube, il calendario della federazione e OBS solo quando li configuri. Questo sito non usa cookie. Aggiornato il 4 dicembre 2026.",
     "siteH2": "Su questo sito",
     "site": "Vercel Web Analytics conta le visite. Registra la pagina, il sito di provenienza, il tuo paese, e il tipo di browser e di dispositivo. Riconosce una visita da un hash della richiesta che Vercel cancella dopo 24 ore, e non usa cookie. Non c’è pubblicità.",
     "siteLink": "I dettagli di Vercel",
@@ -360,7 +360,23 @@
       "Crea la diretta di ogni partita con titolo, descrizione e miniatura, e la collega a quello stream.",
       "Dopo la partita rende il video non in elenco, e la scheda Dirette elenca le dirette passate del canale."
     ],
-    "googleStore": "L’accesso, la chiave dello stream e l’elenco delle dirette restano sul PC del palazzetto, nella cartella dell’app. Su Windows l’app cifra quel file per l’utente Windows, e su Mac o Linux solo quell’utente può leggerlo. Niente di tutto questo arriva a noi o ad altri. Hallstream non ha un server che lo riceve, non mostra pubblicità, non vende niente e non ci addestra nessuna AI. L’app non crea copie aggregate o anonimizzate di questi dati.",
+    "shareH3": "Chi riceve i tuoi dati Google",
+    "share": "Hallstream non condivide, trasferisce né divulga dati utente di Google a terzi, e nessuno di questi arriva allo sviluppatore di Hallstream. L’app invia i dati del tuo account Google solo in due posti, entrambi dalla parte del club:",
+    "shareList": [
+      "A Google stesso, tramite la YouTube Data API, per creare e aggiornare le dirette del club.",
+      "A OBS, sullo stesso PC o sulla stessa rete, che riceve l’indirizzo del server e la chiave dello stream per inviare il video a YouTube."
+    ],
+    "shareEnd": "Il pannello di controllo mostra il nome e l’immagine del canale e l’elenco delle dirette sul PC, e su un telefono solo se il club ha attivato l’accesso da telefono e il telefono ha il PIN. Nessun inserzionista, broker di dati o azienda di IA riceve nulla di tutto ciò.",
+    "protectH3": "Come sono protetti i dati",
+    "protect": "L’app protegge i dati utente di Google in questi modi:",
+    "protectList": [
+      "Parla con Google solo tramite HTTPS (TLS).",
+      "L’accesso usa il flusso di Google per le app desktop. Il browser restituisce il codice all’app su 127.0.0.1, e un valore di stato casuale e PKCE impediscono a qualsiasi altro programma di usarlo. L’app non vede mai la tua password di Google.",
+      "L’accesso, la chiave dello stream e l’elenco delle dirette stanno in un file nella cartella dell’app. Su Windows l’app cifra quel file con l’API di protezione dei dati di Windows (DPAPI) per l’utente Windows che la esegue. Su Mac o Linux solo quell’utente può leggerlo (permessi 0600).",
+      "Il pannello di controllo risponde solo sul PC stesso, a meno che il club non attivi l’accesso da telefono, che richiede un PIN di 4 cifre per ogni richiesta da un altro dispositivo.",
+      "Disconnetti revoca l’accesso presso Google e lo cancella dal PC."
+    ],
+    "googleStore": "Hallstream non ha alcun server che riceva questi dati. Non mostra pubblicità, non vende nulla, non addestra alcuna IA con dati utente di Google e non ne fa copie aggregate o anonimizzate.",
     "googleDelete": "Scollega, in Impostazioni > YouTube, revoca l’accesso presso Google e lo cancella dal PC. Puoi anche rimuovere l’accesso di Hallstream dal tuo Account Google. Eliminando la cartella dell’app si cancella il resto. Finché non fai una di queste cose, l’app tiene l’accesso per poter creare la diretta della partita successiva, e scarica di nuovo l’elenco delle dirette ogni volta che apri la scheda Dirette.",
     "googleDeleteLink": "Autorizzazioni dell’Account Google",
     "googleLimited": "L’uso e il trasferimento da parte di Hallstream delle informazioni ricevute dalle API di Google rispettano le",
