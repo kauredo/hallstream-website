@@ -20,7 +20,7 @@ const AI_REFERER_RE =
 
 // Crawlers and monitors, so the count is people.
 const BOT_UA_RE =
-  /bot|crawl|spider|slurp|gptbot|claudebot|ccbot|facebookexternalhit|embedly|preview|lighthouse|headless|monitor|pingdom|uptime/i;
+  /bot|crawl|spider|slurp|gptbot|claudebot|ccbot|facebookexternalhit|embedly|preview|lighthouse|headless|monitor|pingdom|uptime|curl|wget|python|httpx|aiohttp|go-http-client|node-fetch|undici|axios|okhttp|java\/|libwww|httpclient|postman|insomnia/i;
 
 // Vulnerability-scanner probes. Mirrors analytics-hub convex/lib/pagePaths.ts;
 // keep in sync.
@@ -40,7 +40,8 @@ function firePageBeacon(request: Request, context: RequestContext) {
   const secret = process.env.AI_BEACON_SECRET;
   if (!url || !secret) return;
   if (request.method !== "GET") return;
-  if (BOT_UA_RE.test(request.headers.get("user-agent") ?? "")) return;
+  const ua = request.headers.get("user-agent") ?? "";
+  if (!ua || BOT_UA_RE.test(ua)) return;
   const u = new URL(request.url);
   if (!isRealPagePath(u.pathname)) return;
   let referer: string | undefined;
