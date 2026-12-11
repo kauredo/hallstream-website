@@ -1,7 +1,10 @@
 // Vercel Routing Middleware. It counts each real page load for the owner's
 // analytics hub, server side, with no cookie and nothing about the visitor:
 // the hub stores the page path per day and, for a visit from an AI
-// assistant, that assistant's host. The privacy page says so. Copied from
+// assistant, that assistant's host. When an AI assistant's bot fetches a
+// page (ChatGPT-User, Perplexity-User, Claude-User and the rest of
+// AI_FETCHER_UA), it sends the path and the fetcher's name instead, and
+// nothing about the person who asked. The privacy page says so. Copied from
 // KidShare's middleware.ts.
 import { next } from "@vercel/functions";
 
