@@ -104,7 +104,9 @@ const schema = [
       <figure class="youth">
         <div class="youth__stage">
         <picture>
+          <source media="(max-width: 600px)" type="image/webp" srcset="/images/youth-game-phone.webp" width="1080" height="810" />
           <source media="(max-width: 600px)" srcset="/images/youth-game-phone.jpg" width="1080" height="810" />
+          <source type="image/webp" srcset="/images/youth-game-1440.webp 1440w, /images/youth-game.webp 2880w" sizes="(max-width: 1440px) 100vw, 1344px" />
           <img class="youth__photo" src="/images/youth-game.jpg" srcset="/images/youth-game-1440.jpg 1440w, /images/youth-game.jpg 2880w" sizes="(max-width: 1440px) 100vw, 1344px" alt={h.source.youthAlt} width="2880" height="1927" loading="lazy" decoding="async" />
         </picture>
         <div class="youth__scorer">
