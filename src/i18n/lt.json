@@ -24,7 +24,7 @@
       "notWindows": "Hallstream veikia Windows. macOS ir Linux versijos ruošiamos.",
       "windows": "Windows",
       "other": "Taip pat",
-      "later": "Mac ir Linux kompiuteriuose USB ir vaizdo įvesties plokščių kameros bus vėliau. DroidCam ir telefonai per VDO.Ninja veikia. Stramatel Stream Box per Bluetooth išbandytas Windows, macOS ir Linux dar neišbandyti.",
+      "later": "Mac ir Linux kompiuteriuose USB ir vaizdo įvesties plokščių kameros bus vėliau. DroidCam ir telefonai per VDO.Ninja veikia. Stramatel Stream Box per Bluetooth su macOS ir Linux dar neišbandytas.",
       "macos": {
         "button": "Atsisiųsti Mac",
         "label": "Mac (Intel ir Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Palaikomi pultai",
       "vsSl": "Hallstream ir SL Live Stream",
       "cameras": "Transliacija su dviem ar trimis kameromis",
+      "stramatel": "Stramatel švieslentė OBS programoje",
       "language": "Kalba",
       "licence": "Hallstream yra nemokama atvirojo kodo programa, licencijuota AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: klubo rungtynių transliacija į YouTube",
     "description": "Nemokama programa krepšinio, futsalo, rankinio, tinklinio ir futbolo klubams: rezultatas iš salės pulto ar telefono, grafika ir YouTube transliacija.",
     "h1": "Jūsų klubo namų rungtynės tiesiogiai YouTube.",
-    "coverAlt": "Hallstream eteryje: Klasikinė rezultatų lentelė ir žaidėjo vardo juosta virš krepšinio aikštelės",
-    "coverCaption": "Eteryje su Klasikiniu stiliumi: rezultatų lentelė ir ką tik taškų pelniusio žaidėjo vardo juosta.",
+    "coverAlt": "Hallstream grafika: Klasikinė rezultatų lentelė ir žaidėjo vardo juosta virš krepšinio aikštelės",
+    "coverCaption": "Klasikinis stilius: rezultatų lentelė ir žaidėjo vardo juosta.",
     "lede": "Ją valdo vienas žmogus salės kompiuteryje. Programa nuskaito rezultatą iš švieslentės pulto, piešia grafiką jūsų klubo spalvomis ir paruošia OBS bei YouTube transliaciją. Paskyros kurti nereikia, jokio sekimo.",
     "source": {
       "h2": "Iš kur ateina rezultatas",
@@ -190,7 +191,7 @@
         [
           "18:15",
           "Prijungti OBS",
-          "Įjunkite obs-websocket. Hallstream sukuria sceną kiekvienai kamerai su grafika viršuje."
+          "Paspauskite „Paruošti OBS“. Hallstream sukuria sceną kiekvienai kamerai, o grafiką deda viršuje."
         ],
         [
           "18:30",
@@ -224,8 +225,8 @@
     "crumbGuides": "Vadovai",
     "crumbLabel": "Naršymo kelias",
     "h1": "Palaikomi pultai",
-    "answer": "Hallstream nuskaito rezultatą, laikrodį, pražangas ir pertraukėles iš Stramatel švieslenčių per Stramatel Stream Box ir Bluetooth, ir tai išbandyta tikrose krepšinio rungtynėse. Salėje be palaikomo pulto rezultatą galima vesti telefonu prie sekretoriato stalo, tačiau šis puslapis naujas ir rungtynėse dar nenaudotas. Jis tinka krepšiniui, futsalui, rankiniui, tinkliniui ir futbolui. Su pultu išbandytas tik krepšinis. Futsalas, rankinis, tinklinis ir futbolas lieka neišbandyti, kol kas nors neįrašys tikrų rungtynių. Hallstream taip pat skaito Daktronics All Sport 5000 (krepšinis, tinklinis) ir Bodet Scorepad (krepšinis, rankinis) nuosekliuoju RS-232 kabeliu; šie kodai paimti iš vadovų, o tikras pultas dar nebuvo nuskaitytas. Laukiamas Fair-Play.",
-    "checked": "Paskutinį kartą tikrinta 2026 m. lapkričio 27 d.",
+    "answer": "Hallstream nuskaito rezultatą, laikrodį, pražangas ir pertraukėles iš Stramatel švieslenčių per Stramatel Stream Box ir Bluetooth. Pulto nuskaitymas perimtas iš ankstesnio įrankio, sukurto vienam krepšinio klubui, o pats Hallstream tikrose rungtynėse dar nenaudotas. Salėje be palaikomo pulto rezultatą galima vesti telefonu prie sekretoriato stalo, tačiau šis puslapis naujas ir rungtynėse dar nenaudotas. Jis tinka krepšiniui, futsalui, rankiniui, tinkliniui ir futbolui. Su pultu išbandytas tik krepšinis. Futsalas, rankinis, tinklinis ir futbolas su pultu neišbandyti. Hallstream taip pat skaito Daktronics All Sport 5000 (krepšinis, tinklinis) ir Bodet Scorepad (krepšinis, rankinis) nuosekliuoju RS-232 kabeliu; šie kodai paimti iš vadovų, o tikras pultas dar nebuvo nuskaitytas. Laukiamas Fair-Play.",
+    "checked": "Paskutinį kartą tikrinta 2026 m. gruodžio 28 d.",
     "tableH2": "Kiekvienas pultas",
     "cols": [
       "Pultas",
@@ -272,7 +273,7 @@
       ]
     ],
     "status": {
-      "tested": "Išbandyta tikrose rungtynėse",
+      "tested": "Išbandyta",
       "ready": "Kodai perskaityti, reikia įrašytų rungtynių",
       "new": "Nauja, rungtynėse dar nenaudota",
       "wanted": "Laukiama, dar nepradėta"
@@ -289,7 +290,7 @@
       [
         "Krepšinis",
         "Taip",
-        "Išbandyta tikrose rungtynėse",
+        "Išbandyta",
         "Daktronics, Bodet: kodai perskaityti, neišbandyta"
       ],
       [
@@ -318,16 +319,71 @@
       ]
     ],
     "missingH2": "Jūsų pulto sąraše nėra?",
-    "missing": "Hallstream išmoksta pultą skaitydamas, ką jis siunčia rungtynių metu. Kad pultą būtų galima pridėti, prisidedančiam žmogui reikia žinoti gamintoją, modelį ir kaip jis jungiamas, o vėliau tikros sesijos įrašo dekoderiui išbandyti. Programos skiltyje Rezultatas funkcija „Įrašyti pultą“ išsaugo sesiją iš Stream Box arba kabelio; pridėkite failą prie užklausos kartu su toliau nurodyta informacija. Futsalui, rankiniui, tinkliniui ir futbolui su pultu reikia po vienas įrašytas rungtynes, kad jie būtų laikomi išbandytais.",
+    "missing": "Hallstream išmoksta pultą skaitydamas, ką jis siunčia rungtynių metu. Kad pultą būtų galima pridėti, prisidedančiam žmogui reikia žinoti gamintoją, modelį ir kaip jis jungiamas, o vėliau tikros sesijos įrašo dekoderiui išbandyti. Programos skiltyje Rezultatas funkcija „Įrašyti pultą“ išsaugo sesiją iš Stream Box arba kabelio; pridėkite failą prie užklausos kartu su toliau nurodyta informacija. Įrašytos futsalo, rankinio, tinklinio ar futbolo rungtynės su pultu padėtų juos išbandyti.",
     "stepsBefore": "Sukurkite užklausą",
     "stepsLink": "GitHub",
     "stepsAfter": "nurodydami pulto gamintoją ir modelį.",
     "steps": [
       "Parašykite, kaip jis jungiamas (Bluetooth, nuoseklusis kabelis ar tarpinė dėžutė) ir kurioms sporto šakoms jūsų salė jį naudoja.",
-      "Vėliau, kai bus įrašymo režimas, įrašykite vienas rungtynes ir pridėkite failą prie užklausos."
+      "Jei jis jungiasi per Stream Box arba programa jį jau skaito kabeliu, įrašykite vienas rungtynes su funkcija „Įrašyti pultą“ ir pridėkite failą. Kitu atveju pradžiai užtenka pranešimo."
     ],
     "relatedH2": "Susiję vadovai",
-    "relatedScore": "Iš kur ateina rezultatas: pultas ar telefonas"
+    "relatedScore": "Iš kur ateina rezultatas: pultas ar telefonas",
+    "relatedStramatel": "Kaip rodyti Stramatel švieslentę OBS programoje"
+  },
+  "stramatel": {
+    "title": "Stramatel švieslentė OBS: rungtynių dienos žingsniai",
+    "ogTitle": "Stramatel ir OBS",
+    "description": "Rodykite Stramatel pulto rezultatą OBS programoje su Hallstream, nemokama atvirojo kodo programa, per Stramatel Stream Box ir Bluetooth.",
+    "h1": "Stramatel švieslentė OBS programoje",
+    "answer": "Hallstream yra nemokama atvirojo kodo programa. Per Stramatel Stream Box ir Bluetooth ji skaito rezultatą, laikrodį, pražangas ir minutės pertraukėles iš Stramatel pulto ir rodo juos OBS. Be dėžutės pulto ji nenuskaito. Išbandytas tik krepšinis. Pulto nuskaitymas perimtas iš ankstesnio įrankio, sukurto vienam krepšinio klubui, o pats Hallstream tikrose rungtynėse dar nenaudotas.",
+    "checked": "Sutikrinta su programa 2026 m. gruodžio 28 d.",
+    "needH2": "Ko reikia",
+    "need": [
+      "Stramatel pulto ir Stramatel Stream Box, kurią perkate iš Stramatel.",
+      "Kompiuterio su Bluetooth. Asmeniniame kompiuteryje Hallstream reikia Windows 10 ar naujesnės. Dėžutė su macOS ir Linux neišbandyta.",
+      "OBS Studio 31 ar naujesnės.",
+      "Kameros: telefono ar planšetės su DroidCam, telefono naršyklės per VDO.Ninja arba, Windows kompiuteryje, internetinės kameros ar vaizdo fiksavimo plokštės."
+    ],
+    "onceH2": "Prieš pirmąsias rungtynes",
+    "once": [
+      "Adresu <code>youtube.com/features</code> įjunkite tiesiogines transliacijas. Pirmą kartą YouTube gali užtrukti iki 24 valandų.",
+      "Įdiekite OBS Studio. Jei filmuos telefonas ar planšetė, įdiekite DroidCam kompiuteryje ir tame įrenginyje. Tada uždarykite OBS.",
+      "Atsisiųskite Hallstream salės kompiuteriui iš",
+      ["Windows kompiuteryje išpakuokite į <code>C:\\Hallstream</code> ir atidarykite <code>Hallstream.exe</code>. Jei Windows praneša, kad leidėjas nežinomas, spustelėkite <b>More info</b>, tada <b>Run anyway</b>.", "Mac kompiuteryje nutempkite Hallstream į Applications ir atidarykite iš ten.", "Linux kompiuteryje išskleiskite ir paleiskite <code>Hallstream/Hallstream</code>."],
+      "Uždarykite SL Live Stream visuose telefonuose ir planšetėse.",
+      "Įjunkite švieslentės pultą. Hallstream atidarykite <b>Rezultatas</b> ir palaukite, kol pasirodys <b>Prijungta</b>. Jei neprisijungia, prie įrenginio su žyma <b>Tikėtina</b> paspauskite <b>Bandyti</b>.",
+      "Atidarykite <b>Ekranai</b>. Ties užrašu <b>Neatlikta pirminė sąranka</b> paspauskite <b>Pradėti</b> ir sekite žingsnius.",
+      "OBS žingsnyje paspauskite <b>Paruošti OBS</b>.",
+      ["Žingsnyje <b>Paskirtis</b> pasirinkite YouTube ir paspauskite <b>Prijungti YouTube</b> su paskyra, kuri valdo klubo kanalą.", "Nenaudojate YouTube? Kitam serveriui pasirinkite <b>Kita paslauga (RTMP)</b>, įrašykite serverį bei transliacijos raktą ir paspauskite <b>Išsaugoti paskirtį</b>."]
+    ],
+    "gameH2": "Rungtynių dieną",
+    "game": [
+      "Uždarykite SL Live Stream visuose telefonuose ir planšetėse.",
+      "Įjunkite švieslentės pultą ir kompiuterį, tada atidarykite Hallstream. Planšetėje atidarykite DroidCam, jei tai jūsų kamera.",
+      "Skiltyje <b>Ekranai</b> palaukite, kol <b>Dėžutė Prijungta</b> ir <b>OBS Paruošta</b> bus žali. Jei atsiranda <b>Taisyti</b>, paspauskite.",
+      "Skiltyje <b>Rungtynės</b> pasirinkite šios dienos rungtynes.",
+      "Grįžkite į <b>Ekranai</b> ir, kai rodoma <b>Paruošta transliacijai</b>, paspauskite <b>Pradėti transliaciją</b>. Jei kažko trūksta, sąrašas apačioje parašo ko.",
+      "Patikrinkite, ar rezultatas ekrane sutampa su pultu.",
+      "Po rungtynių skiltyje <b>Ekranai</b> paspauskite <b>Baigti transliaciją</b> ir patvirtinkite."
+    ],
+    "obsH2": "Kas atsiranda OBS programoje",
+    "obs": "Mygtukas <b>Paruošti OBS</b> virš kiekvienos kameros prideda naršyklės šaltinį. Rankomis jo kurti nereikia. Jei 8765 prievadas užimtas, Hallstream naudoja kitą. Paspauskite <b>Taisyti</b>, kad atnaujintumėte OBS.",
+    "obsRows": ["Šaltinis", "Adresas", "Dydis"],
+    "troubleH2": "Jei rezultatas nerodomas",
+    "trouble": [
+      { "h": "Dėžutė neprisijungia", "p": ["Dėžutė priima tik vieną ryšį. Visur uždarykite SL Live Stream ir skiltyje <b>Rezultatas</b> dar kartą paspauskite <b>Bandyti</b>.", "Jei nė vienas įrenginys nepažymėtas <b>Tikėtina</b>, padėkite kompiuterį šalia dėžutės ir išbandykite tuos, kurių signalas stipriausias.", "Jei dėžutė niekada neprisijungia, prie pranešimo pridėkite <code>dados/bluetooth.log</code>. Jame surašyta, ką kompiuteris girdėjo."] },
+      { "h": "Skiltyje Rezultatas rodoma „Bluetooth išjungtas“", "p": ["Paspauskite <b>Atidaryti Bluetooth nustatymus</b> ir įjunkite Bluetooth. Linux sistemoje įjunkite jį sistemos nustatymuose."] },
+      { "h": "Rezultatas nesikeičia", "p": ["Patikrinkite, ar skiltyje <b>Rezultatas</b> pasirinkta <b>Pultas, per Stream Box</b>, o ne telefonas, ir ar skiltyje <b>Nustatymai</b> išjungtas <b>Demonstracinis režimas</b>.", "Tada skiltyje <b>Rezultatas</b> įjunkite <b>Įrašyti pultą</b> ir pridėkite failą prie pranešimo."] },
+      { "h": "Grafika nerodoma OBS", "p": ["Paspauskite <b>Taisyti</b> skilties Ekranai viršuje arba <b>Paruošti OBS</b> nustatymuose. Tai pataiso šaltinio adresą ir prievadą bei padeda jį virš kameros."] },
+      { "h": "Vis dar nėra rezultato? Naudokite telefoną", "p": ["Kad galėtumėte vesti rezultatą telefonu, pirmiausia įjunkite telefono prieigą skiltyje Nustatymai > Telefonas ir paleiskite programą iš naujo.", "Tada skiltyje <b>Rezultatas</b> pasirinkite <b>Vienas telefonas, rankiniu būdu</b> ir telefonu nuskaitykite QR kodą."] }
+    ],
+    "report": "Pranešti apie problemą GitHub",
+    "otherH2": "Kiti naudojimo būdai",
+    "textFiles": "Hallstream reikšmes taip pat įrašo į tekstinius failus aplanke dados/score (Mac kompiuteryje ~/Library/Application Support/Hallstream/dados/score), kuriuos galite naudoti OBS teksto šaltiniuose:",
+    "otherSports": "Futsalas, rankinis, tinklinis ir futbolas su pultu neišbandyti. Jei žaidžiate vieną iš šių sporto šakų, įrašykite rungtynes.",
+    "noBox": "Neturite Stream Box? Rezultatą veskite telefone prie sekretoriato stalo.",
+    "noBoxLink": "Iš kur imamas rezultatas"
   },
   "privacy": {
     "title": "Privatumas",

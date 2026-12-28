@@ -1219,6 +1219,111 @@ ul.lined {
 ul.lined li {
   padding-block: 14px;
 }
+/* Numbered steps, the number set like a score beside each one. */
+.steps {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  max-width: var(--measure-list);
+}
+.steps li {
+  counter-increment: step;
+  position: relative;
+  min-block-size: 40px;
+  padding-block: 14px;
+  padding-inline-start: 52px;
+  border-block-end: 1px solid var(--marcador);
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 10px;
+  font-stretch: var(--cond);
+  font-weight: 860;
+  font-size: 34px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin: 16px 0 0;
+  font-weight: 700;
+}
+.jumps a {
+  padding-block: 8px;
+}
+@media (max-width: 560px) {
+  .jumps {
+    flex-direction: column;
+    gap: 0;
+  }
+  .jumps a {
+    padding-block: 12px;
+    border-block-start: 1px solid;
+  }
+}
+.steps li > p {
+  margin: 0;
+}
+.steps li > p + p {
+  margin-block-start: 8px;
+}
+.fixes a {
+  display: inline-block;
+  padding-block: 4px;
+}
+.fixes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+.steps li,
+.guide .lined li {
+  scroll-margin-block-start: 16px;
+}
+.guide .lined li > p {
+  margin: 8px 0 0;
+}
+.specs {
+  margin: 20px 0 0;
+  max-width: var(--measure-list);
+  border-block-start: 3px solid var(--marcador);
+}
+.specs > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  padding-block: 12px;
+  border-block-end: 1px solid var(--marcador);
+}
+.specs dt {
+  flex: 0 0 9rem;
+  font-weight: 760;
+}
+.specs dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 560px) {
+  .specs > div {
+    flex-direction: column;
+  }
+  .specs dt {
+    flex-basis: auto;
+  }
+}
+.files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+.guide .lined + .prose {
+  margin-block-start: 20px;
+}
 .soonw {
   display: block;
   margin-block-start: 4px;

@@ -24,7 +24,7 @@
       "notWindows": "Hallstream radi na Windowsu. Verzije za macOS i Linux stižu.",
       "windows": "Windows",
       "other": "Takođe za",
-      "later": "Na Macu i Linuxu, USB kamere i kartice za snimanje stižu kasnije. DroidCam i telefoni preko VDO.Ninja rade. Stramatel Stream Box preko Bluetootha je testiran na Windowsu; macOS i Linux nisu testirani.",
+      "later": "Na Macu i Linuxu, USB kamere i kartice za snimanje stižu kasnije. DroidCam i telefoni preko VDO.Ninja rade. Stramatel Stream Box preko Bluetootha nije testiran na macOS-u i Linuxu.",
       "macos": {
         "button": "Preuzmi za Mac",
         "label": "Mac (Intel i Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Podržane konzole",
       "vsSl": "Hallstream ili SL Live Stream",
       "cameras": "Prenos sa dve ili tri kamere",
+      "stramatel": "Semafor Stramatel u OBS-u",
       "language": "Jezik",
       "licence": "Hallstream je besplatan i otvorenog koda, pod licencom AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: domaće utakmice kluba uživo na YouTubeu",
     "description": "Besplatna aplikacija otvorenog koda za Windows, Mac i Linux: čita rezultat sa semafora ili telefona i podešava OBS i YouTube prenos uživo za vaš klub.",
     "h1": "Domaće utakmice vašeg kluba, uživo na YouTubeu.",
-    "coverAlt": "Hallstream u etru: Klasičan semafor i natpis sa imenom igrača preko košarkaškog terena",
-    "coverCaption": "U etru sa Klasičnim izgledom: semafor u uglu i natpis za igrača koji je upravo postigao koš.",
+    "coverAlt": "Hallstream grafike: Klasičan semafor i natpis sa imenom igrača preko košarkaškog terena",
+    "coverCaption": "Klasičan izgled: semafor i natpis sa imenom igrača.",
     "lede": "Vodi ga jedna osoba na računaru u dvorani. Čita rezultat sa konzole semafora, crta grafiku u bojama vašeg kluba i podešava OBS i YouTube prenos. Ne treba vam nalog, i nema praćenja.",
     "source": {
       "h2": "Odakle dolazi rezultat",
@@ -120,7 +121,7 @@
       "intro": "Domaća utakmica sa početkom u 19:00, kako je vodi jedan volonter sa računara u dvorani.",
       "steps": [
         ["Nedelju dana ranije", "Instalacija", "Preuzmite Hallstream na računar u dvorani i otvorite ga. Jednom probajte demo režim, da vam panel bude poznat na dan utakmice."],
-        ["18:15", "Povežite OBS", "Uključite obs-websocket. Hallstream pravi scenu za svaku kameru, sa grafikom preko nje."],
+        ["18:15", "Povežite OBS", "Pritisnite „Podesi OBS“. Hallstream pravi scenu za svaku kameru, sa grafikom preko nje."],
         ["18:30", "Izaberite utakmicu", "Izaberite večerašnju utakmicu sa svoje liste, upisanu ručno, uvezenu ili preuzetu od saveza."],
         ["18:55", "Uživo", "Hallstream pravi YouTube prenos. Stavite uvod na ekran dok se timovi zagrevaju."]
       ],
@@ -142,8 +143,8 @@
     "crumbGuides": "Vodiči",
     "crumbLabel": "Putanja",
     "h1": "Podržane konzole",
-    "answer": "Hallstream čita rezultat, sat, faulove i tajm-aute sa Stramatel semafora preko Stramatel Stream Boxa, putem Bluetootha, i to je testirano na pravim košarkaškim utakmicama. Dvorana bez podržane konzole može umesto toga da vodi rezultat na telefonu za zapisničkim stolom; ta stranica je nova i još nije korišćena na utakmici. Pokriva košarku, futsal, rukomet, odbojku i fudbal. Na konzoli je testirana samo košarka. Futsal, rukomet, odbojka i fudbal ostaju netestirani dok neko ne snimi pravu utakmicu. Hallstream čita i Daktronics All Sport 5000 (košarka, odbojka) i Bodet Scorepad (košarka, rukomet) preko serijskog RS-232 kabla; ti kodovi potiču iz uputstava i nijedna prava konzola još nije pročitana. Traži se Fair-Play.",
-    "checked": "Poslednja provera: 27. novembar 2026.",
+    "answer": "Hallstream čita rezultat, sat, faulove i tajm-aute sa Stramatel semafora preko Stramatel Stream Boxa, putem Bluetootha. Čitanje konzole potiče iz starijeg alata napravljenog za jedan košarkaški klub, a sam Hallstream još nije korišćen na pravoj utakmici. Dvorana bez podržane konzole može umesto toga da vodi rezultat na telefonu za zapisničkim stolom; ta stranica je nova i još nije korišćena na utakmici. Pokriva košarku, futsal, rukomet, odbojku i fudbal. Na konzoli je testirana samo košarka. Futsal, rukomet, odbojka i fudbal na konzoli nisu testirani. Hallstream čita i Daktronics All Sport 5000 (košarka, odbojka) i Bodet Scorepad (košarka, rukomet) preko serijskog RS-232 kabla; ti kodovi potiču iz uputstava i nijedna prava konzola još nije pročitana. Traži se Fair-Play.",
+    "checked": "Poslednja provera 28. decembra 2026.",
     "tableH2": "Konzola po konzola",
     "cols": ["Konzola", "Veza", "Sportovi", "Status"],
     "rows": [
@@ -155,7 +156,7 @@
       ["Bilo koja konzola, ili nijedna: telefon za zapisničkim stolom, na stranici za vođenje rezultata", "Pregledač na telefonu", "Košarka, futsal, rukomet, odbojka, fudbal", "novo"]
     ],
     "status": {
-      "tested": "Testirano na pravim utakmicama",
+      "tested": "Testirano",
       "ready": "Kodovi pročitani, potrebna snimljena utakmica",
       "new": "Novo, još nije korišćeno na utakmici",
       "wanted": "Traži se, nije započeto"
@@ -164,23 +165,78 @@
     "sportsIntro": "Vođenje rezultata na telefonu radi za svih pet sportova. Na konzoli je testirana samo košarka. Potrebna je pomoć: snimite utakmicu bilo kog drugog sporta i otvorite issue.",
     "sportsCols": ["Sport", "Rezultat na telefonu", "Stramatel konzola", "Konzola na kabl"],
     "sportsRows": [
-      ["Košarka", "Da", "Testirano na pravim utakmicama", "Daktronics, Bodet: kodovi pročitani, netestirano"],
+      ["Košarka", "Da", "Testirano", "Daktronics, Bodet: kodovi pročitani, netestirano"],
       ["Futsal", "Da", "Netestirano. Potrebna je pomoć: snimite utakmicu.", "Još nema rasporeda podataka"],
       ["Rukomet", "Da", "Kodovi pročitani, netestirano. Potrebna je pomoć: snimite utakmicu.", "Bodet: kodovi pročitani, netestirano"],
       ["Odbojka", "Da", "Kodovi pročitani, netestirano. Potrebna je pomoć: snimite utakmicu.", "Daktronics: kodovi pročitani, netestirano"],
       ["Fudbal", "Da", "Netestirano. Potrebna je pomoć: snimite utakmicu.", "Samo telefon"]
     ],
     "missingH2": "Vaše konzole nema na listi?",
-    "missing": "Hallstream uči konzolu tako što čita šta ona šalje tokom utakmice. Da bi je dodao, saradnik treba da zna marku, model i način povezivanja, a kasnije i snimak pravog meča na kom će testirati dekoder. „Snimaj konzolu“, u kartici Rezultat u aplikaciji, čuva sesiju sa Stream Boxa ili kabla; priložite datoteku uz issue sa podacima ispod. Futsal, rukomet, odbojka i fudbal na konzoli traže po jednu snimljenu utakmicu pre nego što se računaju kao testirani.",
+    "missing": "Hallstream uči konzolu tako što čita šta ona šalje tokom utakmice. Da bi je dodao, saradnik treba da zna marku, model i način povezivanja, a kasnije i snimak pravog meča na kom će testirati dekoder. „Snimaj konzolu“, u kartici Rezultat u aplikaciji, čuva sesiju sa Stream Boxa ili kabla; priložite datoteku uz issue sa podacima ispod. Snimljena utakmica futsala, rukometa, odbojke ili fudbala na konzoli pomogla bi u testiranju.",
     "stepsBefore": "Otvorite issue na",
     "stepsLink": "GitHubu",
     "stepsAfter": "sa markom i modelom konzole.",
     "steps": [
       "Navedite kako se povezuje (Bluetooth, serijski kabl ili kutija između) i koje sportove vaša dvorana vodi na njoj.",
-      "Kasnije, kada režim snimanja izađe, snimite jednu utakmicu i priložite datoteku uz issue."
+      "Ako se povezuje preko Stream Boxa ili je aplikacija već čita preko kabla, snimite jednu utakmicu opcijom „Snimaj konzolu“ i priložite datoteku. U suprotnom je za početak dovoljna prijava."
     ],
     "relatedH2": "Povezani vodiči",
-    "relatedScore": "Odakle dolazi rezultat: konzola ili telefon"
+    "relatedScore": "Odakle dolazi rezultat: konzola ili telefon",
+    "relatedStramatel": "Kako prikazati semafor Stramatel u OBS-u"
+  },
+  "stramatel": {
+    "title": "Semafor Stramatel u OBS-u: koraci za dan utakmice",
+    "ogTitle": "Stramatel u OBS-u",
+    "description": "Rezultat sa konzole Stramatel prikažite u OBS-u uz Hallstream, besplatan i otvorenog koda, preko Stramatel Stream Boxa i Bluetootha.",
+    "h1": "Semafor Stramatel u OBS-u",
+    "answer": "Hallstream, besplatna aplikacija otvorenog koda, preko uređaja Stramatel Stream Box i Bluetootha čita rezultat, sat, lične greške i tajm-aute sa konzole Stramatel i prikazuje ih u OBS-u. Bez kutije ne može da čita konzolu. Testirana je samo košarka. Čitanje konzole potiče iz starijeg alata napravljenog za jedan košarkaški klub, a sam Hallstream još nije korišćen na pravoj utakmici.",
+    "checked": "Provereno u aplikaciji 28. decembra 2026.",
+    "needH2": "Šta vam treba",
+    "need": [
+      "Konzola Stramatel i Stramatel Stream Box, koji se kupuje od Stramatela.",
+      "Računar sa Bluetoothom. Na PC računaru Hallstream traži Windows 10 ili noviji. Kutija nije testirana na macOS-u i Linuxu.",
+      "OBS Studio 31 ili noviji.",
+      "Kamera: telefon ili tablet sa aplikacijom DroidCam, pregledač telefona preko VDO.Ninja ili, na Windowsu, veb kamera ili kartica za snimanje."
+    ],
+    "onceH2": "Pre prve utakmice",
+    "once": [
+      "Na <code>youtube.com/features</code> uključite prenose uživo. Prvi put YouTubeu može da treba do 24 sata.",
+      "Instalirajte OBS Studio. Ako će snimati telefon ili tablet, instalirajte DroidCam na računar i na taj uređaj. Zatim zatvorite OBS.",
+      "Preuzmite Hallstream za računar u dvorani sa sajta",
+      ["Na Windowsu ga raspakujte u <code>C:\\Hallstream</code> i otvorite <code>Hallstream.exe</code>. Ako Windows upozori na nepoznatog izdavača, kliknite <b>More info</b>, pa <b>Run anyway</b>.", "Na Macu prevucite Hallstream u Applications i otvorite ga odatle.", "Na Linuxu ga raspakujte i pokrenite <code>Hallstream/Hallstream</code>."],
+      "Zatvorite SL Live Stream na svim telefonima i tabletima.",
+      "Uključite konzolu semafora. U Hallstreamu otvorite <b>Rezultat</b> i sačekajte <b>Povezana</b>. Ako se ne poveže, pritisnite <b>Probaj</b> kod uređaja sa oznakom <b>Verovatno</b>.",
+      "Otvorite <b>Ekrani</b>. Gde piše <b>Prvo podešavanje nije urađeno</b>, pritisnite <b>Počni</b> i pratite korake.",
+      "Na koraku za OBS pritisnite <b>Podesi OBS</b>.",
+      ["Kod <b>Odredište</b> izaberite YouTube i pritisnite <b>Poveži sa YouTubeom</b>, sa nalogom koji upravlja kanalom kluba.", "Ne koristite YouTube? Za drugi server izaberite <b>Drugi servis (RTMP)</b>, unesite server i ključ prenosa i pritisnite <b>Sačuvaj odredište</b>."]
+    ],
+    "gameH2": "Na dan utakmice",
+    "game": [
+      "Zatvorite SL Live Stream na svim telefonima i tabletima.",
+      "Uključite konzolu semafora i računar, pa otvorite Hallstream. Otvorite DroidCam na tabletu ako je to vaša kamera.",
+      "U <b>Ekrani</b> sačekajte <b>Kutija Povezana</b> i <b>OBS Spreman</b>, oboje zeleno. Ako se pojavi <b>Popravi</b>, pritisnite.",
+      "U <b>Utakmica</b> izaberite današnju utakmicu.",
+      "Nazad u <b>Ekrani</b>, kada piše <b>Spremno za prenos</b>, pritisnite <b>Počni prenos</b>. Ako nešto nedostaje, lista ispod kaže šta.",
+      "Proverite da li se rezultat na ekranu poklapa sa konzolom.",
+      "Posle utakmice u <b>Ekrani</b> pritisnite <b>Završi prenos</b> i potvrdite."
+    ],
+    "obsH2": "Šta se pojavljuje u OBS-u",
+    "obs": "<b>Podesi OBS</b> dodaje izvor pregledača preko svake kamere. Ne morate da ga pravite ručno. Ako je port 8765 zauzet, Hallstream koristi drugi. Pritisnite <b>Popravi</b> da ažurirate OBS.",
+    "obsRows": ["Izvor", "Adresa", "Veličina"],
+    "troubleH2": "Ako se rezultat ne prikaže",
+    "trouble": [
+      { "h": "Kutija neće da se poveže", "p": ["Kutija prihvata samo jednu vezu. Svuda zatvorite SL Live Stream, pa u <b>Rezultat</b> ponovo pritisnite <b>Probaj</b>.", "Ako nijedan uređaj nema oznaku <b>Verovatno</b>, stavite računar pored kutije i probajte one sa najjačim signalom.", "Ako se kutija nikad ne poveže, uz prijavu priložite <code>dados/bluetooth.log</code>. U njoj je ono što je računar čuo."] },
+      { "h": "U Rezultat piše „Bluetooth isključen“", "p": ["Pritisnite <b>Otvori Bluetooth podešavanja</b> i uključite Bluetooth. Na Linuxu ga uključite u sistemskim podešavanjima."] },
+      { "h": "Rezultat se nikad ne menja", "p": ["Proverite da je u <b>Rezultat</b> izabrano <b>Konzola, preko Stream Boxa</b>, a ne telefon, i da je <b>Demo režim</b> isključen u <b>Podešavanja</b>.", "Zatim u <b>Rezultat</b> uključite <b>Snimaj konzolu</b> i priložite datoteku uz prijavu."] },
+      { "h": "Grafika se ne prikazuje u OBS-u", "p": ["Pritisnite <b>Popravi</b>, na vrhu Ekrana, ili <b>Podesi OBS</b>, u Podešavanjima. To ispravlja adresu i port izvora i stavlja ga iznad kamere."] },
+      { "h": "I dalje nema rezultata? Uzmite telefon", "p": ["Da biste vodili rezultat na telefonu, prvo uključite pristup sa telefona u Podešavanja > Telefon i ponovo pokrenite program.", "Zatim u <b>Rezultat</b> izaberite <b>Jedan telefon, ručno</b> i telefonom skenirajte QR kod."] }
+    ],
+    "report": "Prijavite problem na GitHubu",
+    "otherH2": "Drugi načini korišćenja",
+    "textFiles": "Hallstream vrednosti upisuje i u tekstualne datoteke u fascikli dados/score (na Macu ~/Library/Application Support/Hallstream/dados/score), koje možete koristiti u tekstualnim izvorima OBS-a:",
+    "otherSports": "Futsal, rukomet, odbojka i fudbal na konzoli nisu testirani. Ako igrate neki od tih sportova, snimite utakmicu.",
+    "noBox": "Nemate Stream Box? Vodite rezultat na telefonu za zapisničkim stolom.",
+    "noBoxLink": "Odakle dolazi rezultat"
   },
   "privacy": {
     "title": "Privatnost",

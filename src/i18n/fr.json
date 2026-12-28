@@ -24,7 +24,7 @@
       "notWindows": "Hallstream tourne sous Windows. Les versions macOS et Linux arrivent.",
       "windows": "Windows",
       "other": "Aussi pour",
-      "later": "Sur Mac ou Linux, les caméras USB et les cartes d’acquisition arriveront plus tard. DroidCam et les téléphones via VDO.Ninja fonctionnent. La Stramatel Stream Box en Bluetooth est testée sous Windows ; macOS et Linux ne sont pas testés.",
+      "later": "Sur Mac ou Linux, les caméras USB et les cartes d’acquisition arriveront plus tard. DroidCam et les téléphones via VDO.Ninja fonctionnent. La Stramatel Stream Box en Bluetooth n’est pas testée sous macOS ni Linux.",
       "macos": {
         "button": "Télécharger pour Mac",
         "label": "Mac (Intel et Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Consoles compatibles",
       "vsSl": "Hallstream vs SL Live Stream",
       "cameras": "Diffuser avec deux ou trois caméras",
+      "stramatel": "Tableau Stramatel dans OBS",
       "language": "Langue",
       "licence": "Hallstream est gratuit et open source, sous licence AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream : vos matchs à domicile en direct sur YouTube",
     "description": "Application gratuite et open source pour diffuser les matchs de votre club en direct sur YouTube : score lu sur le tableau ou un téléphone, OBS configuré.",
     "h1": "Les matchs à domicile de votre club, en direct sur YouTube.",
-    "coverAlt": "Hallstream à l’antenne : l’affichage du score Classique et le bandeau d’un joueur sur un terrain de basket",
-    "coverCaption": "À l’antenne avec le style Classique : l’affichage du score, et un bandeau pour le joueur qui vient de marquer.",
+    "coverAlt": "Habillage Hallstream : l’affichage du score Classique et le bandeau d’un joueur sur un terrain de basket",
+    "coverCaption": "Le style Classique : l’affichage du score et le bandeau d’un joueur.",
     "lede": "Une seule personne le fait tourner sur le PC de la salle. Il lit le score sur la console du tableau de score, dessine les graphiques aux couleurs de votre club, et configure OBS et le direct YouTube. Pas de compte à créer, et aucun pistage.",
     "source": {
       "h2": "D’où vient le score",
@@ -120,7 +121,7 @@
       "intro": "Un match à domicile avec un entre-deux à 19:00, tel qu’un bénévole le mène depuis le PC de la salle.",
       "steps": [
         ["La semaine d’avant", "Installer", "Téléchargez Hallstream sur le PC de la salle et ouvrez-le. Essayez une fois le mode démo, pour connaître le panneau le soir venu."],
-        ["18:15", "Connecter OBS", "Activez obs-websocket. Hallstream crée une scène par caméra, avec l’habillage par-dessus."],
+        ["18:15", "Connecter OBS", "Appuyez sur « Configurer OBS ». Hallstream crée une scène par caméra, avec l’habillage par-dessus."],
         ["18:30", "Choisir le match", "Choisissez le match du soir dans votre liste, saisi à la main, importé ou récupéré auprès de la fédération."],
         ["18:55", "Passer en direct", "Hallstream crée le direct YouTube. Mettez l’écran d’ouverture pendant l’échauffement des équipes."]
       ],
@@ -142,8 +143,8 @@
     "crumbGuides": "Guides",
     "crumbLabel": "Fil d’Ariane",
     "h1": "Consoles compatibles",
-    "answer": "Hallstream lit le score, le chrono, les fautes et les temps morts des tableaux de score Stramatel via la Stramatel Stream Box, en Bluetooth, et c’est testé sur de vrais matchs de basket. Une salle sans console compatible peut tenir le score sur un téléphone à la table de marque ; cette page est nouvelle et n’a pas encore servi pendant un match. Elle couvre le basket, le futsal, le handball, le volley et le football. Sur la console, seul le basket est testé. Le futsal, le handball, le volley et le football restent non testés jusqu’à ce que quelqu’un enregistre un vrai match. Hallstream lit aussi une Daktronics All Sport 5000 (basket, volley) et un Bodet Scorepad (basket, handball) par câble série RS-232 ; ces codes viennent des manuels et aucune vraie console n’a encore été lue. Fair-Play est recherchée.",
-    "checked": "Dernière vérification le 27 novembre 2026.",
+    "answer": "Hallstream lit le score, le chrono, les fautes et les temps morts des tableaux de score Stramatel via la Stramatel Stream Box, en Bluetooth. La lecture de la console vient d’un outil plus ancien, fait pour un club de basket, et Hallstream lui-même n’a pas encore servi pendant un vrai match. Une salle sans console compatible peut tenir le score sur un téléphone à la table de marque ; cette page est nouvelle et n’a pas encore servi pendant un match. Elle couvre le basket, le futsal, le handball, le volley et le football. Sur la console, seul le basket est testé. Le futsal, le handball, le volley et le football sur la console ne sont pas testés. Hallstream lit aussi une Daktronics All Sport 5000 (basket, volley) et un Bodet Scorepad (basket, handball) par câble série RS-232 ; ces codes viennent des manuels et aucune vraie console n’a encore été lue. Fair-Play est recherchée.",
+    "checked": "Dernière vérification le 28 décembre 2026.",
     "tableH2": "Console par console",
     "cols": ["Console", "Connexion", "Sports", "État"],
     "rows": [
@@ -155,7 +156,7 @@
       ["N’importe quelle console, ou aucune : un téléphone à la table de marque, sur la page de marque", "Le navigateur du téléphone", "Basket, futsal, handball, volley, football", "new"]
     ],
     "status": {
-      "tested": "Testé sur de vrais matchs",
+      "tested": "Testé",
       "ready": "Codes lus, il manque un match enregistré",
       "new": "Nouveau, pas encore utilisé en match",
       "wanted": "Recherché, pas commencé"
@@ -164,23 +165,78 @@
     "sportsIntro": "La marque sur téléphone marche pour les cinq sports. Seul le basket a été testé sur une console. Un coup de main est le bienvenu : enregistrez un match de n’importe quel autre sport et ouvrez une issue.",
     "sportsCols": ["Sport", "Marque sur téléphone", "Console Stramatel", "Console par câble"],
     "sportsRows": [
-      ["Basket", "Oui", "Testé sur de vrais matchs", "Daktronics, Bodet : codes lus, non testé"],
+      ["Basket", "Oui", "Testé", "Daktronics, Bodet : codes lus, non testé"],
       ["Futsal", "Oui", "Non testé. Aide bienvenue : enregistrez un match.", "Pas encore de format"],
       ["Handball", "Oui", "Codes lus, non testé. Aide bienvenue : enregistrez un match.", "Bodet : codes lus, non testé"],
       ["Volley", "Oui", "Codes lus, non testé. Aide bienvenue : enregistrez un match.", "Daktronics : codes lus, non testé"],
       ["Football", "Oui", "Non testé. Aide bienvenue : enregistrez un match.", "Téléphone uniquement"]
     ],
     "missingH2": "Votre console n’est pas dans la liste ?",
-    "missing": "Hallstream apprend une console en lisant ce qu’elle envoie pendant un match. Pour en ajouter une, un contributeur doit connaître la marque, le modèle et le type de connexion, puis disposer d’un enregistrement d’une vraie séance pour tester le décodeur. « Enregistrer la console », dans l’onglet Marque de l’application, enregistre une séance depuis la Stream Box ou le câble ; joignez le fichier à une issue avec les détails ci-dessous. Le futsal, le handball, le volley et le football sur console ont chacun besoin d’un match enregistré avant d’être considérés comme testés.",
+    "missing": "Hallstream apprend une console en lisant ce qu’elle envoie pendant un match. Pour en ajouter une, un contributeur doit connaître la marque, le modèle et le type de connexion, puis disposer d’un enregistrement d’une vraie séance pour tester le décodeur. « Enregistrer la console », dans l’onglet Marque de l’application, enregistre une séance depuis la Stream Box ou le câble ; joignez le fichier à une issue avec les détails ci-dessous. Un match enregistré de futsal, de handball, de volley ou de football sur la console aiderait à les tester.",
     "stepsBefore": "Ouvrez une issue sur",
     "stepsLink": "GitHub",
     "stepsAfter": "avec la marque et le modèle de la console.",
     "steps": [
       "Indiquez comment elle se connecte (Bluetooth, série, ou un boîtier entre les deux) et quels sports votre salle joue avec.",
-      "Plus tard, quand le mode capture sera sorti, enregistrez un match et joignez le fichier à l’issue."
+      "Si elle se connecte via le Stream Box, ou si l’application la lit déjà par le câble, enregistrez un match avec « Enregistrer la console » et joignez le fichier. Sinon, le signalement suffit pour commencer."
     ],
     "relatedH2": "Guides liés",
-    "relatedScore": "D’où vient le score : console ou téléphone"
+    "relatedScore": "D’où vient le score : console ou téléphone",
+    "relatedStramatel": "Comment afficher un tableau Stramatel dans OBS"
+  },
+  "stramatel": {
+    "title": "Tableau Stramatel dans OBS : les étapes du match",
+    "ogTitle": "Stramatel dans OBS",
+    "description": "Affichez le score d’un pupitre Stramatel dans OBS avec Hallstream, gratuit et open source, via le Stramatel Stream Box en Bluetooth.",
+    "h1": "Tableau Stramatel dans OBS",
+    "answer": "Hallstream, une application gratuite et open source, lit le score, le chrono, les fautes et les temps morts d’une console Stramatel à travers le Stramatel Stream Box, en Bluetooth, et les affiche dans OBS. Sans le boîtier, elle ne peut pas lire la console. Seul le basket est testé. La lecture de la console vient d’un outil plus ancien, fait pour un club de basket, et Hallstream lui-même n’a pas encore servi pendant un vrai match.",
+    "checked": "Vérifié dans l’application le 28 décembre 2026.",
+    "needH2": "Ce qu’il vous faut",
+    "need": [
+      "Une console Stramatel et le Stramatel Stream Box, à acheter auprès de Stramatel.",
+      "Un ordinateur avec Bluetooth. Sur un PC, Hallstream demande Windows 10 ou plus récent. Le boîtier n’est pas testé sous macOS ni Linux.",
+      "OBS Studio 31 ou plus récent.",
+      "Une caméra : un téléphone ou une tablette avec DroidCam, le navigateur d’un téléphone via VDO.Ninja ou, sous Windows, une webcam ou une carte d’acquisition."
+    ],
+    "onceH2": "Avant le premier match",
+    "once": [
+      "Sur <code>youtube.com/features</code>, activez les directs. La première fois, YouTube peut mettre jusqu’à 24 heures.",
+      "Installez OBS Studio. Si un téléphone ou une tablette doit filmer, installez DroidCam sur l’ordinateur et sur cet appareil. Fermez ensuite OBS.",
+      "Téléchargez Hallstream pour l’ordinateur de la salle sur",
+      ["Sous Windows, décompressez-le dans <code>C:\\Hallstream</code> et ouvrez <code>Hallstream.exe</code>. Si Windows signale un éditeur inconnu, cliquez sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.", "Sur Mac, glissez Hallstream dans Applications et ouvrez-le de là.", "Sous Linux, extrayez-le et lancez <code>Hallstream/Hallstream</code>."],
+      "Fermez SL Live Stream sur tous les téléphones et tablettes.",
+      "Allumez la console de marque. Dans Hallstream, ouvrez <b>Marque</b> et attendez <b>Connecté</b>. Si la connexion ne se fait pas, appuyez sur <b>Essayer</b> à côté de l’appareil marqué <b>Probable</b>.",
+      "Ouvrez <b>Écrans</b>. Sous <b>La première configuration n’est pas faite</b>, appuyez sur <b>Commencer</b> et suivez les étapes.",
+      "À l’étape OBS, appuyez sur <b>Configurer OBS</b>.",
+      ["À l’étape <b>Destination</b>, choisissez YouTube et appuyez sur <b>Connecter YouTube</b>, avec le compte qui gère la chaîne du club.", "Vous n’utilisez pas YouTube ? Pour un autre serveur, choisissez <b>Autre service (RTMP)</b>, saisissez le serveur et la clé de diffusion, puis appuyez sur <b>Enregistrer la destination</b>."]
+    ],
+    "gameH2": "Le jour du match",
+    "game": [
+      "Fermez SL Live Stream sur tous les téléphones et tablettes.",
+      "Allumez la console de marque et l’ordinateur, puis ouvrez Hallstream. Ouvrez DroidCam sur la tablette si c’est votre caméra.",
+      "Dans <b>Écrans</b>, attendez <b>Boîtier Connecté</b> et <b>OBS Prêt</b>, tous les deux en vert. Si <b>Réparer</b> apparaît, appuyez dessus.",
+      "Dans <b>Match</b>, choisissez le match du jour.",
+      "De retour dans <b>Écrans</b>, quand <b>Prêt pour le direct</b> s’affiche, appuyez sur <b>Lancer le direct</b>. S’il manque quelque chose, la liste en dessous dit quoi.",
+      "Vérifiez que le score à l’écran est le même que sur la console.",
+      "Après le match, appuyez sur <b>Terminer le direct</b> dans <b>Écrans</b> et confirmez."
+    ],
+    "obsH2": "Ce qui apparaît dans OBS",
+    "obs": "Le bouton <b>Configurer OBS</b> ajoute une source navigateur au-dessus de chaque caméra. Vous n’avez pas à la créer à la main. Si le port 8765 est occupé, Hallstream en utilise un autre. Appuyez sur <b>Réparer</b> pour mettre OBS à jour.",
+    "obsRows": ["Source", "Adresse", "Taille"],
+    "troubleH2": "Si le score ne s’affiche pas",
+    "trouble": [
+      { "h": "Le boîtier ne se connecte pas", "p": ["Le boîtier n’accepte qu’une seule connexion. Fermez SL Live Stream partout, puis appuyez de nouveau sur <b>Essayer</b> dans <b>Marque</b>.", "Si aucun appareil n’est marqué <b>Probable</b>, placez l’ordinateur près du boîtier et essayez ceux qui ont le signal le plus fort.", "Si le boîtier ne se connecte jamais, joignez <code>dados/bluetooth.log</code> à votre signalement. Il liste ce que l’ordinateur a capté."] },
+      { "h": "Marque indique « Bluetooth désactivé »", "p": ["Appuyez sur <b>Ouvrir les réglages Bluetooth</b> et activez le Bluetooth. Sous Linux, activez-le dans les réglages du système."] },
+      { "h": "Le score ne bouge jamais", "p": ["Vérifiez que <b>Marque</b> est réglé sur <b>La console, via la Stream Box</b> et pas sur un téléphone, et que le <b>Mode démo</b> est désactivé dans <b>Réglages</b>.", "Activez ensuite <b>Enregistrer la console</b> dans <b>Marque</b> et joignez le fichier à votre signalement."] },
+      { "h": "Les graphiques n’apparaissent pas dans OBS", "p": ["Appuyez sur <b>Réparer</b>, en haut de l’onglet Écrans, ou sur <b>Configurer OBS</b>, dans Réglages. Cela corrige l’adresse et le port de la source, et la place au-dessus de la caméra."] },
+      { "h": "Toujours pas de score ? Prenez un téléphone", "p": ["Pour tenir le score sur un téléphone, activez d’abord l’accès par téléphone dans Réglages > Téléphone et redémarrez le programme.", "Ensuite, dans <b>Marque</b>, choisissez <b>Un téléphone, à la main</b> et scannez le code QR avec le téléphone."] }
+    ],
+    "report": "Signaler un problème sur GitHub",
+    "otherH2": "Autres usages",
+    "textFiles": "Hallstream écrit aussi les valeurs dans des fichiers texte du dossier dados/score (sur un Mac, ~/Library/Application Support/Hallstream/dados/score), que vous pouvez utiliser dans des sources texte d’OBS :",
+    "otherSports": "Le futsal, le handball, le volley et le football sur la console ne sont pas testés. Si vous jouez à l’un de ces sports, enregistrez un match.",
+    "noBox": "Pas de Stream Box ? Tenez la marque sur un téléphone à la table de marque.",
+    "noBoxLink": "D’où vient le score"
   },
   "privacy": {
     "title": "Confidentialité",

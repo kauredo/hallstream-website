@@ -24,7 +24,7 @@
       "notWindows": "Hallstream läuft unter Windows. Versionen für macOS und Linux kommen noch.",
       "windows": "Windows",
       "other": "Auch für",
-      "later": "Auf Mac oder Linux kommen USB- und Capture-Karten-Kameras später. DroidCam und Handys über VDO.Ninja funktionieren. Die Stramatel Stream Box über Bluetooth ist unter Windows getestet; macOS und Linux sind ungetestet.",
+      "later": "Auf Mac oder Linux kommen USB- und Capture-Karten-Kameras später. DroidCam und Handys über VDO.Ninja funktionieren. Die Stramatel Stream Box über Bluetooth ist unter macOS und Linux ungetestet.",
       "macos": {
         "button": "Für Mac herunterladen",
         "label": "Mac (Intel und Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Unterstützte Bedienpulte",
       "vsSl": "Hallstream vs. SL Live Stream",
       "cameras": "Streamen mit zwei oder drei Kameras",
+      "stramatel": "Stramatel-Anzeigetafel in OBS",
       "language": "Sprache",
       "licence": "Hallstream ist kostenlos und Open Source, unter AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: Heimspiele deines Vereins live auf YouTube",
     "description": "Kostenlose Open-Source-App für Vereine: liest den Spielstand von der Anzeigetafel oder vom Handy, zeigt ihn im YouTube-Livestream und richtet OBS ein.",
     "h1": "Die Heimspiele deines Vereins, live auf YouTube.",
-    "coverAlt": "Hallstream auf Sendung: die Spielstandsanzeige im Stil Klassisch und eine Bauchbinde für einen Spieler über einem Basketballfeld",
-    "coverCaption": "Auf Sendung im Stil Klassisch: die Spielstandsanzeige und eine Bauchbinde für den Spieler, der gerade gepunktet hat.",
+    "coverAlt": "Grafiken von Hallstream: die Spielstandsanzeige im Stil Klassisch und eine Bauchbinde für einen Spieler über einem Basketballfeld",
+    "coverCaption": "Der Stil Klassisch: die Spielstandsanzeige und eine Bauchbinde für einen Spieler.",
     "lede": "Eine Person bedient es am PC in der Halle. Es liest den Spielstand vom Bedienpult der Anzeigetafel, zeichnet die Grafik in den Farben deines Vereins und richtet OBS und die YouTube-Übertragung ein. Kein Konto, kein Tracking.",
     "source": {
       "h2": "Woher der Spielstand kommt",
@@ -120,7 +121,7 @@
       "intro": "Ein Heimspiel mit Sprungball um 19:00, so wie es ein Ehrenamtlicher am PC in der Halle abwickelt.",
       "steps": [
         ["Eine Woche vorher", "Installieren", "Lade Hallstream auf den PC in der Halle und öffne es. Probier einmal den Demomodus, damit dir das Panel am Spieltag vertraut ist."],
-        ["18:15", "OBS verbinden", "Schalte obs-websocket ein. Hallstream baut eine Szene pro Kamera, mit dem Overlay darüber."],
+        ["18:15", "OBS verbinden", "Klicken Sie auf „OBS einrichten“. Hallstream legt für jede Kamera eine Szene an, mit der Grafik darüber."],
         ["18:30", "Spiel wählen", "Wähle das heutige Spiel aus deiner Liste, eingetippt, importiert oder vom Verband geholt."],
         ["18:55", "Live gehen", "Hallstream erstellt die YouTube-Übertragung. Zeig das Intro, während sich die Mannschaften aufwärmen."]
       ],
@@ -142,8 +143,8 @@
     "crumbGuides": "Anleitungen",
     "crumbLabel": "Brotkrumen",
     "h1": "Unterstützte Bedienpulte",
-    "answer": "Hallstream liest Spielstand, Uhr, Fouls und Auszeiten von Stramatel-Anzeigetafeln über die Stramatel Stream Box per Bluetooth, und das ist in echten Basketballspielen getestet. Eine Halle ohne unterstütztes Bedienpult kann den Spielstand stattdessen auf einem Handy am Kampfgericht führen; diese Seite ist neu und wurde noch in keinem Spiel genutzt. Sie deckt Basketball, Futsal, Handball, Volleyball und Fußball ab. Am Bedienpult ist nur Basketball getestet. Futsal, Handball, Volleyball und Fußball bleiben ungetestet, bis jemand ein echtes Spiel aufnimmt. Hallstream liest außerdem ein Daktronics All Sport 5000 (Basketball, Volleyball) und ein Bodet Scorepad (Basketball, Handball) über ein serielles RS-232-Kabel; diese Codes stammen aus den Handbüchern, und noch kein echtes Bedienpult wurde gelesen. Fair-Play ist gesucht.",
-    "checked": "Zuletzt geprüft am 27. November 2026.",
+    "answer": "Hallstream liest Spielstand, Uhr, Fouls und Auszeiten von Stramatel-Anzeigetafeln über die Stramatel Stream Box per Bluetooth. Das Auslesen des Pults stammt aus einem älteren Werkzeug, das für einen Basketballverein gebaut wurde, und Hallstream selbst wurde noch in keinem echten Spiel eingesetzt. Eine Halle ohne unterstütztes Bedienpult kann den Spielstand stattdessen auf einem Handy am Kampfgericht führen; diese Seite ist neu und wurde noch in keinem Spiel genutzt. Sie deckt Basketball, Futsal, Handball, Volleyball und Fußball ab. Am Bedienpult ist nur Basketball getestet. Futsal, Handball, Volleyball und Fußball sind am Bedienpult ungetestet. Hallstream liest außerdem ein Daktronics All Sport 5000 (Basketball, Volleyball) und ein Bodet Scorepad (Basketball, Handball) über ein serielles RS-232-Kabel; diese Codes stammen aus den Handbüchern, und noch kein echtes Bedienpult wurde gelesen. Fair-Play ist gesucht.",
+    "checked": "Zuletzt geprüft am 28. Dezember 2026.",
     "tableH2": "Bedienpult für Bedienpult",
     "cols": ["Bedienpult", "Verbindung", "Sportarten", "Status"],
     "rows": [
@@ -155,7 +156,7 @@
       ["Jedes Bedienpult oder keins: ein Handy am Kampfgericht, auf der Anschreiber-Seite", "Der Browser des Handys", "Basketball, Futsal, Handball, Volleyball, Fußball", "new"]
     ],
     "status": {
-      "tested": "In echten Spielen getestet",
+      "tested": "Getestet",
       "ready": "Codes gelesen, braucht ein aufgenommenes Spiel",
       "new": "Neu, noch in keinem Spiel genutzt",
       "wanted": "Gesucht, noch nicht begonnen"
@@ -164,23 +165,78 @@
     "sportsIntro": "Das Handy funktioniert für alle fünf Sportarten. Am Bedienpult ist nur Basketball getestet. Hilfe gesucht: Nimm ein Spiel in einer anderen Sportart auf und öffne ein Issue.",
     "sportsCols": ["Sportart", "Handy", "Stramatel-Bedienpult", "Bedienpult per Kabel"],
     "sportsRows": [
-      ["Basketball", "Ja", "In echten Spielen getestet", "Daktronics, Bodet: Codes gelesen, ungetestet"],
+      ["Basketball", "Ja", "Getestet", "Daktronics, Bodet: Codes gelesen, ungetestet"],
       ["Futsal", "Ja", "Ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Noch kein Layout"],
       ["Handball", "Ja", "Codes gelesen, ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Bodet: Codes gelesen, ungetestet"],
       ["Volleyball", "Ja", "Codes gelesen, ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Daktronics: Codes gelesen, ungetestet"],
       ["Fußball", "Ja", "Ungetestet. Hilfe gesucht: Nimm ein Spiel auf.", "Nur Handy"]
     ],
     "missingH2": "Dein Bedienpult fehlt?",
-    "missing": "Hallstream lernt ein Bedienpult, indem es liest, was es während eines Spiels sendet. Um eins hinzuzufügen, braucht ein Mitwirkender Hersteller, Modell und Anschlussart, und später die Aufnahme einer echten Session, um den Decoder daran zu testen. „Bedienpult aufnehmen“ im Tab „Zählung“ der App speichert eine Session von der Stream Box oder vom Kabel; häng die Datei mit den Angaben unten an ein Issue. Futsal, Handball, Volleyball und Fußball am Bedienpult brauchen jeweils ein aufgenommenes Spiel, bevor sie als getestet gelten.",
+    "missing": "Hallstream lernt ein Bedienpult, indem es liest, was es während eines Spiels sendet. Um eins hinzuzufügen, braucht ein Mitwirkender Hersteller, Modell und Anschlussart, und später die Aufnahme einer echten Session, um den Decoder daran zu testen. „Bedienpult aufnehmen“ im Tab „Zählung“ der App speichert eine Session von der Stream Box oder vom Kabel; häng die Datei mit den Angaben unten an ein Issue. Ein aufgenommenes Futsal-, Handball-, Volleyball- oder Fußballspiel am Bedienpult würde beim Testen helfen.",
     "stepsBefore": "Öffne ein Issue auf",
     "stepsLink": "GitHub",
     "stepsAfter": "mit Hersteller und Modell des Bedienpults.",
     "steps": [
       "Schreib, wie es angeschlossen wird (Bluetooth, seriell oder eine Box dazwischen) und welche Sportarten deine Halle damit betreibt.",
-      "Später, sobald der Aufnahmemodus verfügbar ist, nimm ein Spiel auf und häng die Datei an das Issue."
+      "Verbindet es sich über die Stream Box oder liest die App es schon per Kabel, nehmen Sie ein Spiel mit „Bedienpult aufnehmen“ auf und hängen Sie die Datei an. Sonst reicht für den Anfang die Meldung."
     ],
     "relatedH2": "Verwandte Anleitungen",
-    "relatedScore": "Woher der Spielstand kommt: Bedienpult oder Handy"
+    "relatedScore": "Woher der Spielstand kommt: Bedienpult oder Handy",
+    "relatedStramatel": "So kommt eine Stramatel-Anzeigetafel in OBS"
+  },
+  "stramatel": {
+    "title": "Stramatel-Anzeigetafel in OBS: Schritte zum Spieltag",
+    "ogTitle": "Stramatel in OBS",
+    "description": "Den Spielstand eines Stramatel-Pults in OBS zeigen: mit Hallstream, kostenlos und quelloffen, über die Stramatel Stream Box per Bluetooth.",
+    "h1": "Stramatel-Anzeigetafel in OBS",
+    "answer": "Hallstream, eine kostenlose und quelloffene App, liest Spielstand, Uhr, Fouls und Auszeiten eines Stramatel-Bedienpults über die Stramatel Stream Box per Bluetooth und zeigt sie in OBS. Ohne die Box kann sie das Pult nicht lesen. Getestet ist nur Basketball. Das Auslesen des Pults stammt aus einem älteren Werkzeug, das für einen Basketballverein gebaut wurde, und Hallstream selbst wurde noch in keinem echten Spiel eingesetzt.",
+    "checked": "Am 28. Dezember 2026 mit der App abgeglichen.",
+    "needH2": "Was Sie brauchen",
+    "need": [
+      "Ein Stramatel-Bedienpult und die Stramatel Stream Box, die Sie bei Stramatel kaufen.",
+      "Einen Computer mit Bluetooth. Auf einem PC braucht Hallstream Windows 10 oder neuer. Die Box ist unter macOS und Linux ungetestet.",
+      "OBS Studio 31 oder neuer.",
+      "Eine Kamera: ein Handy oder Tablet mit DroidCam, den Browser eines Handys über VDO.Ninja oder unter Windows eine Webcam oder Capture-Karte."
+    ],
+    "onceH2": "Vor dem ersten Spiel",
+    "once": [
+      "Aktiviere Livestreams unter <code>youtube.com/features</code>. Beim ersten Mal kann YouTube bis zu 24 Stunden brauchen.",
+      "Installieren Sie OBS Studio. Falls ein Handy oder Tablet filmt, installieren Sie DroidCam auf dem Computer und auf diesem Gerät. Schließen Sie danach OBS.",
+      "Laden Sie Hallstream für den Computer in der Halle herunter von",
+      ["Unter Windows entpacken Sie es nach <code>C:\\Hallstream</code> und öffnen <code>Hallstream.exe</code>. Meldet Windows einen unbekannten Herausgeber, klicken Sie auf <b>Weitere Informationen</b> und dann auf <b>Trotzdem ausführen</b>.", "Am Mac ziehen Sie Hallstream in die Programme und öffnen es dort.", "Unter Linux entpacken Sie es und starten <code>Hallstream/Hallstream</code>."],
+      "Schließen Sie SL Live Stream auf allen Handys und Tablets.",
+      "Schalten Sie das Bedienpult ein. Öffnen Sie in Hallstream <b>Zählung</b> und warten Sie auf <b>Verbunden</b>. Klappt die Verbindung nicht, klicken Sie beim Gerät mit dem Hinweis <b>Wahrscheinlich</b> auf <b>Probieren</b>.",
+      "Öffnen Sie <b>Bildschirme</b>. Bei <b>Die Ersteinrichtung fehlt</b> klicken Sie auf <b>Starten</b> und folgen den Schritten.",
+      "Klicken Sie beim OBS-Schritt auf <b>OBS einrichten</b>.",
+      ["Wählen Sie bei <b>Ziel</b> YouTube und klicken Sie auf <b>Mit YouTube verbinden</b>, mit dem Konto, das den Vereinskanal verwaltet.", "Kein YouTube? Für einen anderen Server wählen Sie <b>Anderer Dienst (RTMP)</b>, tragen Server und Streamschlüssel ein und klicken auf <b>Ziel speichern</b>."]
+    ],
+    "gameH2": "Am Spieltag",
+    "game": [
+      "Schließen Sie SL Live Stream auf allen Handys und Tablets.",
+      "Schalten Sie Bedienpult und Computer ein und öffnen Sie Hallstream. Öffnen Sie DroidCam auf dem Tablet, falls es Ihre Kamera ist.",
+      "Warten Sie in <b>Bildschirme</b> auf <b>Box Verbunden</b> und <b>OBS Bereit</b>, beides in Grün. Erscheint <b>Reparieren</b>, klicken Sie darauf.",
+      "Wählen Sie in <b>Spiel</b> das heutige Spiel.",
+      "Zurück in <b>Bildschirme</b>: Sobald dort <b>Bereit zum Streamen</b> steht, klicken Sie auf <b>Stream starten</b>. Fehlt etwas, sagt die Liste darunter, was.",
+      "Prüfen Sie, ob der Spielstand im Bild mit dem Pult übereinstimmt.",
+      "Klicken Sie nach dem Spiel in <b>Bildschirme</b> auf <b>Stream beenden</b> und bestätigen Sie."
+    ],
+    "obsH2": "Was in OBS erscheint",
+    "obs": "<b>OBS einrichten</b> legt über jede Kamera eine Browserquelle. Von Hand müssen Sie sie nicht anlegen. Ist Port 8765 belegt, nimmt Hallstream einen anderen. Klicken Sie auf <b>Reparieren</b>, um OBS anzupassen.",
+    "obsRows": ["Quelle", "Adresse", "Größe"],
+    "troubleH2": "Wenn der Spielstand nicht erscheint",
+    "trouble": [
+      { "h": "Die Box verbindet sich nicht", "p": ["Die Box nimmt nur eine Verbindung an. Schließen Sie SL Live Stream überall und klicken Sie in <b>Zählung</b> erneut auf <b>Probieren</b>.", "Trägt kein Gerät den Hinweis <b>Wahrscheinlich</b>, stellen Sie den Computer neben die Box und probieren die Geräte mit dem stärksten Signal.", "Verbindet sich die Box nie, hängen Sie <code>dados/bluetooth.log</code> an Ihre Meldung. Darin steht, was der Computer empfangen hat."] },
+      { "h": "Zählung meldet „Bluetooth aus“", "p": ["Klicken Sie auf <b>Bluetooth-Einstellungen öffnen</b> und schalten Sie Bluetooth ein. Unter Linux schalten Sie es in den Systemeinstellungen ein."] },
+      { "h": "Der Spielstand bewegt sich nie", "p": ["Prüfen Sie, dass in <b>Zählung</b> <b>Das Bedienpult, über die Stream Box</b> gewählt ist und kein Handy, und dass der <b>Demomodus</b> in <b>Einstellungen</b> aus ist.", "Schalten Sie dann in <b>Zählung</b> <b>Bedienpult aufnehmen</b> ein und hängen Sie die Datei an Ihre Meldung."] },
+      { "h": "Die Grafik erscheint nicht in OBS", "p": ["Drücke <b>Reparieren</b> oben unter „Bildschirme“ oder <b>OBS einrichten</b> in den Einstellungen. Das korrigiert Adresse und Port der Quelle und legt sie über die Kamera."] },
+      { "h": "Immer noch kein Spielstand? Nehmen Sie ein Handy", "p": ["Um auf dem Handy zu zählen, schalte zuerst den Handyzugang unter Einstellungen > Handy ein und starte das Programm neu.", "Wählen Sie dann in <b>Zählung</b> <b>Ein Handy, von Hand</b> und scannen Sie den QR-Code mit dem Handy."] }
+    ],
+    "report": "Problem auf GitHub melden",
+    "otherH2": "Weitere Möglichkeiten",
+    "textFiles": "Hallstream schreibt die Werte auch in Textdateien im Ordner dados/score (auf dem Mac ~/Library/Application Support/Hallstream/dados/score), die Sie in OBS-Textquellen verwenden können:",
+    "otherSports": "Futsal, Handball, Volleyball und Fußball sind am Bedienpult ungetestet. Spielen Sie eine dieser Sportarten, nehmen Sie ein Spiel auf.",
+    "noBox": "Keine Stream Box? Führen Sie den Spielstand auf einem Handy am Kampfgericht.",
+    "noBoxLink": "Woher der Spielstand kommt"
   },
   "privacy": {
     "title": "Datenschutz",

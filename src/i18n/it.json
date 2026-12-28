@@ -24,7 +24,7 @@
       "notWindows": "Hallstream gira su Windows. Le versioni per macOS e Linux sono in arrivo.",
       "windows": "Windows",
       "other": "Anche per",
-      "later": "Su Mac o Linux, le telecamere USB e le schede di acquisizione arriveranno più avanti. DroidCam e i telefoni tramite VDO.Ninja funzionano. Lo Stramatel Stream Box via Bluetooth è provato su Windows; su macOS e Linux non è ancora provato.",
+      "later": "Su Mac o Linux, le telecamere USB e le schede di acquisizione arriveranno più avanti. DroidCam e i telefoni tramite VDO.Ninja funzionano. Lo Stramatel Stream Box via Bluetooth non è ancora provato su macOS e Linux.",
       "macos": {
         "button": "Scarica per Mac",
         "label": "Mac (Intel e Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Console supportate",
       "vsSl": "Hallstream e SL Live Stream a confronto",
       "cameras": "Diretta con due o tre telecamere",
+      "stramatel": "Tabellone Stramatel in OBS",
       "language": "Lingua",
       "licence": "Hallstream è gratuito e open source, con licenza AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: le partite del tuo club in diretta su YouTube",
     "description": "App gratuita e open source per Windows, Mac e Linux, per club di basket, calcio a 5, pallamano, pallavolo e calcio. Legge il punteggio dalla console Stramatel, Daktronics o Bodet del palazzetto o da un telefono, lo mette in diretta nei colori del club e configura OBS e YouTube.",
     "h1": "Le partite in casa del tuo club, in diretta su YouTube.",
-    "coverAlt": "Hallstream in onda: la grafica del punteggio Classico e il sottopancia di un giocatore sopra un campo da basket",
-    "coverCaption": "In onda con lo stile Classico: la grafica del punteggio e il sottopancia del giocatore che ha appena segnato.",
+    "coverAlt": "Grafiche di Hallstream: il punteggio Classico e il sottopancia di un giocatore sopra un campo da basket",
+    "coverCaption": "Lo stile Classico: la grafica del punteggio e il sottopancia di un giocatore.",
     "lede": "Basta una persona al PC del palazzetto. Hallstream legge il punteggio dalla console del tabellone, disegna la grafica nei colori del tuo club e configura OBS e la diretta YouTube. Non serve creare un account e non c’è nessun tracciamento.",
     "source": {
       "h2": "Da dove arriva il punteggio",
@@ -190,7 +191,7 @@
         [
           "18:15",
           "Collega OBS",
-          "Attiva obs-websocket. Hallstream crea una scena per ogni telecamera, con la grafica sopra."
+          "Premi «Configura OBS». Hallstream crea una scena per ogni videocamera, con la grafica sopra."
         ],
         [
           "18:30",
@@ -219,13 +220,13 @@
   "consoles": {
     "title": "Console supportate: quali tabelloni legge Hallstream",
     "ogTitle": "Console supportate",
-    "description": "Hallstream legge i tabelloni Stramatel tramite lo Stramatel Stream Box via Bluetooth, provato solo in partite di basket vere, e le console Daktronics e Bodet via cavo seriale, ancora da provare. Ogni palazzetto può invece segnare tutti e cinque gli sport su un telefono.",
+    "description": "Hallstream legge i tabelloni Stramatel tramite lo Stramatel Stream Box via Bluetooth, provato solo sul basket, e le console Daktronics e Bodet via cavo seriale, ancora da provare. Ogni palazzetto può invece segnare tutti e cinque gli sport su un telefono.",
     "crumbHome": "Hallstream",
     "crumbGuides": "Guide",
     "crumbLabel": "Percorso",
     "h1": "Console supportate",
-    "answer": "Hallstream legge punteggio, cronometro, falli e timeout dai tabelloni Stramatel tramite lo Stramatel Stream Box, via Bluetooth, e questo è provato in partite di basket vere. Un palazzetto senza una console supportata può tenere il punteggio su un telefono al tavolo del segnapunti; quella pagina è nuova e non è ancora stata usata in una partita. Copre basket, calcio a 5, pallamano, pallavolo e calcio. Sulla console è provato solo il basket. Calcio a 5, pallamano, pallavolo e calcio restano da provare finché qualcuno non registra una partita vera. Hallstream legge anche una Daktronics All Sport 5000 (basket, pallavolo) e una Bodet Scorepad (basket, pallamano) con un cavo seriale RS-232; quei codici vengono dai manuali e nessuna console vera è ancora stata letta. Cerchiamo aiuto per Fair-Play.",
-    "checked": "Ultimo controllo: 27 novembre 2026.",
+    "answer": "Hallstream legge punteggio, cronometro, falli e timeout dai tabelloni Stramatel tramite lo Stramatel Stream Box, via Bluetooth. La lettura della console viene da uno strumento precedente, fatto per una società di basket, e Hallstream stesso non è ancora stato usato in una partita vera. Un palazzetto senza una console supportata può tenere il punteggio su un telefono al tavolo del segnapunti; quella pagina è nuova e non è ancora stata usata in una partita. Copre basket, calcio a 5, pallamano, pallavolo e calcio. Sulla console è provato solo il basket. Calcio a 5, pallamano, pallavolo e calcio sulla console non sono testati. Hallstream legge anche una Daktronics All Sport 5000 (basket, pallavolo) e una Bodet Scorepad (basket, pallamano) con un cavo seriale RS-232; quei codici vengono dai manuali e nessuna console vera è ancora stata letta. Cerchiamo aiuto per Fair-Play.",
+    "checked": "Ultimo controllo il 28 dicembre 2026.",
     "tableH2": "Console per console",
     "cols": [
       "Console",
@@ -272,7 +273,7 @@
       ]
     ],
     "status": {
-      "tested": "Provata in partite vere",
+      "tested": "Provata",
       "ready": "Codici letti, serve una partita registrata",
       "new": "Nuova, non ancora usata in una partita",
       "wanted": "Cercata, non ancora iniziata"
@@ -289,7 +290,7 @@
       [
         "Basket",
         "Sì",
-        "Provata in partite vere",
+        "Provata",
         "Daktronics, Bodet: codici letti, da provare"
       ],
       [
@@ -318,16 +319,71 @@
       ]
     ],
     "missingH2": "La tua console non è nell’elenco?",
-    "missing": "Hallstream impara una console leggendo quello che invia durante una partita. Per aggiungerne una, chi contribuisce deve conoscere marca, modello e tipo di collegamento, e più avanti avere la registrazione di una sessione vera su cui provare il decoder. “Registra la console”, nella scheda Punteggio dell’app, salva una sessione dallo Stream Box o dal cavo; allega il file a una issue con i dettagli qui sotto. Calcio a 5, pallamano, pallavolo e calcio sulla console hanno bisogno ciascuno di una partita registrata prima di contare come provati.",
+    "missing": "Hallstream impara una console leggendo quello che invia durante una partita. Per aggiungerne una, chi contribuisce deve conoscere marca, modello e tipo di collegamento, e più avanti avere la registrazione di una sessione vera su cui provare il decoder. “Registra la console”, nella scheda Punteggio dell’app, salva una sessione dallo Stream Box o dal cavo; allega il file a una issue con i dettagli qui sotto. Una partita registrata di calcio a 5, pallamano, pallavolo o calcio sulla console aiuterebbe a testarli.",
     "stepsBefore": "Apri una issue su",
     "stepsLink": "GitHub",
     "stepsAfter": "con marca e modello della console.",
     "steps": [
       "Indica come si collega (Bluetooth, seriale, o un box in mezzo) e quali sport ci gestisce il tuo palazzetto.",
-      "Più avanti, quando arriverà la modalità di registrazione, registra una partita e allega il file alla issue."
+      "Se si collega tramite lo Stream Box, o l’app la legge già via cavo, registra una partita con «Registra la console» e allega il file. Altrimenti la segnalazione basta per cominciare."
     ],
     "relatedH2": "Guide correlate",
-    "relatedScore": "Da dove arriva il punteggio: console o telefono"
+    "relatedScore": "Da dove arriva il punteggio: console o telefono",
+    "relatedStramatel": "Come portare un tabellone Stramatel in OBS"
+  },
+  "stramatel": {
+    "title": "Tabellone Stramatel in OBS: i passi per la partita",
+    "ogTitle": "Stramatel in OBS",
+    "description": "Porta il punteggio di una console Stramatel in OBS con Hallstream, gratis e open source, tramite la Stramatel Stream Box via Bluetooth.",
+    "h1": "Tabellone Stramatel in OBS",
+    "answer": "Hallstream, un’app gratuita e open source, legge punteggio, cronometro, falli e time-out di una console Stramatel tramite la Stramatel Stream Box, via Bluetooth, e li mostra in OBS. Senza il box non può leggere la console. Solo il basket è testato. La lettura della console viene da uno strumento precedente, fatto per una società di basket, e Hallstream stesso non è ancora stato usato in una partita vera.",
+    "checked": "Controllato sull’app il 28 dicembre 2026.",
+    "needH2": "Cosa serve",
+    "need": [
+      "Una console Stramatel e la Stramatel Stream Box, che si compra da Stramatel.",
+      "Un computer con Bluetooth. Su un PC, Hallstream richiede Windows 10 o successivo. Il box non è testato su macOS e Linux.",
+      "OBS Studio 31 o successivo.",
+      "Una videocamera: un telefono o tablet con DroidCam, il browser di un telefono con VDO.Ninja o, su Windows, una webcam o una scheda di acquisizione."
+    ],
+    "onceH2": "Prima della prima partita",
+    "once": [
+      "Su <code>youtube.com/features</code>, attiva le dirette. La prima volta, YouTube può metterci fino a 24 ore.",
+      "Installa OBS Studio. Se a riprendere sarà un telefono o un tablet, installa DroidCam sul computer e su quel dispositivo. Poi chiudi OBS.",
+      "Scarica Hallstream per il computer del palazzetto da",
+      ["Su Windows, estrailo in <code>C:\\Hallstream</code> e apri <code>Hallstream.exe</code>. Se Windows segnala un editore sconosciuto, clicca <b>Ulteriori informazioni</b>, poi <b>Esegui comunque</b>.", "Su Mac, trascina Hallstream in Applicazioni e aprilo da lì.", "Su Linux, estrailo ed esegui <code>Hallstream/Hallstream</code>."],
+      "Chiudi SL Live Stream su tutti i telefoni e tablet.",
+      "Accendi la console del tabellone. In Hallstream apri <b>Punteggio</b> e aspetta <b>Collegato</b>. Se non si collega, premi <b>Prova</b> sul dispositivo segnato come <b>Probabile</b>.",
+      "Apri <b>Schermate</b>. Dove dice <b>Manca la prima configurazione</b>, premi <b>Inizia</b> e segui i passi.",
+      "Al passo di OBS, premi <b>Configura OBS</b>.",
+      ["In <b>Destinazione</b> scegli YouTube e premi <b>Collega a YouTube</b>, con l’account che gestisce il canale della società.", "Non usi YouTube? Per un altro server scegli <b>Un altro servizio (RTMP)</b>, scrivi server e chiave di trasmissione e premi <b>Salva la destinazione</b>."]
+    ],
+    "gameH2": "Il giorno della partita",
+    "game": [
+      "Chiudi SL Live Stream su tutti i telefoni e tablet.",
+      "Accendi la console del tabellone e il computer, poi apri Hallstream. Apri DroidCam sul tablet, se è la tua videocamera.",
+      "In <b>Schermate</b> aspetta <b>Box Collegato</b> e <b>OBS Pronto</b>, entrambi in verde. Se compare <b>Ripara</b>, premilo.",
+      "In <b>Partita</b> scegli la partita di oggi.",
+      "Di nuovo in <b>Schermate</b>, quando dice <b>Pronto per la diretta</b>, premi <b>Avvia la diretta</b>. Se manca qualcosa, l’elenco qui sotto dice cosa.",
+      "Controlla che il punteggio sullo schermo sia uguale a quello della console.",
+      "A fine partita premi <b>Termina la diretta</b> in <b>Schermate</b> e conferma."
+    ],
+    "obsH2": "Cosa compare in OBS",
+    "obs": "Il pulsante <b>Configura OBS</b> aggiunge una sorgente browser sopra ogni videocamera. Non serve crearla a mano. Se la porta 8765 è occupata, Hallstream ne usa un’altra. Premi <b>Ripara</b> per aggiornare OBS.",
+    "obsRows": ["Sorgente", "Indirizzo", "Dimensioni"],
+    "troubleH2": "Se il punteggio non compare",
+    "trouble": [
+      { "h": "Il box non si collega", "p": ["Il box accetta una sola connessione. Chiudi SL Live Stream ovunque, poi premi di nuovo <b>Prova</b> in <b>Punteggio</b>.", "Se nessun dispositivo è segnato come <b>Probabile</b>, avvicina il computer al box e prova quelli con il segnale più forte.", "Se il box non si collega mai, allega <code>dados/bluetooth.log</code> alla segnalazione. Elenca quello che il computer ha sentito."] },
+      { "h": "Punteggio dice «Bluetooth spento»", "p": ["Premi <b>Apri le impostazioni Bluetooth</b> e accendi il Bluetooth. Su Linux, accendilo dalle impostazioni di sistema."] },
+      { "h": "Il punteggio non si muove mai", "p": ["Controlla che in <b>Punteggio</b> sia scelto <b>La console, tramite lo Stream Box</b> e non un telefono, e che <b>Modalità demo</b> sia disattivata in <b>Impostazioni</b>.", "Poi attiva <b>Registra la console</b> in <b>Punteggio</b> e allega il file alla segnalazione."] },
+      { "h": "La grafica non si vede in OBS", "p": ["Premi <b>Ripara</b>, in cima a Schermate, oppure <b>Configura OBS</b>, in Impostazioni. Corregge l’indirizzo e la porta della sorgente, e la mette sopra la telecamera."] },
+      { "h": "Ancora niente punteggio? Usa un telefono", "p": ["Per tenere il punteggio su un telefono, prima attiva l’accesso dal telefono in Impostazioni > Telefono e riavvia il programma.", "Poi, in <b>Punteggio</b>, scegli <b>Un telefono, a mano</b> e inquadra il codice QR con il telefono."] }
+    ],
+    "report": "Segnala un problema su GitHub",
+    "otherH2": "Altri modi di usarlo",
+    "textFiles": "Hallstream scrive i valori anche in file di testo nella cartella dados/score (su Mac, ~/Library/Application Support/Hallstream/dados/score), da usare nelle sorgenti di testo di OBS:",
+    "otherSports": "Calcio a 5, pallamano, pallavolo e calcio sulla console non sono testati. Se giochi a uno di questi sport, registra una partita.",
+    "noBox": "Non hai la Stream Box? Tieni il punteggio su un telefono al tavolo degli ufficiali di campo.",
+    "noBoxLink": "Da dove arriva il punteggio"
   },
   "privacy": {
     "title": "Privacy",
