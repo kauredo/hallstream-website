@@ -57,6 +57,7 @@
       "vsSl": "Hallstream frente a SL Live Stream",
       "cameras": "Retransmitir con dos o tres cámaras",
       "stramatel": "Marcador Stramatel en OBS",
+      "youtube": "Marcador en un directo de YouTube",
       "language": "Idioma",
       "licence": "Hallstream es gratis y de código abierto, con licencia AGPL-3.0."
     }
@@ -229,7 +230,7 @@
       { "h": "Puntuación dice «Bluetooth apagado»", "p": ["Pulsa <b>Abrir ajustes de Bluetooth</b> y activa el Bluetooth. En Linux, actívalo en los ajustes del sistema."] },
       { "h": "El resultado no se mueve", "p": ["Comprueba que en <b>Puntuación</b> está elegido <b>La consola, a través de la Stream Box</b> y no un móvil, y que el <b>Modo demo</b> está desactivado en <b>Ajustes</b>.", "Después activa <b>Grabar la consola</b> en <b>Puntuación</b> y adjunta el archivo a tu aviso."] },
       { "h": "Los gráficos no aparecen en OBS", "p": ["Pulsa <b>Reparar</b>, arriba en Pantallas, o <b>Configurar OBS</b>, en Ajustes. Corrige la dirección y el puerto de la fuente, y la pone encima de la cámara."] },
-      { "h": "¿Sigue sin resultado? Usa un móvil", "p": ["Para llevar el marcador en un móvil, activa primero el acceso desde el móvil en Ajustes > Móvil y reinicia el programa.", "Después, en <b>Puntuación</b>, elige <b>Un móvil, a mano</b> y escanea el código QR con el móvil."] }
+      { "h": "¿Sigue sin resultado? Usa un móvil", "p": ["Para llevar el marcador en un móvil, abre primero <b>Ajustes</b>, ve a <b>Móvil</b>, activa <b>Permitir el móvil</b>, elige un PIN de 4 cifras, pulsa <b>Guardar ajustes</b> y reinicia el programa.", "Después, en <b>Puntuación</b>, elige <b>Un móvil, a mano</b>, escanea el código QR con el móvil y escribe el PIN."] }
     ],
     "report": "Informar de un problema en GitHub",
     "otherH2": "Otras formas de usarlo",
@@ -237,6 +238,47 @@
     "otherSports": "El fútbol sala, el balonmano, el voleibol y el fútbol con la consola están sin probar. Si juegas a uno de estos deportes, graba un partido.",
     "noBox": "¿No tienes la Stream Box? Lleva el resultado en un móvil en la mesa de anotadores.",
     "noBoxLink": "De dónde sale el resultado"
+  },
+  "youtube": {
+    "title": "Marcador en un directo de YouTube: cómo configurarlo",
+    "ogTitle": "Marcador en YouTube",
+    "h1": "Cómo mostrar el marcador en un directo de YouTube",
+    "description": "Pon el marcador en el directo de YouTube de tu club con Hallstream y OBS, ambos gratis. El resultado llega de un móvil en la mesa o de una consola compatible.",
+    "answer": "Hallstream es una aplicación gratuita y de código abierto que muestra el resultado en el directo de YouTube de tu club. Funciona en un ordenador en el pabellón, dibuja el marcador sobre la imagen de la cámara en OBS, que también es gratis, y crea la emisión de YouTube. El resultado llega de un móvil en la mesa de anotación, en baloncesto, fútbol sala, balonmano, voleibol y fútbol, o de una consola compatible. Con una consola real, solo se ha probado el baloncesto en una Stramatel. Hallstream en sí todavía no se ha usado en un partido real. La página para anotar en el móvil es nueva y aún no se ha usado en un partido.",
+    "checked": "Comprobado en la aplicación el 28 de diciembre de 2026.",
+    "needH2": "Qué necesitas y cuánto cuesta",
+    "need": [
+      "Un ordenador en el pabellón con Windows 10 o posterior, macOS 13 o posterior, o Linux de 64 bits.",
+      "OBS Studio 31 o posterior. Para grabar con DroidCam en Windows, instala OBS 32 o posterior, que es lo que pide el plugin actual de DroidCam.",
+      "Una cámara: un móvil o tableta con DroidCam, el navegador de un móvil con VDO.Ninja o, en Windows, una webcam o capturadora. VDO.Ninja necesita internet.",
+      "Para anotar a mano, un móvil en la misma wifi que el ordenador.",
+      "Un canal de YouTube que pueda emitir en directo. YouTube pide verificar el canal y no haber tenido restricciones de emisión en los últimos 90 días. La primera vez, activar los directos puede tardar hasta 24 horas.",
+      "Internet en el pabellón, para enviar la emisión.",
+      "Hallstream y OBS no cuestan nada, y Hallstream no pide crear cuenta. La versión gratuita de DroidCam se queda en 480p, y para HD hace falta DroidCam Pro, que es de pago."
+    ],
+    "language": "Hallstream se abre en portugués. Abre <b>Definições</b> y, en <b>Idioma</b>, elige <b>Español</b>.",
+    "phone": "Para anotar en un móvil, abre <b>Ajustes</b>, ve a <b>Móvil</b>, activa <b>Permitir el móvil</b>, elige un PIN de 4 cifras y pulsa <b>Guardar ajustes</b>.",
+    "restart": "Cierra Hallstream desde el menú de su icono (junto al reloj en Windows, en la barra de menús en un Mac) con <b>Salir</b> y vuelve a abrirlo. Cerrar la pestaña del navegador no basta.",
+    "wizard": "En <b>Ajustes</b>, en <b>Primera configuración</b>, pulsa <b>Empezar</b> y sigue los pasos.",
+    "squad": "En <b>Plantilla</b>, en <b>Categoría nueva</b>, escribe la categoría de tu equipo y pulsa <b>Crear</b>.",
+    "test": "Antes de un partido real, pulsa <b>Emisión de prueba</b> en <b>Pantallas</b>. Esa emisión solo la ve la cuenta del canal. Pulsa <b>Terminar prueba</b> para terminar.",
+    "computer": "Enciende el ordenador y abre Hallstream. En el móvil o la tableta que graba, abre DroidCam o el enlace de VDO.Ninja.",
+    "pick": "En <b>Partido</b>, elige la categoría, escribe el rival y pulsa <b>Guardar partido</b>.",
+    "qr": "En <b>Puntuación</b>, elige <b>Un móvil, a mano</b>. Escanea el código QR con el móvil de la mesa, escribe el PIN y pon el móvil en horizontal.",
+    "ready": "En <b>Pantallas</b>, espera a <b>OBS Listo</b> y <b>Marcador manual Conectado</b>.",
+    "go": "Cuando diga <b>Listo para emitir</b>, pulsa <b>Iniciar emisión</b>. Si falta algo, la lista de abajo dice qué.",
+    "unlisted": "Con YouTube conectado en Hallstream, el vídeo pasa después a oculto.",
+    "sportsH2": "Qué anota el móvil en cada deporte",
+    "sportsIntro": "En todos los deportes están el marcador de los dos equipos y el botón <b>Deshacer</b>. Lo demás cambia según el deporte.",
+    "sports": [
+      "Uno, dos o tres puntos cada vez, faltas de equipo, tiempos muertos (2 en la primera parte, 3 en la segunda y 1 en cada prórroga), cuartos, prórroga y un reloj en cuenta atrás. Desde la quinta falta de equipo en un cuarto, la emisión marca el bonus.",
+      "Goles, faltas de equipo en cada parte, un tiempo muerto por equipo en cada parte, prórroga y dos partes de 20 minutos en cuenta atrás. Desde la sexta falta, la emisión marca el doble penalti.",
+      "Goles, dos partes de 30 minutos con el reloj hacia delante, prórroga, tiempos muertos y exclusiones de dos minutos con el dorsal del jugador.",
+      "Puntos, sets, quién saca y tiempos muertos (dos por equipo en cada set). No hay reloj. Cuando un equipo gana el set, quien anota pulsa <b>Siguiente set</b>.",
+      "Goles, dos partes de 45 minutos con el reloj hacia delante, tiempo añadido, tarjetas amarillas y rojas con el dorsal, cambios y final del partido."
+    ],
+    "elseH2": "A qué otros sitios puede emitir",
+    "elsewhere": "Hallstream también puede enviar el partido a otro servidor RTMP, como el de Facebook o Twitch. El título y la miniatura se ponen en ese servicio."
   },
   "privacy": {
     "title": "Privacidad",

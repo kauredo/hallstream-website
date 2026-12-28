@@ -57,6 +57,7 @@
       "vsSl": "Hallstream vs SL Live Stream",
       "cameras": "Streaming with two or three cameras",
       "stramatel": "Stramatel scoreboard in OBS",
+      "youtube": "Score on a YouTube stream",
       "language": "Language",
       "licence": "Hallstream is free and open source, under AGPL-3.0."
     }
@@ -229,7 +230,7 @@
       { "h": "Scoring says “Bluetooth off”", "p": ["Press <b>Open Bluetooth settings</b> and turn Bluetooth on. On Linux, turn it on in the system settings."] },
       { "h": "The score never moves", "p": ["Check that <b>Scoring</b> is set to <b>The console, through the Stream Box</b> and not to a phone, and that <b>Demo mode</b> is off in <b>Settings</b>.", "Then turn on <b>Record the console</b> in <b>Scoring</b> and attach the file to your report."] },
       { "h": "The graphics don’t show in OBS", "p": ["Press <b>Repair</b>, at the top of Screens, or <b>Set up OBS</b>, in Settings. It fixes the source’s address and port, and puts it above the camera."] },
-      { "h": "Still no score? Use a phone", "p": ["To keep score on a phone, first turn on phone access in Settings > Phone and restart the program.", "Then, in <b>Scoring</b>, choose <b>One phone, by hand</b> and scan the QR code with the phone."] }
+      { "h": "Still no score? Use a phone", "p": ["To keep score on a phone, first open <b>Settings</b>, go to <b>Phone</b>, turn on <b>Allow phone</b>, choose a 4-digit PIN, press <b>Save settings</b> and restart the program.", "Then, in <b>Scoring</b>, choose <b>One phone, by hand</b>, scan the QR code with the phone and enter the PIN."] }
     ],
     "report": "Report a problem on GitHub",
     "otherH2": "Other ways to use it",
@@ -237,6 +238,47 @@
     "otherSports": "Futsal, handball, volleyball and soccer on the console are untested. If you play one of these, record a game.",
     "noBox": "No Stream Box? Keep the score on a phone at the scorer’s table instead.",
     "noBoxLink": "Where the score comes from"
+  },
+  "youtube": {
+    "title": "Scoreboard on a YouTube live stream: how to set it up",
+    "ogTitle": "Score on YouTube",
+    "h1": "How to show the score on a YouTube live stream",
+    "description": "Put a live scoreboard on your club’s YouTube stream with Hallstream and OBS, both free. The score comes from a phone at the table or a supported console.",
+    "answer": "Hallstream is a free, open-source app that puts the live score on your club’s YouTube stream. It runs on a computer in the hall, draws the score over the camera picture in OBS, which is free too, and creates the YouTube broadcast. The score comes from a phone at the scorer’s table, for basketball, futsal, handball, volleyball and soccer, or from a supported console. On a real console, only basketball on a Stramatel has been tested. Hallstream itself has not been used at a real game yet. The phone scoring page is new and has not been used at a game yet.",
+    "checked": "Checked against the app on 28 December 2026.",
+    "needH2": "What you need and what it costs",
+    "need": [
+      "A computer in the hall with Windows 10 or later, macOS 13 or later, or 64-bit Linux.",
+      "OBS Studio 31 or later. To film with DroidCam on Windows, install OBS 32 or later, which the current DroidCam plugin asks for.",
+      "A camera: a phone or tablet with DroidCam, a phone’s browser through VDO.Ninja or, on Windows, a webcam or capture card. VDO.Ninja needs the internet.",
+      "To score by hand, a phone on the same wifi as the computer.",
+      "A YouTube channel that can stream live. YouTube asks you to verify the channel and to have had no live streaming restrictions in the past 90 days. The first time, turning live streams on can take up to 24 hours.",
+      "Internet in the hall, to send the stream.",
+      "Hallstream and OBS cost nothing, and Hallstream has no account to make. DroidCam’s free version stops at 480p, and HD needs the paid DroidCam Pro."
+    ],
+    "language": "Hallstream opens in Portuguese. Open <b>Definições</b> and, under <b>Idioma</b>, choose <b>English</b>.",
+    "phone": "To score on a phone, open <b>Settings</b>, go to <b>Phone</b>, turn on <b>Allow phone</b>, choose a 4-digit PIN and press <b>Save settings</b>.",
+    "restart": "Close Hallstream from its icon’s menu (by the clock on Windows, in the menu bar on a Mac) with <b>Quit</b>, then open it again. Closing the browser tab is not enough.",
+    "wizard": "In <b>Settings</b>, under <b>First-time setup</b>, press <b>Start</b> and follow the steps.",
+    "squad": "In <b>Squad</b>, under <b>New age group</b>, type your team’s age group and press <b>Create</b>.",
+    "test": "Before a real game, press <b>Test stream</b> in <b>Screens</b>. Only the channel’s account can see that broadcast. Press <b>End test</b> to finish.",
+    "computer": "Turn on the computer and open Hallstream. On the phone or tablet that films, open DroidCam or the VDO.Ninja link.",
+    "pick": "In <b>Game</b>, choose the age group, enter the opponent and press <b>Save game</b>.",
+    "qr": "In <b>Scoring</b>, choose <b>One phone, by hand</b>. Scan the QR code with the scorer’s phone, enter the PIN and turn the phone sideways.",
+    "ready": "In <b>Screens</b>, wait for <b>OBS Ready</b> and <b>Manual scoring Connected</b>.",
+    "go": "When it says <b>Ready to stream</b>, press <b>Start stream</b>. If something is missing, the list below says what.",
+    "unlisted": "With YouTube connected in Hallstream, the video then becomes unlisted.",
+    "sportsH2": "What the phone records, sport by sport",
+    "sportsIntro": "Every sport has both teams’ scores and an <b>Undo</b> button. The rest changes with the sport.",
+    "sports": [
+      "One, two or three points at a time, team fouls, timeouts (2 in the first half, 3 in the second and 1 in each overtime), quarters, overtime and a game clock that counts down. From the fifth team foul in a quarter, the stream marks the bonus.",
+      "Goals, team fouls in each half, one timeout per team in each half, extra time and a clock that counts down two 20-minute halves. From the sixth foul, the stream marks the free kick.",
+      "Goals, two 30-minute halves on a clock that counts up, extra time, timeouts and two-minute suspensions with the player’s shirt number.",
+      "Points, sets, who is serving and timeouts (two per team in each set). There is no clock. When a team has won the set, the scorer presses <b>Next set</b>.",
+      "Goals, two 45-minute halves on a clock that counts up, added time, yellow and red cards by shirt number, substitutions and full time."
+    ],
+    "elseH2": "Where else it can stream",
+    "elsewhere": "Hallstream can also send the game to another RTMP server, such as Facebook or Twitch. You set the title and thumbnail on that service."
   },
   "privacy": {
     "title": "Privacy",

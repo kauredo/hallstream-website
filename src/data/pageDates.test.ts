@@ -57,12 +57,23 @@ const load = (lang: string) =>
   JSON.parse(readFileSync(new URL(`../i18n/${lang}.json`, import.meta.url), "utf8"));
 const keys = (o: any, prefix = ""): string[] =>
   Object.entries(o).flatMap(([k, v]) =>
-    v && typeof v === "object" && !Array.isArray(v) ? keys(v, `${prefix}${k}.`) : [`${prefix}${k}`],
+    v && typeof v === "object" ? keys(v, `${prefix}${k}.`) : [`${prefix}${k}`],
   );
 
 test("every language has a catalog with exactly en.json's keys", () => {
   const en = keys(load("en")).sort();
   for (const lang of langs) assert.deepEqual(keys(load(lang)).sort(), en, `${lang}.json`);
+});
+
+// ScoreOnYoutube.astro picks these steps of the Stramatel guide by position, and
+// StramatelObs.astro puts the language step after the unzip one.
+test("the Stramatel steps the two guides rely on are where they expect them", () => {
+  const { stramatel, youtube, consoles } = load("en");
+  assert.equal(stramatel.once.length, 9);
+  assert.equal(stramatel.once[3].length, 3);
+  assert.equal(stramatel.once[8].length, 2);
+  assert.equal(stramatel.game.length, 7);
+  assert.equal(youtube.sports.length, consoles.sportsRows.length);
 });
 
 test("each catalog names its own language, and no two share a name or label", () => {

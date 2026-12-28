@@ -12,6 +12,8 @@ const written: Record<string, { published: string; modified: string }> = {
   "/privacy/": { published: "2026-11-24", modified: "2026-12-11" },
   "/guides/stramatel-obs/": { published: "2026-12-28", modified: "2026-12-28" },
   "/pt/guides/stramatel-obs/": { published: "2026-12-28", modified: "2026-12-28" },
+  "/guides/scoreboard-on-youtube/": { published: "2026-12-28", modified: "2026-12-28" },
+  "/pt/guides/scoreboard-on-youtube/": { published: "2026-12-28", modified: "2026-12-28" },
   "/pt/privacy/": { published: "2026-11-24", modified: "2026-12-11" },
   "/terms/": { published: "2026-11-30", modified: "2026-11-30" },
   "/pt/terms/": { published: "2026-11-30", modified: "2026-11-30" },
@@ -27,6 +29,7 @@ const newerPages: Partial<Record<keyof typeof routes, { published: string; modif
   home: { published: "2026-12-04", modified: "2026-12-28" },
   consoles: { published: "2026-12-04", modified: "2026-12-28" },
   stramatelObs: { published: "2026-12-28", modified: "2026-12-28" },
+  scoreYoutube: { published: "2026-12-28", modified: "2026-12-28" },
 };
 
 const generated = Object.fromEntries(

@@ -15,6 +15,8 @@ interface Props {
 const { lang } = Astro.props;
 const s = t(lang).stramatel;
 const c = t(lang).consoles;
+// Shared with the YouTube guide. The app starts in Portuguese, so pt.json leaves it empty.
+const { language } = t(lang).youtube;
 const here = path("stramatelObs", lang);
 const dates = pageDates[here];
 const dl = await getDownload();
@@ -80,15 +82,23 @@ const schema = [
       <ol class="steps">
         {
           s.once.map((step, i) => (
-            <li>
-              {i === 2 ? (
-                <p>
-                  <Fragment set:html={step} /> <a href={home}>hallstream.com</a>
-                </p>
-              ) : (
-                [step].flat().map((line) => <p set:html={line} />)
+            <>
+              <li>
+                {i === 2 ? (
+                  <p>
+                    <Fragment set:html={step} /> <a href={home}>hallstream.com</a>
+                  </p>
+                ) : (
+                  [step].flat().map((line) => <p set:html={line} />)
+                )}
+              </li>
+              {/* right after the step that opens the app */}
+              {i === 3 && language && (
+                <li>
+                  <p set:html={language} />
+                </li>
               )}
-            </li>
+            </>
           ))
         }
       </ol>
@@ -163,6 +173,7 @@ const schema = [
       <RuleHead id="related">{c.relatedH2}</RuleHead>
       <ul class="lined">
         <li><a href={path("consoles", lang)}>{t(lang).common.footer.consoles}</a></li>
+        <li><a href={path("scoreYoutube", lang)}>{t(lang).common.footer.youtube}</a></li>
         <li><a href={path("vsSlLiveStream", lang)} hreflang="en">{t(lang).common.footer.vsSl}</a></li>
         <li><a href={camerasGuide(lang)}>{t(lang).common.footer.cameras}</a></li>
       </ul>

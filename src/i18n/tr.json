@@ -57,6 +57,7 @@
       "vsSl": "Hallstream ve SL Live Stream karşılaştırması",
       "cameras": "İki veya üç kamerayla yayın",
       "stramatel": "OBS’de Stramatel skor tabelası",
+      "youtube": "YouTube yayınında skor",
       "language": "Dil",
       "licence": "Hallstream, AGPL-3.0 lisansıyla ücretsiz ve açık kaynaktır."
     }
@@ -376,7 +377,7 @@
       { "h": "Skor kaynağı “Bluetooth kapalı” diyor", "p": ["<b>Bluetooth ayarlarını aç</b> düğmesine basıp Bluetooth’u açın. Linux’ta sistem ayarlarından açın."] },
       { "h": "Skor hiç değişmiyor", "p": ["<b>Skor kaynağı</b> bölümünde telefonun değil <b>Konsol, Stream Box üzerinden</b> seçeneğinin seçili olduğunu ve <b>Ayarlar</b> bölümünde <b>Demo modu</b>nun kapalı olduğunu kontrol edin.", "Sonra <b>Skor kaynağı</b> bölümünde <b>Konsolu kaydet</b> seçeneğini açın ve dosyayı bildiriminize ekleyin."] },
       { "h": "Grafikler OBS’de görünmüyor", "p": ["Ekranlar’ın üstündeki <b>Onar</b> düğmesine veya Ayarlar’daki <b>OBS’yi kur</b> düğmesine basın. Kaynağın adresini ve portunu düzeltir, kaynağı kameranın üstüne koyar."] },
-      { "h": "Skor hâlâ yok mu? Telefon kullanın", "p": ["Telefonda skor tutmak için önce Ayarlar > Telefon bölümünde telefon erişimini açın ve programı yeniden başlatın.", "Sonra <b>Skor kaynağı</b> bölümünde <b>Bir telefon, elle</b> seçeneğini seçip QR kodunu telefonla okutun."] }
+      { "h": "Skor hâlâ yok mu? Telefon kullanın", "p": ["Telefonda skor tutmak için önce <b>Ayarlar</b> bölümünü açın, <b>Telefon</b> kısmına gidin, <b>Telefona izin ver</b> seçeneğini açın, 4 haneli bir PIN seçin, <b>Ayarları kaydet</b> düğmesine basın ve programı yeniden başlatın.", "Sonra <b>Skor kaynağı</b> bölümünde <b>Bir telefon, elle</b> seçeneğini seçin, QR kodunu telefonla okutun ve PIN’i girin."] }
     ],
     "report": "Sorunu GitHub’da bildirin",
     "otherH2": "Başka kullanım yolları",
@@ -384,6 +385,47 @@
     "otherSports": "Futsal, hentbol, voleybol ve futbol konsolda test edilmedi. Bu sporlardan birini oynuyorsanız bir maç kaydedin.",
     "noBox": "Stream Box’ınız yok mu? Skoru yazı masasında bir telefonla tutun.",
     "noBoxLink": "Skor nereden gelir"
+  },
+  "youtube": {
+    "title": "YouTube canlı yayınında skor: nasıl kurulur",
+    "ogTitle": "YouTube’da skor",
+    "h1": "YouTube canlı yayınında skor nasıl gösterilir",
+    "description": "İkisi de ücretsiz olan Hallstream ve OBS ile kulübünüzün YouTube yayınına skor ekleyin. Skor masadaki telefondan ya da desteklenen bir konsoldan gelir.",
+    "answer": "Hallstream, kulübünüzün YouTube yayınında skoru gösteren ücretsiz ve açık kaynaklı bir uygulamadır. Salondaki bir bilgisayarda çalışır, yine ücretsiz olan OBS’de skoru kamera görüntüsünün üzerine çizer ve YouTube yayınını oluşturur. Skor, basketbol, futsal, hentbol, voleybol ve futbolda skor masasındaki bir telefondan ya da desteklenen bir konsoldan gelir. Gerçek bir konsolda yalnızca Stramatel ile basketbol test edildi. Hallstream’in kendisi henüz gerçek bir maçta kullanılmadı. Telefondan skor tutma sayfası yeni ve henüz bir maçta kullanılmadı.",
+    "checked": "28 Aralık 2026’da uygulamayla karşılaştırıldı.",
+    "needH2": "Neler gerekir ve ne kadar tutar",
+    "need": [
+      "Salonda Windows 10 veya sonrası, macOS 13 veya sonrası ya da 64 bit Linux yüklü bir bilgisayar.",
+      "OBS Studio 31 veya sonrası. Windows’ta DroidCam ile çekim için OBS 32 veya sonrasını kurun, güncel DroidCam eklentisi bunu ister.",
+      "Bir kamera: DroidCam kurulu telefon ya da tablet, VDO.Ninja üzerinden bir telefonun tarayıcısı veya Windows’ta web kamerası ya da yakalama kartı. VDO.Ninja internet ister.",
+      "Elle skor tutmak için bilgisayarla aynı wifi ağında bir telefon.",
+      "Canlı yayın yapabilen bir YouTube kanalı. YouTube kanalın doğrulanmasını ve son 90 günde canlı yayın kısıtlaması almamış olmasını ister. İlk seferde canlı yayınların açılması 24 saate kadar sürebilir.",
+      "Yayını göndermek için salonda internet.",
+      "Hallstream ve OBS için ücret yok, Hallstream hesap açmanızı da istemez. DroidCam’in ücretsiz sürümü 480p’de kalır, HD için ücretli DroidCam Pro gerekir."
+    ],
+    "language": "Hallstream Portekizce açılır. <b>Definições</b> bölümünü açın ve <b>Idioma</b> altında <b>Türkçe</b> seçin.",
+    "phone": "Telefondan skor tutmak için <b>Ayarlar</b> bölümünü açın, <b>Telefon</b> kısmına gidin, <b>Telefona izin ver</b> seçeneğini açın, 4 haneli bir PIN seçip <b>Ayarları kaydet</b> düğmesine basın.",
+    "restart": "Hallstream’i simgesinin menüsünden (Windows’ta saatin yanında, Mac’te menü çubuğunda) <b>Çık</b> ile kapatıp yeniden açın. Tarayıcı sekmesini kapatmak yetmez.",
+    "wizard": "<b>Ayarlar</b> bölümünde <b>İlk kurulum</b> altında <b>Başla</b> düğmesine basıp adımları izleyin.",
+    "squad": "<b>Kadro</b> bölümünde <b>Yeni yaş grubu</b> alanına takımınızın yaş grubunu yazıp <b>Oluştur</b> düğmesine basın.",
+    "test": "Gerçek bir maçtan önce <b>Ekranlar</b> bölümünde <b>Test yayını</b> düğmesine basın. O yayını yalnızca kanalın hesabı görür. Bitirmek için <b>Testi bitir</b> düğmesine basın.",
+    "computer": "Bilgisayarı açın ve Hallstream’i çalıştırın. Çekim yapan telefon ya da tablette DroidCam’i veya VDO.Ninja bağlantısını açın.",
+    "pick": "<b>Maç</b> bölümünde yaş grubunu seçin, rakibi yazın ve <b>Maçı kaydet</b> düğmesine basın.",
+    "qr": "<b>Skor kaynağı</b> bölümünde <b>Bir telefon, elle</b> seçeneğini seçin. Masadaki telefonla QR kodunu okutun, PIN’i girin ve telefonu yan çevirin.",
+    "ready": "<b>Ekranlar</b> bölümünde <b>OBS Hazır</b> ve <b>Elle skor Bağlı</b> yazılarını bekleyin.",
+    "go": "<b>Yayına hazır</b> yazınca <b>Yayını başlat</b> düğmesine basın. Bir şey eksikse aşağıdaki liste neyin eksik olduğunu söyler.",
+    "unlisted": "Hallstream’e YouTube bağlıysa video sonra liste dışı olur.",
+    "sportsH2": "Telefon her sporda neleri kaydeder",
+    "sportsIntro": "Her sporda iki takımın skoru ve <b>Geri al</b> düğmesi vardır. Gerisi spora göre değişir.",
+    "sports": [
+      "Tek seferde bir, iki ya da üç sayı, takım faulleri, molalar (ilk yarıda 2, ikinci yarıda 3, her uzatmada 1), periyotlar, uzatma ve geri sayan maç saati. Bir periyotta beşinci takım faulünden itibaren yayın bonusu gösterir.",
+      "Goller, her devredeki takım faulleri, takım başına devrede bir mola, uzatma ve geri sayan saatle 20 dakikalık iki devre. Altıncı faulden itibaren yayın serbest vuruşu gösterir.",
+      "Goller, ileri sayan saatle 30 dakikalık iki devre, uzatma, molalar ve forma numarasıyla iki dakikalık uzaklaştırmalar.",
+      "Sayılar, setler, servisi kimin kullandığı ve molalar (sette takım başına iki). Saat yoktur. Bir takım seti kazanınca skoru tutan kişi <b>Sonraki set</b> düğmesine basar.",
+      "Goller, ileri sayan saatle 45 dakikalık iki devre, uzatma dakikaları, forma numarasıyla sarı ve kırmızı kartlar, oyuncu değişiklikleri ve maç sonu."
+    ],
+    "elseH2": "Başka nereye yayın yapılabilir",
+    "elsewhere": "Hallstream maçı Facebook ya da Twitch gibi başka bir RTMP sunucusuna da gönderebilir. Başlığı ve küçük resmi o serviste ayarlarsınız."
   },
   "privacy": {
     "title": "Gizlilik",
