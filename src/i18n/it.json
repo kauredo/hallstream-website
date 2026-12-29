@@ -109,7 +109,7 @@
         ],
         [
           "OBS",
-          "OBS Studio, l’app di streaming gratuita, si occupa della codifica. Prima installa la versione 31 o successiva. Hallstream la configura tramite obs-websocket, con una scena per ogni telecamera e la grafica sopra."
+          "OBS Studio, l’app di streaming gratuita, si occupa della codifica. Prima installa la versione 31 o successiva. Hallstream la configura tramite obs-websocket, con una scena per ogni telecamera e la grafica sopra. Per riprendere con DroidCam su Windows, installa OBS 32 o successivo, richiesto dal plugin DroidCam attuale."
         ],
         [
           "Telecamere",
@@ -344,7 +344,6 @@
     "need": [
       "Una console Stramatel e la Stramatel Stream Box, che si compra da Stramatel.",
       "Un computer con Bluetooth. Su un PC, Hallstream richiede Windows 10 o successivo. Il box non è testato su macOS e Linux.",
-      "OBS Studio 31 o successivo.",
       "Una videocamera: un telefono o tablet con DroidCam, il browser di un telefono con VDO.Ninja o, su Windows, una webcam o una scheda di acquisizione."
     ],
     "onceH2": "Prima della prima partita",

@@ -327,6 +327,14 @@ test("guide: every setup list changes the app’s language right after opening i
   }
 });
 
+// The app runs on OBS 31, but DroidCam's Windows plugin asks for 32.
+test("every page that sets up a DroidCam camera names OBS 32 for Windows, in every language", opts, () => {
+  const missing = (["home", "stramatelObs", "scoreYoutube", "daktronicsObs"] as RouteId[]).flatMap((id) =>
+    langsOf(id).filter((lang) => !read(out.plain, fileOf(id, lang)).includes("OBS 32")).map((lang) => `${id} ${lang}`),
+  );
+  assert.deepEqual(missing, []);
+});
+
 test("seo: the language switch links every language, marks the current one, and lists all names in the footer", opts, () => {
   for (const id of ["home", "consoles", "stramatelObs", "scoreYoutube", "daktronicsObs", "vsSlLiveStream"] as RouteId[]) {
     for (const lang of langsOf(id)) {

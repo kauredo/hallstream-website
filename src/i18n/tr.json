@@ -109,7 +109,7 @@
         ],
         [
           "OBS",
-          "Kodlamayı ücretsiz yayın uygulaması OBS Studio yapar. Önce 31 veya daha yeni bir sürümünü kurun. Hallstream onu obs-websocket üzerinden kurar: her kamera için bir sahne, üstünde overlay."
+          "Kodlamayı ücretsiz yayın uygulaması OBS Studio yapar. Önce 31 veya daha yeni bir sürümünü kurun. Hallstream onu obs-websocket üzerinden kurar: her kamera için bir sahne, üstünde overlay. Windows’ta DroidCam ile çekim için OBS 32 veya sonrasını kurun, güncel DroidCam eklentisi bunu ister."
         ],
         [
           "Kameralar",
@@ -344,7 +344,6 @@
     "need": [
       "Bir Stramatel konsolu ve Stramatel’den satın alınan Stramatel Stream Box.",
       "Bluetooth’lu bir bilgisayar. PC’de Hallstream için Windows 10 veya sonrası gerekir. Kutu macOS ve Linux’ta test edilmedi.",
-      "OBS Studio 31 veya sonrası.",
       "Bir kamera: DroidCam kurulu telefon ya da tablet, VDO.Ninja üzerinden bir telefonun tarayıcısı veya Windows’ta web kamerası ya da yakalama kartı."
     ],
     "onceH2": "İlk maçtan önce",

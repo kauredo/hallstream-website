@@ -5,13 +5,13 @@ import { prefixed, routes, path, langsOf } from "../i18n/routes.ts";
 // read this, so bump `modified` when a page's content changes. English and
 // Portuguese share a page's dates.
 const written: Record<string, { published: string; modified: string }> = {
-  "/": { published: "2026-11-24", modified: "2026-12-28" },
-  "/pt/": { published: "2026-11-24", modified: "2026-12-28" },
+  "/": { published: "2026-11-24", modified: "2026-12-29" },
+  "/pt/": { published: "2026-11-24", modified: "2026-12-29" },
   "/guides/supported-consoles/": { published: "2026-11-24", modified: "2026-12-28" },
   "/pt/guides/supported-consoles/": { published: "2026-11-24", modified: "2026-12-28" },
   "/privacy/": { published: "2026-11-24", modified: "2026-12-11" },
-  "/guides/stramatel-obs/": { published: "2026-12-28", modified: "2026-12-28" },
-  "/pt/guides/stramatel-obs/": { published: "2026-12-28", modified: "2026-12-28" },
+  "/guides/stramatel-obs/": { published: "2026-12-28", modified: "2026-12-29" },
+  "/pt/guides/stramatel-obs/": { published: "2026-12-28", modified: "2026-12-29" },
   "/guides/scoreboard-on-youtube/": { published: "2026-12-28", modified: "2026-12-28" },
   "/pt/guides/scoreboard-on-youtube/": { published: "2026-12-28", modified: "2026-12-28" },
   "/guides/daktronics-all-sport-5000-obs/": { published: "2026-12-28", modified: "2026-12-28" },
@@ -28,9 +28,9 @@ const newer = { published: "2026-12-04", modified: "2026-12-04" };
 
 // Pages of the newer languages that have changed since, or came later.
 const newerPages: Partial<Record<keyof typeof routes, { published: string; modified: string }>> = {
-  home: { published: "2026-12-04", modified: "2026-12-28" },
+  home: { published: "2026-12-04", modified: "2026-12-29" },
   consoles: { published: "2026-12-04", modified: "2026-12-28" },
-  stramatelObs: { published: "2026-12-28", modified: "2026-12-28" },
+  stramatelObs: { published: "2026-12-28", modified: "2026-12-29" },
   scoreYoutube: { published: "2026-12-28", modified: "2026-12-28" },
   daktronicsObs: { published: "2026-12-28", modified: "2026-12-28" },
 };

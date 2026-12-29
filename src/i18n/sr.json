@@ -92,7 +92,7 @@
       ],
       "more": [
         ["Sportovi", "Košarka, futsal, rukomet, odbojka i fudbal, svaki sa svojim pravilima za periode, setove, faulove, isključenja i kartone. Vođenje rezultata na telefonu pokriva svih pet. Konzola je testirana samo na košarci."],
-        ["OBS", "OBS Studio, besplatna aplikacija za prenos, radi kodiranje. Prvo instalirajte verziju 31 ili noviju. Hallstream ga podešava preko obs-websocket, sa scenom za svaku kameru i grafikom preko nje."],
+        ["OBS", "OBS Studio, besplatna aplikacija za prenos, radi kodiranje. Prvo instalirajte verziju 31 ili noviju. Hallstream ga podešava preko obs-websocket, sa scenom za svaku kameru i grafikom preko nje. Za snimanje sa DroidCamom na Windowsu instalirajte OBS 32 ili noviji, koji traži aktuelni DroidCam dodatak."],
         ["Kamere", "Do četiri. Svaka može biti DroidCam, veb kamera ili uređaj za snimanje, izvor koji već postoji u OBS-u, ili pregledač na telefonu preko VDO.Ninja, otvoren sa QR koda u panelu, bez instaliranja aplikacije. VDO.Ninja traži internet. Panel menja kameru u etru i javlja kada slika nedostaje ili se zamrzla. Tokom tajm-auta, kamera kod klupe može da popuni prozor na ekranu tajm-auta."],
         ["Sastavi i raspored", "Upišite ih ručno ili uvezite CSV. Portugalski košarkaški klubovi mogu da preuzmu oboje od saveza. Sledeća utakmica popunjava ekran „sledeća utakmica“."],
         ["Bez interneta", "Posle prvog učitavanja, grafika, panel i stranica za vođenje rezultata rade i ako internet u dvorani nestane."],
@@ -197,7 +197,6 @@
     "need": [
       "Konzola Stramatel i Stramatel Stream Box, koji se kupuje od Stramatela.",
       "Računar sa Bluetoothom. Na PC računaru Hallstream traži Windows 10 ili noviji. Kutija nije testirana na macOS-u i Linuxu.",
-      "OBS Studio 31 ili noviji.",
       "Kamera: telefon ili tablet sa aplikacijom DroidCam, pregledač telefona preko VDO.Ninja ili, na Windowsu, veb kamera ili kartica za snimanje."
     ],
     "onceH2": "Pre prve utakmice",
