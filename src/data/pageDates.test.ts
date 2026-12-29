@@ -65,7 +65,7 @@ test("every language has a catalog with exactly en.json's keys", () => {
   for (const lang of langs) assert.deepEqual(keys(load(lang)).sort(), en, `${lang}.json`);
 });
 
-// ScoreOnYoutube.astro picks these steps of the Stramatel guide by position, and
+// ScoreOnYoutube.astro and DaktronicsObs.astro pick these by position, and
 // StramatelObs.astro puts the language step after the unzip one.
 test("the Stramatel steps the two guides rely on are where they expect them", () => {
   const { stramatel, youtube, consoles } = load("en");
@@ -73,7 +73,21 @@ test("the Stramatel steps the two guides rely on are where they expect them", ()
   assert.equal(stramatel.once[3].length, 3);
   assert.equal(stramatel.once[8].length, 2);
   assert.equal(stramatel.game.length, 7);
+  assert.equal(stramatel.need.length, 4);
+  assert.equal(stramatel.trouble.length, 5);
+  assert.equal(youtube.need.length, 7);
   assert.equal(youtube.sports.length, consoles.sportsRows.length);
+});
+
+// A wrong pin or port sends someone to buy the wrong cable.
+test("every language gives the Daktronics port, pins and speed as the app has them", () => {
+  for (const lang of langs) {
+    const need: string[] = load(lang).daktronics.need;
+    assert.match(need[0], /J6 .{1,2}MAIN PORT/, lang);
+    assert.match(need[0], /\b25\b/, lang);
+    assert.match(need[1], /9.+25/, lang);
+    assert.deepEqual(need[2].match(/\d+/g)?.filter((n) => n !== "232").map(Number), [3, 7, 22, 7, 19200], lang);
+  }
 });
 
 test("each catalog names its own language, and no two share a name or label", () => {

@@ -57,6 +57,7 @@
       "vsSl": "Hallstream ve SL Live Stream karşılaştırması",
       "cameras": "İki veya üç kamerayla yayın",
       "stramatel": "OBS’de Stramatel skor tabelası",
+      "daktronics": "OBS’de Daktronics All Sport 5000",
       "youtube": "YouTube yayınında skor",
       "language": "Dil",
       "licence": "Hallstream, AGPL-3.0 lisansıyla ücretsiz ve açık kaynaktır."
@@ -426,6 +427,35 @@
     ],
     "elseH2": "Başka nereye yayın yapılabilir",
     "elsewhere": "Hallstream maçı Facebook ya da Twitch gibi başka bir RTMP sunucusuna da gönderebilir. Başlığı ve küçük resmi o serviste ayarlarsınız."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000’den OBS’ye: kabloyla, denenmedi",
+    "ogTitle": "OBS’de Daktronics",
+    "description": "Hallstream ile Daktronics All Sport 5000’i seri kabloyla OBS’ye aktarın. Gerçek bir konsolda denenmedi. Yalnızca basketbol ve voleybol.",
+    "h1": "Daktronics All Sport 5000 skorunu OBS’de gösterme",
+    "answer": "All Sport 5000 skorunu OBS’ye almak için konsolu seri kabloyla bir bilgisayara bağlayın ve skoru kamera görüntüsünün üstüne çizen, ücretsiz ve açık kaynaklı Hallstream uygulamasını kullanın. Okuyucu Daktronics kılavuzlarından yazıldı, onunla henüz gerçek bir konsol okunmadı ve yalnızca basketbol ile voleybolu kapsıyor. Basketbolda skoru, saati, periyodu, takım faullerini ve şut saatini, voleybolda skoru, seti, alınan setleri ve servisi okuyacak şekilde yazıldı.",
+    "checked": "28 Aralık 2026’da uygulamayla karşılaştırıldı.",
+    "needH2": "Gerekenler",
+    "need": [
+      "Bir Daktronics All Sport 5000 konsolu. Kablo, arkadaki 25 pinli <b>J6 “MAIN PORT”</b> girişine takılır.",
+      "9 pinden 25 pine düz bir seri kablo ve bir USB-seri dönüştürücü.",
+      "Veri RS-232 olarak 3. pinden çıkar, toprak 7. pindedir. 22 ve 7. pinler aynı veriyi akım döngüsü olarak taşır, bunun için çevirici gerekir. Hızı, 19200 baud, Hallstream kendisi ayarlar.",
+      "Kabloyla okuma Windows, macOS veya Linux’ta gerçek bir konsolla denenmedi."
+    ],
+    "connectH2": "Konsolu bağlayın",
+    "connect": [
+      "Seri kabloyu <b>J6 “MAIN PORT”</b> girişine, dönüştürücüyle de bilgisayara takın.",
+      "Hallstream’de <b>Skor kaynağı</b> bölümünü açın ve <b>Konsol, kabloyla</b> seçeneğini seçin.",
+      "<b>Konsol</b> altında <b>Daktronics All Sport 5000</b> seçin, sonra <b>Port</b> seçin. Hangisi olduğunu bilmiyorsanız kabloyu çıkarın, <b>Yeniden ara</b> düğmesine basın ve hangisinin kaybolduğuna bakın. Kabloyu geri takıp o portu seçin.",
+      "Konsolda bir kez <b>STOP</b> tuşuna basın. Yalnızca değişenleri gönderir, STOP ise skorun tamamını göndertir.",
+      "<b>Konsol okunuyor</b> altındaki skoru salondaki tabelayla karşılaştırın."
+    ],
+    "liveH2": "OBS’yi kurup yayına geçin",
+    "live": "Yayın hedefi, maç ve <b>Yayını başlat</b> telefonla skor tutmadakiyle aynıdır. Adımlar burada:",
+    "wrongH2": "Skor yanlışsa veya görünmüyorsa",
+    "record": "Ekranda <b>Konsol okunuyor</b> yazarken <b>Skor kaynağı</b> bölümünde <b>Konsolu kaydet</b> seçeneğini açın, ardından dosyayı bir GitHub kaydına ekleyin. Kayıt herkese açıktır ve dosya, konsola yazılan takım adlarını, çoğu zaman kulübün adını, gözle okunamayan kodlar halinde içerebilir. Dosyayı yalnızca bu adlar herkese açık olabiliyorsa ekleyin.",
+    "send": "Bütün sayılar doğruysa da bir kayıt gönderin, böylece konsol denenmiş olarak işaretlenebilir.",
+    "trademarks": "Daktronics ve All Sport, Daktronics’in ticari markalarıdır. Hallstream’in Daktronics ile bir bağı yoktur."
   },
   "privacy": {
     "title": "Gizlilik",

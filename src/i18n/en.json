@@ -57,6 +57,7 @@
       "vsSl": "Hallstream vs SL Live Stream",
       "cameras": "Streaming with two or three cameras",
       "stramatel": "Stramatel scoreboard in OBS",
+      "daktronics": "Daktronics All Sport 5000 in OBS",
       "youtube": "Score on a YouTube stream",
       "language": "Language",
       "licence": "Hallstream is free and open source, under AGPL-3.0."
@@ -279,6 +280,35 @@
     ],
     "elseH2": "Where else it can stream",
     "elsewhere": "Hallstream can also send the game to another RTMP server, such as Facebook or Twitch. You set the title and thumbnail on that service."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000 to OBS: untested cable guide",
+    "ogTitle": "Daktronics in OBS",
+    "description": "Read a Daktronics All Sport 5000 into OBS over a serial cable with Hallstream. Untested on a real console. Basketball and volleyball only.",
+    "h1": "Daktronics All Sport 5000 scoreboard in OBS",
+    "answer": "To get an All Sport 5000 score into OBS, connect the console to a computer with a serial cable and run Hallstream, a free and open-source app that draws the score over the camera picture. The reader was built from Daktronics’ manuals, no real console has been read with it, and it covers basketball and volleyball only. In basketball it is written to read the score, clock, period, team fouls and shot clock, and in volleyball the score, the set, the sets won and who is serving.",
+    "checked": "Checked against the app on 28 December 2026.",
+    "needH2": "What you need",
+    "need": [
+      "A Daktronics All Sport 5000 console. The cable goes into <b>J6 “MAIN PORT”</b>, a 25-pin connector on the back.",
+      "A straight 9-to-25-pin serial cable and a USB-to-serial adapter.",
+      "The data comes out as RS-232 on pin 3, with ground on pin 7. Pins 22 and 7 carry the same data as a current loop, which needs a converter. Hallstream sets the speed itself, 19200 baud.",
+      "The cable reader has not been tried with a real console on Windows, macOS or Linux."
+    ],
+    "connectH2": "Connect the console",
+    "connect": [
+      "Plug the serial cable into <b>J6 “MAIN PORT”</b> and, through the adapter, into the computer.",
+      "In Hallstream, open <b>Scoring</b> and choose <b>The console, by cable</b>.",
+      "Under <b>Console</b>, choose <b>Daktronics All Sport 5000</b>, then choose the <b>Port</b>. If you don’t know which port it is, unplug the cable, press <b>Search again</b> and see which one disappears. Then plug it back in and choose it.",
+      "Press <b>STOP</b> on the console once. It only sends what changes, and STOP makes it send the whole score.",
+      "Under <b>Reading the console</b>, compare the score with the hall’s scoreboard."
+    ],
+    "liveH2": "Set up OBS and go live",
+    "live": "The destination, the game and <b>Start stream</b> are the same as with a phone scorer. Follow them here:",
+    "wrongH2": "If the score is wrong or missing",
+    "record": "With <b>Reading the console</b> on screen, turn on <b>Record the console</b> in <b>Scoring</b>, then attach the file to a GitHub issue. The issue is public, and the file can hold the team names typed into the console, often the club’s name, as codes you can’t read by eye. Attach it only if those names can be public.",
+    "send": "If every number is right, send a recording too, so the console can be marked as tested.",
+    "trademarks": "Daktronics and All Sport are trademarks of Daktronics. Hallstream is not affiliated with Daktronics."
   },
   "privacy": {
     "title": "Privacy",
