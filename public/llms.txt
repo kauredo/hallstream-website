@@ -31,6 +31,7 @@ Hallstream is early. It scores basketball, futsal, handball, volleyball and socc
 - [Supported consoles](https://hallstream.com/guides/supported-consoles/): which scoreboards Hallstream reads, console by console, with each one's status.
 - [Scoreboard on a YouTube live stream](https://hallstream.com/guides/scoreboard-on-youtube/): what you need, the steps and what the phone scorer records for each sport.
 - [Stramatel scoreboard in OBS](https://hallstream.com/guides/stramatel-obs/): the steps from a Stramatel console and Stream Box to the score in OBS.
+- [Daktronics All Sport 5000 in OBS](https://hallstream.com/guides/daktronics-all-sport-5000-obs/): the cable, the port and the steps, for basketball and volleyball. Untested: built from Daktronics' manuals, no real console has been read.
 - [Privacy](https://hallstream.com/privacy/): what the site and the app collect.
 - [Hallstream vs SL Live Stream](https://hallstream.com/vs/sl-live-stream/): Hallstream next to Stramatel's own Android streaming app, fact by fact, with sources.
 - The same pages, except the SL Live Stream comparison, under a language prefix: /pt/ (European Portuguese, for example https://hallstream.com/pt/ and https://hallstream.com/pt/guides/supported-consoles/), /es/, /fr/, /de/, /it/, /sl/, /sr/, /lt/, /tr/ and /el/.

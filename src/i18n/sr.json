@@ -57,6 +57,7 @@
       "vsSl": "Hallstream ili SL Live Stream",
       "cameras": "Prenos sa dve ili tri kamere",
       "stramatel": "Semafor Stramatel u OBS-u",
+      "daktronics": "Daktronics All Sport 5000 u OBS",
       "youtube": "Rezultat u prenosu na YouTubeu",
       "language": "Jezik",
       "licence": "Hallstream je besplatan i otvorenog koda, pod licencom AGPL-3.0."
@@ -279,6 +280,35 @@
     ],
     "elseH2": "Gde još možete da prenosite",
     "elsewhere": "Hallstream može da šalje utakmicu i na drugi RTMP server, na primer Facebook ili Twitch. Naslov i sličicu podešavate u tom servisu."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000 u OBS: vodič za kabl, netestirano",
+    "ogTitle": "Daktronics u OBS",
+    "description": "Daktronics All Sport 5000 u OBS preko serijskog kabla uz Hallstream. Netestirano na pravoj konzoli. Samo košarka i odbojka.",
+    "h1": "Semafor Daktronics All Sport 5000 u OBS",
+    "answer": "Da biste rezultat sa konzole All Sport 5000 dobili u OBS, povežite je serijskim kablom sa računarom i koristite Hallstream, besplatnu aplikaciju otvorenog koda koja crta rezultat preko slike kamere. Čitač je napravljen po Daktronics uputstvima, njime još nije pročitana nijedna prava konzola i pokriva samo košarku i odbojku. U košarci je napravljen da čita rezultat, sat, četvrtinu, ekipne faulove i sat za napad, a u odbojci rezultat, set, dobijene setove i servis.",
+    "checked": "Provereno u aplikaciji 28. decembra 2026.",
+    "needH2": "Šta vam treba",
+    "need": [
+      "Konzola Daktronics All Sport 5000. Kabl ide u <b>J6 “MAIN PORT”</b>, priključak sa 25 pinova na zadnjoj strani.",
+      "Ravan serijski kabl sa 9 na 25 pinova i adapter sa USB na serijski.",
+      "Podaci izlaze kao RS-232 na pinu 3, a masa je na pinu 7. Pinovi 22 i 7 nose iste podatke kao strujnu petlju, za koju treba konvertor. Brzinu, 19200 bauda, Hallstream podešava sam.",
+      "Čitanje preko kabla nije isprobano sa pravom konzolom ni na Windowsu, ni na macOS-u, ni na Linuxu."
+    ],
+    "connectH2": "Povežite konzolu",
+    "connect": [
+      "Uključite serijski kabl u <b>J6 “MAIN PORT”</b> i preko adaptera u računar.",
+      "U Hallstreamu otvorite <b>Rezultat</b> i izaberite <b>Konzola, preko kabla</b>.",
+      "Pod <b>Konzola</b> izaberite <b>Daktronics All Sport 5000</b>, pa <b>Port</b>. Ako ne znate koji je, izvucite kabl, pritisnite <b>Potraži ponovo</b> i pogledajte koji nestaje. Zatim ga vratite i izaberite.",
+      "Pritisnite jednom <b>STOP</b> na konzoli. Ona šalje samo ono što se menja, a na STOP šalje ceo rezultat.",
+      "Pod <b>Čitam konzolu</b> uporedite rezultat sa semaforom u hali."
+    ],
+    "liveH2": "Podesite OBS i krenite uživo",
+    "live": "Odredište, utakmica i <b>Počni prenos</b> isti su kao uz unos telefonom. Koraci su ovde:",
+    "wrongH2": "Ako je rezultat pogrešan ili ga nema",
+    "record": "Dok na ekranu piše <b>Čitam konzolu</b>, u <b>Rezultat</b> uključite <b>Snimaj konzolu</b> i priložite datoteku uz prijavu na GitHubu. Prijava je javna, a datoteka može da sadrži imena ekipa uneta u konzolu, često ime kluba, u kodovima koji se ne mogu pročitati okom. Priložite je samo ako ta imena smeju da budu javna.",
+    "send": "Ako su svi brojevi tačni, ipak pošaljite snimak, da bi konzola mogla da se vodi kao testirana.",
+    "trademarks": "Daktronics i All Sport su žigovi kompanije Daktronics. Hallstream nije povezan sa njom."
   },
   "privacy": {
     "title": "Privatnost",

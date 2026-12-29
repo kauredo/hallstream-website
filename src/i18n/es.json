@@ -57,6 +57,7 @@
       "vsSl": "Hallstream frente a SL Live Stream",
       "cameras": "Retransmitir con dos o tres cámaras",
       "stramatel": "Marcador Stramatel en OBS",
+      "daktronics": "Daktronics All Sport 5000 en OBS",
       "youtube": "Marcador en un directo de YouTube",
       "language": "Idioma",
       "licence": "Hallstream es gratis y de código abierto, con licencia AGPL-3.0."
@@ -279,6 +280,35 @@
     ],
     "elseH2": "A qué otros sitios puede emitir",
     "elsewhere": "Hallstream también puede enviar el partido a otro servidor RTMP, como el de Facebook o Twitch. El título y la miniatura se ponen en ese servicio."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000 en OBS: guía por cable, sin probar",
+    "ogTitle": "Daktronics en OBS",
+    "description": "Lleva una Daktronics All Sport 5000 a OBS por cable serie con Hallstream. Sin probar en una consola real. Solo baloncesto y voleibol.",
+    "h1": "Marcador Daktronics All Sport 5000 en OBS",
+    "answer": "Para llevar a OBS el marcador de una All Sport 5000, conecta la consola a un ordenador con un cable serie y usa Hallstream, una aplicación gratuita y de código abierto que dibuja el marcador sobre la imagen de la cámara. El lector se hizo a partir de los manuales de Daktronics, no se ha leído con él ninguna consola real y solo sirve para baloncesto y voleibol. En baloncesto está preparado para leer el marcador, el reloj, el periodo, las faltas de equipo y el reloj de posesión, y en voleibol el marcador, el set, los sets ganados y quién saca.",
+    "checked": "Comprobado con la aplicación el 28 de diciembre de 2026.",
+    "needH2": "Qué necesitas",
+    "need": [
+      "Una consola Daktronics All Sport 5000. El cable va en el <b>J6 “MAIN PORT”</b>, un conector de 25 pines en la parte trasera.",
+      "Un cable serie directo de 9 a 25 pines y un adaptador USB a serie.",
+      "Los datos salen en RS-232 por el pin 3, con la masa en el pin 7. Los pines 22 y 7 llevan los mismos datos como bucle de corriente, que necesita un conversor. Hallstream fija la velocidad, 19200 baudios.",
+      "La lectura por cable no se ha probado con una consola real en Windows, macOS ni Linux."
+    ],
+    "connectH2": "Conecta la consola",
+    "connect": [
+      "Conecta el cable serie al <b>J6 “MAIN PORT”</b> y, con el adaptador, al ordenador.",
+      "En Hallstream, abre <b>Puntuación</b> y elige <b>La consola, por cable</b>.",
+      "En <b>Consola</b>, elige <b>Daktronics All Sport 5000</b> y luego el <b>Puerto</b>. Si no sabes cuál es, desenchufa el cable, pulsa <b>Buscar de nuevo</b> y mira cuál desaparece. Vuelve a enchufarlo y elígelo.",
+      "Pulsa <b>STOP</b> una vez en la consola. Solo envía lo que cambia, y con STOP envía el marcador entero.",
+      "En <b>Leyendo la consola</b>, compara el resultado con el del marcador del pabellón."
+    ],
+    "liveH2": "Configura OBS y emite",
+    "live": "El destino, el partido y <b>Iniciar emisión</b> son iguales que con el móvil. Síguelos aquí:",
+    "wrongH2": "Si el marcador sale mal o no sale",
+    "record": "Con <b>Leyendo la consola</b> en pantalla, activa <b>Grabar la consola</b> en <b>Puntuación</b> y adjunta el archivo a una incidencia en GitHub. La incidencia es pública y el archivo puede contener los nombres de los equipos escritos en la consola, a menudo el nombre del club, en códigos que no se leen a simple vista. Adjúntalo solo si esos nombres pueden ser públicos.",
+    "send": "Si todos los números son correctos, envía también una grabación, para que la consola pueda constar como probada.",
+    "trademarks": "Daktronics y All Sport son marcas de Daktronics. Hallstream no está afiliado a Daktronics."
   },
   "privacy": {
     "title": "Privacidad",

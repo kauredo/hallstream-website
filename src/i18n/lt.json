@@ -57,6 +57,7 @@
       "vsSl": "Hallstream ir SL Live Stream",
       "cameras": "Transliacija su dviem ar trimis kameromis",
       "stramatel": "Stramatel švieslentė OBS programoje",
+      "daktronics": "Daktronics All Sport 5000 ir OBS",
       "youtube": "Rezultatas „YouTube“ transliacijoje",
       "language": "Kalba",
       "licence": "Hallstream yra nemokama atvirojo kodo programa, licencijuota AGPL-3.0."
@@ -426,6 +427,35 @@
     ],
     "elseH2": "Kur dar galima transliuoti",
     "elsewhere": "Hallstream gali siųsti rungtynes ir į kitą RTMP serverį, pavyzdžiui, Facebook ar Twitch. Pavadinimą ir miniatiūrą nustatote toje paslaugoje."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000 ir OBS: kabeliu, neišbandyta",
+    "ogTitle": "Daktronics ir OBS",
+    "description": "Daktronics All Sport 5000 rezultatas OBS programoje nuosekliuoju kabeliu su Hallstream. Su tikru pultu neišbandyta. Tik krepšinis ir tinklinis.",
+    "h1": "Daktronics All Sport 5000 rezultatas OBS programoje",
+    "answer": "Kad All Sport 5000 rezultatas matytųsi OBS, prijunkite pultą prie kompiuterio nuosekliuoju kabeliu ir naudokite Hallstream, nemokamą atvirojo kodo programą, kuri rezultatą nupiešia ant kameros vaizdo. Skaitymas parašytas pagal Daktronics vadovus, juo dar neperskaitytas nė vienas tikras pultas ir jis tinka tik krepšiniui bei tinkliniui. Krepšinyje jis skirtas skaityti rezultatą, laikrodį, kėlinį, komandos pražangas ir atakos laikrodį, tinklinyje rezultatą, setą, laimėtus setus ir padavimą.",
+    "checked": "Patikrinta programoje 2026 m. gruodžio 28 d.",
+    "needH2": "Ko reikia",
+    "need": [
+      "Daktronics All Sport 5000 pulto. Kabelis jungiamas į <b>J6 „MAIN PORT“</b>, 25 kontaktų jungtį pulto gale.",
+      "Tiesaus 9 į 25 kontaktų nuosekliojo kabelio ir USB į nuoseklųjį prievadą adapterio.",
+      "Duomenys išeina kaip RS-232 per 3 kontaktą, įžeminimas yra 7 kontakte. 22 ir 7 kontaktais tie patys duomenys eina srovės kilpa, kuriai reikia keitiklio. Greitį, 19200 bodų, Hallstream nustato pats.",
+      "Skaitymas kabeliu su tikru pultu neišbandytas nei Windows, nei macOS, nei Linux sistemoje."
+    ],
+    "connectH2": "Prijunkite pultą",
+    "connect": [
+      "Įjunkite nuoseklųjį kabelį į <b>J6 „MAIN PORT“</b> ir per adapterį į kompiuterį.",
+      "Programoje Hallstream atverkite <b>Rezultatas</b> ir pasirinkite <b>Pultas, kabeliu</b>.",
+      "Lauke <b>Pultas</b> pasirinkite <b>Daktronics All Sport 5000</b>, tada <b>Prievadas</b>. Jei nežinote, kuris jis, ištraukite kabelį, paspauskite <b>Ieškoti dar kartą</b> ir žiūrėkite, kuris dingsta. Vėl įjunkite kabelį ir pasirinkite tą prievadą.",
+      "Pulte vieną kartą paspauskite <b>STOP</b>. Jis siunčia tik tai, kas keičiasi, o paspaudus STOP atsiunčia visą rezultatą.",
+      "Skiltyje <b>Skaitomas pultas</b> palyginkite rezultatą su salės švieslente."
+    ],
+    "liveH2": "Paruoškite OBS ir pradėkite transliaciją",
+    "live": "Paskirtis, rungtynės ir <b>Pradėti transliaciją</b> tokie pat kaip skaičiuojant telefonu. Žingsniai yra čia:",
+    "wrongH2": "Jei rezultatas neteisingas arba jo nėra",
+    "record": "Kai ekrane rodoma <b>Skaitomas pultas</b>, skiltyje <b>Rezultatas</b> įjunkite <b>Įrašyti pultą</b> ir prisekite failą prie pranešimo GitHub’e. Pranešimas viešas, o faile gali būti pulte įvesti komandų pavadinimai, dažnai klubo pavadinimas, kodais, kurių akimis neperskaitysite. Prisekite failą tik jei šie pavadinimai gali būti vieši.",
+    "send": "Jei visi skaičiai teisingi, vis tiek atsiųskite įrašą, kad pultą būtų galima pažymėti kaip išbandytą.",
+    "trademarks": "Daktronics ir All Sport yra Daktronics prekių ženklai. Hallstream su šia bendrove nesusijusi."
   },
   "privacy": {
     "title": "Privatumas",

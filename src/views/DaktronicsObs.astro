@@ -1,0 +1,131 @@
+---
+// The Daktronics cable guide. The cable and pin facts are the app's READ-ME and
+// decoder; steps shared with the other guides read their strings.
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import RuleHead from "@/components/RuleHead.astro";
+import { t } from "@/i18n";
+import { path, htmlLang, type Lang } from "@/i18n/routes";
+import { pageDates } from "@/data/pageDates";
+import { camerasGuide, product } from "@/data/links";
+import { getDownload, operatingSystem } from "@/utils/release";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t(lang).daktronics;
+const st = t(lang).stramatel;
+const yt = t(lang).youtube;
+const c = t(lang).consoles;
+const f = t(lang).common.footer;
+const here = path("daktronicsObs", lang);
+const dates = pageDates[here];
+const dl = await getDownload();
+const home = path("home", lang);
+
+const [liveStreams, install, download, unzip, , , , setUpObs] = st.once;
+const [, , , camera] = st.need;
+const [computer, obs] = yt.need;
+const phone = st.trouble[4].p;
+
+const schema = [
+  {
+    "@type": "TechArticle",
+    headline: s.h1,
+    description: s.description,
+    inLanguage: htmlLang[lang],
+    url: new URL(here, Astro.site).href,
+    datePublished: dates.published,
+    dateModified: dates.modified,
+    author: { "@type": "Person", name: "kauredo", url: "https://github.com/kauredo" },
+    about: { "@type": "SoftwareApplication", name: "Hallstream", operatingSystem: operatingSystem(dl) },
+  },
+  {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: c.crumbHome, item: new URL(home, Astro.site).href },
+      { "@type": "ListItem", position: 2, name: s.h1, item: new URL(here, Astro.site).href },
+    ],
+  },
+];
+---
+
+<BaseLayout lang={lang} route="daktronicsObs" title={s.title} description={s.description} og="daktronics" type="article" schema={schema}>
+  <article class="guide">
+    <section class="dk page-top">
+      <div class="wrap">
+        <nav aria-label={c.crumbLabel}>
+          <p class="crumbs"><a href={home}>{c.crumbHome}</a> <span aria-hidden="true">/</span> {c.crumbGuides}</p>
+        </nav>
+        <div class="tt"></div>
+        <h1 class="display page-h1">{s.h1}</h1>
+        <p class="answer">{s.answer}</p>
+        <p class="checked">{s.checked}</p>
+      </div>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="need">
+      <RuleHead id="need">{s.needH2}</RuleHead>
+      <ul class="lined">
+        {s.need.slice(0, 3).map((item) => <li set:html={item} />)}
+        {[computer, obs, camera, s.need[3]].map((item) => <li>{item}</li>)}
+      </ul>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="first">
+      <RuleHead id="first">{st.onceH2}</RuleHead>
+      <ol class="steps">
+        <li><p set:html={liveStreams} /></li>
+        <li><p set:html={install} /></li>
+        <li>
+          <p>
+            <Fragment set:html={download} /> <a href={home}>hallstream.com</a>
+          </p>
+        </li>
+        <li>{[unzip].flat().map((line) => <p set:html={line} />)}</li>
+        {/* the app starts in Portuguese, so pt.json leaves this one empty */}
+        {yt.language && <li><p set:html={yt.language} /></li>}
+      </ol>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="connect">
+      <RuleHead id="connect">{s.connectH2}</RuleHead>
+      <ol class="steps">
+        {s.connect.map((step) => <li><p set:html={step} /></li>)}
+      </ol>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="live">
+      <RuleHead id="live">{s.liveH2}</RuleHead>
+      <ol class="steps">
+        <li><p set:html={yt.wizard} /></li>
+        <li><p set:html={setUpObs} /></li>
+        <li>
+          <p>
+            <Fragment set:html={s.live} /> <a href={path("scoreYoutube", lang)}>{f.youtube}</a>
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="wrong">
+      <RuleHead id="wrong">{s.wrongH2}</RuleHead>
+      {/* first: the app records the cable only while it is the input */}
+      <p class="prose" set:html={s.record} />
+      <p class="prose"><a href={product.issues}>{st.report}</a></p>
+      {phone.map((line) => <p class="prose" set:html={line} />)}
+      <p class="prose">{s.send}</p>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="related">
+      <RuleHead id="related">{c.relatedH2}</RuleHead>
+      <ul class="lined">
+        <li><a href={path("consoles", lang)}>{f.consoles}</a></li>
+        <li><a href={path("scoreYoutube", lang)}>{f.youtube}</a></li>
+        <li><a href={path("stramatelObs", lang)}>{c.relatedStramatel}</a></li>
+        <li><a href={camerasGuide(lang)}>{f.cameras}</a></li>
+      </ul>
+      <p class="checked">{s.trademarks}</p>
+    </section>
+  </article>
+</BaseLayout>

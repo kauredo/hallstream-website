@@ -57,6 +57,7 @@
       "vsSl": "Hallstream e SL Live Stream a confronto",
       "cameras": "Diretta con due o tre telecamere",
       "stramatel": "Tabellone Stramatel in OBS",
+      "daktronics": "Daktronics All Sport 5000 in OBS",
       "youtube": "Punteggio in una diretta YouTube",
       "language": "Lingua",
       "licence": "Hallstream è gratuito e open source, con licenza AGPL-3.0."
@@ -426,6 +427,35 @@
     ],
     "elseH2": "Dove altro si può trasmettere",
     "elsewhere": "Hallstream può anche inviare la partita a un altro server RTMP, per esempio Facebook o Twitch. Titolo e miniatura si impostano su quel servizio."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000 in OBS: guida al cavo, non provata",
+    "ogTitle": "Daktronics in OBS",
+    "description": "Porta una Daktronics All Sport 5000 in OBS con un cavo seriale e Hallstream. Non provato su una console vera. Solo basket e pallavolo.",
+    "h1": "Tabellone Daktronics All Sport 5000 in OBS",
+    "answer": "Per avere in OBS il punteggio di una All Sport 5000, collega la console a un computer con un cavo seriale e usa Hallstream, un’app gratuita e open source che disegna il punteggio sopra l’immagine della telecamera. Il lettore è stato scritto dai manuali Daktronics, nessuna console vera è stata letta con esso e vale solo per basket e pallavolo. Nel basket è fatto per leggere punteggio, cronometro, periodo, falli di squadra e cronometro di tiro, nella pallavolo punteggio, set, set vinti e chi è al servizio.",
+    "checked": "Controllato sull’app il 28 dicembre 2026.",
+    "needH2": "Che cosa serve",
+    "need": [
+      "Una console Daktronics All Sport 5000. Il cavo va nel <b>J6 “MAIN PORT”</b>, un connettore a 25 pin sul retro.",
+      "Un cavo seriale diritto da 9 a 25 pin e un adattatore USB-seriale.",
+      "I dati escono in RS-232 sul pin 3, con la massa sul pin 7. I pin 22 e 7 portano gli stessi dati come anello di corrente, che richiede un convertitore. La velocità, 19200 baud, la imposta Hallstream.",
+      "La lettura via cavo non è stata provata con una console vera né su Windows, né su macOS, né su Linux."
+    ],
+    "connectH2": "Collega la console",
+    "connect": [
+      "Inserisci il cavo seriale nel <b>J6 “MAIN PORT”</b> e, con l’adattatore, nel computer.",
+      "In Hallstream apri <b>Punteggio</b> e scegli <b>La console, via cavo</b>.",
+      "In <b>Console</b> scegli <b>Daktronics All Sport 5000</b>, poi la <b>Porta</b>. Se non sai quale sia, scollega il cavo, premi <b>Cerca di nuovo</b> e guarda quale sparisce. Ricollegalo e sceglila.",
+      "Premi una volta <b>STOP</b> sulla console. Invia solo ciò che cambia, e con STOP invia tutto il punteggio.",
+      "Sotto <b>Lettura della console</b>, confronta il punteggio con il tabellone del palazzetto."
+    ],
+    "liveH2": "Configura OBS e vai in diretta",
+    "live": "La destinazione, la partita e <b>Avvia la diretta</b> sono come con il telefono. Segui i passi qui:",
+    "wrongH2": "Se il punteggio è sbagliato o manca",
+    "record": "Con <b>Lettura della console</b> sullo schermo, attiva <b>Registra la console</b> in <b>Punteggio</b> e allega il file a una segnalazione su GitHub. La segnalazione è pubblica e il file può contenere i nomi delle squadre scritti sulla console, spesso il nome della società, in codici che non si leggono a occhio. Allegalo solo se quei nomi possono essere pubblici.",
+    "send": "Se tutti i numeri sono giusti, manda comunque una registrazione, così la console potrà risultare provata.",
+    "trademarks": "Daktronics e All Sport sono marchi di Daktronics. Hallstream non è affiliato a Daktronics."
   },
   "privacy": {
     "title": "Privacy",

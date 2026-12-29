@@ -57,6 +57,7 @@
       "vsSl": "Hallstream vs. SL Live Stream",
       "cameras": "Streamen mit zwei oder drei Kameras",
       "stramatel": "Stramatel-Anzeigetafel in OBS",
+      "daktronics": "Daktronics All Sport 5000 in OBS",
       "youtube": "Spielstand im YouTube-Livestream",
       "language": "Sprache",
       "licence": "Hallstream ist kostenlos und Open Source, unter AGPL-3.0."
@@ -279,6 +280,35 @@
     ],
     "elseH2": "Wohin Sie sonst streamen können",
     "elsewhere": "Hallstream kann das Spiel auch an einen anderen RTMP-Server senden, etwa Facebook oder Twitch. Titel und Vorschaubild legen Sie bei diesem Dienst fest."
+  },
+  "daktronics": {
+    "title": "Daktronics All Sport 5000 in OBS: per Kabel, ungetestet",
+    "ogTitle": "Daktronics in OBS",
+    "description": "Daktronics All Sport 5000 per seriellem Kabel mit Hallstream in OBS. An keinem echten Bedienpult getestet. Nur Basketball und Volleyball.",
+    "h1": "Daktronics All Sport 5000 in OBS anzeigen",
+    "answer": "Um den Spielstand einer All Sport 5000 in OBS zu bekommen, verbinden Sie das Bedienpult per seriellem Kabel mit einem Computer und nutzen Hallstream, eine kostenlose Open-Source-App, die den Spielstand über das Kamerabild legt. Die Leseroutine entstand aus den Handbüchern von Daktronics, mit ihr wurde noch kein echtes Bedienpult gelesen, und sie deckt nur Basketball und Volleyball ab. Beim Basketball soll sie Spielstand, Uhr, Viertel, Teamfouls und Wurfuhr lesen, beim Volleyball Spielstand, Satz, gewonnene Sätze und Aufschlag.",
+    "checked": "Mit der App abgeglichen am 28. Dezember 2026.",
+    "needH2": "Was Sie brauchen",
+    "need": [
+      "Ein Bedienpult Daktronics All Sport 5000. Das Kabel kommt an <b>J6 „MAIN PORT“</b>, eine 25-polige Buchse auf der Rückseite.",
+      "Ein gerade durchverbundenes serielles Kabel von 9 auf 25 Pole und einen USB-Seriell-Adapter.",
+      "Die Daten kommen als RS-232 auf Pin 3, Masse liegt auf Pin 7. Pin 22 und 7 führen dieselben Daten als Stromschleife, dafür braucht es einen Wandler. Die Geschwindigkeit, 19200 Baud, stellt Hallstream selbst ein.",
+      "Das Lesen per Kabel wurde weder unter Windows noch unter macOS oder Linux mit einem echten Bedienpult ausprobiert."
+    ],
+    "connectH2": "Bedienpult anschließen",
+    "connect": [
+      "Stecken Sie das serielle Kabel an <b>J6 „MAIN PORT“</b> und über den Adapter an den Computer.",
+      "Öffnen Sie in Hallstream <b>Zählung</b> und wählen Sie <b>Das Bedienpult, per Kabel</b>.",
+      "Wählen Sie unter <b>Bedienpult</b> <b>Daktronics All Sport 5000</b> und dann den <b>Port</b>. Wenn Sie ihn nicht kennen, ziehen Sie das Kabel ab, drücken Sie <b>Neu suchen</b> und sehen Sie, welcher verschwindet. Stecken Sie es wieder ein und wählen Sie ihn.",
+      "Drücken Sie am Bedienpult einmal <b>STOP</b>. Es sendet nur Änderungen, und mit STOP sendet es den ganzen Spielstand.",
+      "Vergleichen Sie den Stand unter <b>Bedienpult wird gelesen</b> mit der Anzeigetafel in der Halle."
+    ],
+    "liveH2": "OBS einrichten und live gehen",
+    "live": "Ziel, Spiel und <b>Stream starten</b> gehen wie beim Zählen per Handy. Hier stehen die Schritte:",
+    "wrongH2": "Wenn der Stand falsch ist oder fehlt",
+    "record": "Wenn <b>Bedienpult wird gelesen</b> angezeigt wird, schalten Sie in <b>Zählung</b> <b>Bedienpult aufnehmen</b> ein und hängen Sie die Datei an ein GitHub-Issue. Das Issue ist öffentlich, und die Datei kann die am Bedienpult eingegebenen Teamnamen enthalten, oft den Vereinsnamen, als Codes, die man nicht mit bloßem Auge lesen kann. Hängen Sie sie nur an, wenn diese Namen öffentlich sein dürfen.",
+    "send": "Auch wenn alle Zahlen stimmen, schicken Sie bitte eine Aufnahme, damit das Bedienpult als getestet gelten kann.",
+    "trademarks": "Daktronics und All Sport sind Marken von Daktronics. Hallstream steht in keiner Verbindung zu Daktronics."
   },
   "privacy": {
     "title": "Datenschutz",

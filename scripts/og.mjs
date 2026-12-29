@@ -69,6 +69,7 @@ const images = codes.flatMap((code) => {
     [`consoles-${code}.png`, guide({ kicker, title: s.consoles.ogTitle })],
     [`stramatel-${code}.png`, guide({ kicker, title: s.stramatel.ogTitle })],
     [`youtube-${code}.png`, guide({ kicker, title: s.youtube.ogTitle })],
+    [`daktronics-${code}.png`, guide({ kicker, title: s.daktronics.ogTitle })],
     // The vs page is in English only.
     ...(code === "en" ? [["vs-sl-live-stream-en.png", guide({ kicker, title: "Hallstream vs SL Live Stream" })]] : []),
   ];
