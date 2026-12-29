@@ -92,7 +92,7 @@
       ],
       "more": [
         ["Sports", "Basket, futsal, handball, volley et football, chacun avec ses propres règles de périodes, de sets, de fautes, d’exclusions et de cartons. La marque sur téléphone couvre les cinq. La console n’est testée qu’en basket."],
-        ["OBS", "OBS Studio, le logiciel de diffusion gratuit, fait l’encodage. Installez d’abord la version 31 ou plus récente. Hallstream le configure via obs-websocket, avec une scène par caméra et l’habillage par-dessus."],
+        ["OBS", "OBS Studio, le logiciel de diffusion gratuit, fait l’encodage. Installez d’abord la version 31 ou plus récente. Hallstream le configure via obs-websocket, avec une scène par caméra et l’habillage par-dessus. Pour filmer avec DroidCam sous Windows, installez OBS 32 ou plus récent, demandé par le plugin DroidCam actuel."],
         ["Caméras", "Jusqu’à quatre. Chacune peut être DroidCam, une webcam ou une carte d’acquisition, une source déjà présente dans OBS, ou le navigateur d’un téléphone via VDO.Ninja, ouvert depuis un QR code du panneau, sans application à installer. VDO.Ninja a besoin d’Internet. Le panneau change la caméra à l’antenne et vous prévient quand une image manque ou se fige. Pendant un temps mort, une caméra sur le banc peut remplir la fenêtre de l’écran de temps mort."],
         ["Effectifs et calendrier", "Saisissez-les ou importez un CSV. Les clubs de basket portugais peuvent récupérer les deux auprès de la fédération. Le prochain match remplit l’écran « prochain match »."],
         ["Hors ligne", "Après le premier chargement, les graphiques, le panneau et la page de marque continuent de marcher si Internet tombe dans la salle."],
@@ -197,7 +197,6 @@
     "need": [
       "Une console Stramatel et le Stramatel Stream Box, à acheter auprès de Stramatel.",
       "Un ordinateur avec Bluetooth. Sur un PC, Hallstream demande Windows 10 ou plus récent. Le boîtier n’est pas testé sous macOS ni Linux.",
-      "OBS Studio 31 ou plus récent.",
       "Une caméra : un téléphone ou une tablette avec DroidCam, le navigateur d’un téléphone via VDO.Ninja ou, sous Windows, une webcam ou une carte d’acquisition."
     ],
     "onceH2": "Avant le premier match",

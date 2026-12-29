@@ -73,7 +73,7 @@ test("the Stramatel steps the two guides rely on are where they expect them", ()
   assert.equal(stramatel.once[3].length, 3);
   assert.equal(stramatel.once[8].length, 2);
   assert.equal(stramatel.game.length, 7);
-  assert.equal(stramatel.need.length, 4);
+  assert.equal(stramatel.need.length, 3);
   assert.equal(stramatel.trouble.length, 5);
   assert.equal(youtube.need.length, 7);
   assert.equal(youtube.sports.length, consoles.sportsRows.length);

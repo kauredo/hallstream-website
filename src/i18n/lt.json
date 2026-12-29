@@ -109,7 +109,7 @@
         ],
         [
           "OBS",
-          "Kodavimą atlieka OBS Studio, nemokama transliacijų programa. Pirmiausia įdiekite 31 ar naujesnę versiją. Hallstream ją paruošia per obs-websocket: kiekvienai kamerai po sceną, grafika viršuje."
+          "Kodavimą atlieka OBS Studio, nemokama transliacijų programa. Pirmiausia įdiekite 31 ar naujesnę versiją. Hallstream ją paruošia per obs-websocket: kiekvienai kamerai po sceną, grafika viršuje. Filmuojant su DroidCam Windows kompiuteryje įdiekite OBS 32 ar naujesnę, nes jos reikalauja dabartinis DroidCam įskiepis."
         ],
         [
           "Kameros",
@@ -344,7 +344,6 @@
     "need": [
       "Stramatel pulto ir Stramatel Stream Box, kurią perkate iš Stramatel.",
       "Kompiuterio su Bluetooth. Asmeniniame kompiuteryje Hallstream reikia Windows 10 ar naujesnės. Dėžutė su macOS ir Linux neišbandyta.",
-      "OBS Studio 31 ar naujesnės.",
       "Kameros: telefono ar planšetės su DroidCam, telefono naršyklės per VDO.Ninja arba, Windows kompiuteryje, internetinės kameros ar vaizdo fiksavimo plokštės."
     ],
     "onceH2": "Prieš pirmąsias rungtynes",

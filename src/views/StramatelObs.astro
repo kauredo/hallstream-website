@@ -15,8 +15,9 @@ interface Props {
 const { lang } = Astro.props;
 const s = t(lang).stramatel;
 const c = t(lang).consoles;
-// Shared with the YouTube guide. The app starts in Portuguese, so pt.json leaves it empty.
-const { language } = t(lang).youtube;
+// Shared with the YouTube guide. The app starts in Portuguese, so pt.json leaves language empty.
+const { language, need: [, obsNeed] } = t(lang).youtube;
+const [console_, computer, camera] = s.need;
 const here = path("stramatelObs", lang);
 const dates = pageDates[here];
 const dl = await getDownload();
@@ -73,7 +74,7 @@ const schema = [
     <section class="wrap psec" aria-labelledby="need">
       <RuleHead id="need">{s.needH2}</RuleHead>
       <ul class="lined">
-        {s.need.map((item) => <li>{item}</li>)}
+        {[console_, computer, obsNeed, camera].map((item) => <li>{item}</li>)}
       </ul>
     </section>
 

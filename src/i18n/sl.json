@@ -109,7 +109,7 @@
         ],
         [
           "OBS",
-          "Kodiranje opravi OBS Studio, brezplačna aplikacija za prenose. Najprej namestite različico 31 ali novejšo. Hallstream ga nastavi prek obs-websocket, s sceno za vsako kamero in grafiko na vrhu."
+          "Kodiranje opravi OBS Studio, brezplačna aplikacija za prenose. Najprej namestite različico 31 ali novejšo. Hallstream ga nastavi prek obs-websocket, s sceno za vsako kamero in grafiko na vrhu. Za snemanje z DroidCam v sistemu Windows namestite OBS 32 ali novejši, ki ga zahteva trenutni vtičnik DroidCam."
         ],
         [
           "Kamere",
@@ -344,7 +344,6 @@
     "need": [
       "Konzolo Stramatel in Stramatel Stream Box, ki jo kupite pri podjetju Stramatel.",
       "Računalnik z Bluetoothom. Na osebnem računalniku Hallstream potrebuje Windows 10 ali novejšega. Škatla v macOS in Linuxu ni preizkušena.",
-      "OBS Studio 31 ali novejši.",
       "Kamero: telefon ali tablico z aplikacijo DroidCam, brskalnik telefona prek VDO.Ninja ali v Windows spletno kamero ali zajemno kartico."
     ],
     "onceH2": "Pred prvo tekmo",

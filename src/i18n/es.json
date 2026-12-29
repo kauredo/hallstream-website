@@ -92,7 +92,7 @@
       ],
       "more": [
         ["Deportes", "Baloncesto, fútbol sala, balonmano, voleibol y fútbol, cada uno con sus reglas de periodos, sets, faltas, exclusiones y tarjetas. El anotador en el móvil cubre los cinco. La consola solo se ha probado en baloncesto."],
-        ["OBS", "OBS Studio, la app gratuita de retransmisión, se encarga de la codificación. Instala antes la versión 31 o posterior. Hallstream lo configura mediante obs-websocket, con una escena por cámara y los gráficos encima."],
+        ["OBS", "OBS Studio, la app gratuita de retransmisión, se encarga de la codificación. Instala antes la versión 31 o posterior. Hallstream lo configura mediante obs-websocket, con una escena por cámara y los gráficos encima. Para grabar con DroidCam en Windows, instala OBS 32 o posterior, que es lo que pide el plugin actual de DroidCam."],
         ["Cámaras", "Hasta cuatro. Cada una puede ser DroidCam, una webcam o capturadora, una fuente que ya esté en OBS, o el navegador de un móvil a través de VDO.Ninja, que se abre desde un código QR del panel sin instalar ninguna app. VDO.Ninja necesita internet. El panel cambia la cámara en directo y te avisa cuando falta una imagen o se congela. Durante un tiempo muerto, una cámara en el banquillo puede llenar la ventana de la pantalla de tiempo muerto."],
         ["Plantillas y calendario", "Escríbelos a mano o importa un CSV. Los clubes de baloncesto portugueses pueden traer ambos de la federación. El próximo partido del calendario rellena la pantalla “próximo partido”."],
         ["Sin conexión", "Después de la primera carga, los gráficos, el panel y la página de anotación siguen funcionando si se cae internet en el pabellón."],
@@ -197,7 +197,6 @@
     "need": [
       "Una consola Stramatel y la Stramatel Stream Box, que se compra a Stramatel.",
       "Un ordenador con Bluetooth. En un PC, Hallstream necesita Windows 10 o posterior. La caja no se ha probado en macOS ni en Linux.",
-      "OBS Studio 31 o posterior.",
       "Una cámara: un móvil o tableta con DroidCam, el navegador de un móvil con VDO.Ninja o, en Windows, una webcam o capturadora."
     ],
     "onceH2": "Antes del primer partido",

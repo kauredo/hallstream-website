@@ -92,7 +92,7 @@
       ],
       "more": [
         ["Sportarten", "Basketball, Futsal, Handball, Volleyball und Fußball, jede mit eigenen Regeln für Spielabschnitte, Sätze, Fouls, Zeitstrafen und Karten. Das Handy deckt alle fünf ab. Am Bedienpult ist nur Basketball getestet."],
-        ["OBS", "OBS Studio, die kostenlose Streaming-App, übernimmt das Encoding. Installiere vorher Version 31 oder neuer. Hallstream richtet es über obs-websocket ein, mit einer Szene pro Kamera und dem Overlay darüber."],
+        ["OBS", "OBS Studio, die kostenlose Streaming-App, übernimmt das Encoding. Installiere vorher Version 31 oder neuer. Hallstream richtet es über obs-websocket ein, mit einer Szene pro Kamera und dem Overlay darüber. Zum Filmen mit DroidCam unter Windows installiere OBS 32 oder neuer, das verlangt das aktuelle DroidCam-Plugin."],
         ["Kameras", "Bis zu vier. Jede kann DroidCam sein, eine Webcam oder ein Capture-Gerät, eine Quelle, die schon in OBS ist, oder der Browser eines Handys über VDO.Ninja, geöffnet per QR-Code im Panel, ohne App-Installation. VDO.Ninja braucht Internet. Das Panel schaltet die Kamera auf Sendung und meldet, wenn ein Bild fehlt oder eingefroren ist. Während einer Auszeit kann eine Kamera an der Bank das Fenster im Auszeit-Bildschirm füllen."],
         ["Kader und Spielplan", "Eintippen oder als CSV importieren. Portugiesische Basketballvereine können beides vom Verband holen. Das nächste Spiel füllt den Bildschirm „Nächstes Spiel“."],
         ["Offline", "Nach dem ersten Laden funktionieren Grafik, Panel und Anschreiber-Seite weiter, auch wenn das Internet in der Halle ausfällt."],
@@ -197,7 +197,6 @@
     "need": [
       "Ein Stramatel-Bedienpult und die Stramatel Stream Box, die Sie bei Stramatel kaufen.",
       "Einen Computer mit Bluetooth. Auf einem PC braucht Hallstream Windows 10 oder neuer. Die Box ist unter macOS und Linux ungetestet.",
-      "OBS Studio 31 oder neuer.",
       "Eine Kamera: ein Handy oder Tablet mit DroidCam, den Browser eines Handys über VDO.Ninja oder unter Windows eine Webcam oder Capture-Karte."
     ],
     "onceH2": "Vor dem ersten Spiel",
