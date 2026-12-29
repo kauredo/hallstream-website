@@ -57,6 +57,7 @@
       "vsSl": "Hallstream ir SL Live Stream",
       "cameras": "Transliacija su dviem ar trimis kameromis",
       "stramatel": "Stramatel švieslentė OBS programoje",
+      "youtube": "Rezultatas „YouTube“ transliacijoje",
       "language": "Kalba",
       "licence": "Hallstream yra nemokama atvirojo kodo programa, licencijuota AGPL-3.0."
     }
@@ -376,7 +377,7 @@
       { "h": "Skiltyje Rezultatas rodoma „Bluetooth išjungtas“", "p": ["Paspauskite <b>Atidaryti Bluetooth nustatymus</b> ir įjunkite Bluetooth. Linux sistemoje įjunkite jį sistemos nustatymuose."] },
       { "h": "Rezultatas nesikeičia", "p": ["Patikrinkite, ar skiltyje <b>Rezultatas</b> pasirinkta <b>Pultas, per Stream Box</b>, o ne telefonas, ir ar skiltyje <b>Nustatymai</b> išjungtas <b>Demonstracinis režimas</b>.", "Tada skiltyje <b>Rezultatas</b> įjunkite <b>Įrašyti pultą</b> ir pridėkite failą prie pranešimo."] },
       { "h": "Grafika nerodoma OBS", "p": ["Paspauskite <b>Taisyti</b> skilties Ekranai viršuje arba <b>Paruošti OBS</b> nustatymuose. Tai pataiso šaltinio adresą ir prievadą bei padeda jį virš kameros."] },
-      { "h": "Vis dar nėra rezultato? Naudokite telefoną", "p": ["Kad galėtumėte vesti rezultatą telefonu, pirmiausia įjunkite telefono prieigą skiltyje Nustatymai > Telefonas ir paleiskite programą iš naujo.", "Tada skiltyje <b>Rezultatas</b> pasirinkite <b>Vienas telefonas, rankiniu būdu</b> ir telefonu nuskaitykite QR kodą."] }
+      { "h": "Vis dar nėra rezultato? Naudokite telefoną", "p": ["Kad galėtumėte vesti rezultatą telefonu, pirmiausia atidarykite <b>Nustatymai</b>, eikite į <b>Telefonas</b>, įjunkite <b>Leisti telefoną</b>, pasirinkite 4 skaitmenų PIN, paspauskite <b>Išsaugoti nustatymus</b> ir paleiskite programą iš naujo.", "Tada skiltyje <b>Rezultatas</b> pasirinkite <b>Vienas telefonas, rankiniu būdu</b>, telefonu nuskaitykite QR kodą ir įveskite PIN."] }
     ],
     "report": "Pranešti apie problemą GitHub",
     "otherH2": "Kiti naudojimo būdai",
@@ -384,6 +385,47 @@
     "otherSports": "Futsalas, rankinis, tinklinis ir futbolas su pultu neišbandyti. Jei žaidžiate vieną iš šių sporto šakų, įrašykite rungtynes.",
     "noBox": "Neturite Stream Box? Rezultatą veskite telefone prie sekretoriato stalo.",
     "noBoxLink": "Iš kur imamas rezultatas"
+  },
+  "youtube": {
+    "title": "Rezultatas tiesioginėje „YouTube“ transliacijoje",
+    "ogTitle": "Rezultatas „YouTube“",
+    "h1": "Kaip rodyti rezultatą tiesioginėje „YouTube“ transliacijoje",
+    "description": "Rodykite rezultatą savo klubo „YouTube“ transliacijoje su Hallstream ir OBS, abi nemokamos. Rezultatas ateina iš telefono prie stalo arba palaikomo pulto.",
+    "answer": "Hallstream yra nemokama atvirojo kodo programa, rodanti rezultatą jūsų klubo „YouTube“ transliacijoje. Ji veikia salės kompiuteryje, taip pat nemokamoje programoje OBS uždeda rezultatą ant kameros vaizdo ir sukuria „YouTube“ transliaciją. Rezultatas ateina iš telefono prie sekretoriato stalo (krepšinis, futsalas, rankinis, tinklinis ir futbolas) arba iš palaikomo pulto. Su tikru pultu išbandytas tik krepšinis, naudojant Stramatel. Pats Hallstream tikrose rungtynėse dar nenaudotas. Rezultato vedimo telefonu puslapis naujas ir rungtynėse dar nenaudotas.",
+    "checked": "Patikrinta programoje 2026 m. gruodžio 28 d.",
+    "needH2": "Ko reikia ir kiek tai kainuoja",
+    "need": [
+      "Salės kompiuterio su Windows 10 ar naujesne, macOS 13 ar naujesne arba 64 bitų Linux sistema.",
+      "OBS Studio 31 ar naujesnės. Filmuojant su DroidCam Windows kompiuteryje įdiekite OBS 32 ar naujesnę, nes jos reikalauja dabartinis DroidCam įskiepis.",
+      "Kameros: telefono ar planšetės su DroidCam, telefono naršyklės per VDO.Ninja arba, Windows kompiuteryje, internetinės kameros ar vaizdo fiksavimo plokštės. VDO.Ninja reikia interneto.",
+      "Rankiniam vedimui reikia telefono tame pačiame wifi tinkle kaip kompiuteris.",
+      "„YouTube“ kanalo, galinčio transliuoti tiesiogiai. „YouTube“ prašo patvirtinti kanalą ir neturėti tiesioginių transliacijų apribojimų per pastarąsias 90 dienų. Pirmą kartą įjungimas gali užtrukti iki 24 valandų.",
+      "Interneto salėje transliacijai siųsti.",
+      "Hallstream ir OBS nieko nekainuoja, o Hallstream nereikia kurti paskyros. Nemokama DroidCam versija siekia tik 480p, o HD reikia mokamos DroidCam Pro."
+    ],
+    "language": "Hallstream atsidaro portugalų kalba. Atidarykite <b>Definições</b> ir ties <b>Idioma</b> pasirinkite <b>Lietuvių</b>.",
+    "phone": "Norėdami vesti rezultatą telefonu, atidarykite <b>Nustatymai</b>, eikite į <b>Telefonas</b>, įjunkite <b>Leisti telefoną</b>, pasirinkite 4 skaitmenų PIN ir paspauskite <b>Išsaugoti nustatymus</b>.",
+    "restart": "Uždarykite Hallstream per jo piktogramos meniu (Windows sistemoje prie laikrodžio, Mac kompiuteryje meniu juostoje) pasirinkdami <b>Išeiti</b> ir atidarykite iš naujo. Uždaryti naršyklės kortelės neužtenka.",
+    "wizard": "Skiltyje <b>Nustatymai</b> ties <b>Pirminė sąranka</b> paspauskite <b>Pradėti</b> ir sekite žingsnius.",
+    "squad": "Skiltyje <b>Sudėtis</b> ties <b>Nauja amžiaus grupė</b> įrašykite savo komandos amžiaus grupę ir paspauskite <b>Sukurti</b>.",
+    "test": "Prieš tikras rungtynes skiltyje <b>Ekranai</b> paspauskite <b>Bandomoji transliacija</b>. Šią transliaciją mato tik kanalo paskyra. Baigdami paspauskite <b>Baigti bandymą</b>.",
+    "computer": "Įjunkite kompiuterį ir atidarykite Hallstream. Filmuojančiame telefone ar planšetėje atidarykite DroidCam arba VDO.Ninja nuorodą.",
+    "pick": "Skiltyje <b>Rungtynės</b> pasirinkite amžiaus grupę, įrašykite varžovą ir paspauskite <b>Išsaugoti rungtynes</b>.",
+    "qr": "Skiltyje <b>Rezultatas</b> pasirinkite <b>Vienas telefonas, rankiniu būdu</b>. Sekretoriato telefonu nuskaitykite QR kodą, įveskite PIN ir pasukite telefoną horizontaliai.",
+    "ready": "Skiltyje <b>Ekranai</b> palaukite, kol pasirodys <b>OBS Paruošta</b> ir <b>Rankinis rezultatas Prijungta</b>.",
+    "go": "Kai rodoma <b>Paruošta transliacijai</b>, paspauskite <b>Pradėti transliaciją</b>. Jei kažko trūksta, sąrašas apačioje parašo ko.",
+    "unlisted": "Jei „YouTube“ prijungtas programoje Hallstream, vaizdo įrašas po to nebėra viešai rodomas sąraše.",
+    "sportsH2": "Ką telefonas fiksuoja kiekvienoje sporto šakoje",
+    "sportsIntro": "Kiekvienoje šakoje yra abiejų komandų rezultatas ir mygtukas <b>Atšaukti</b>. Visa kita priklauso nuo šakos.",
+    "sports": [
+      "Vienas, du ar trys taškai iš karto, komandos pražangos, minutės pertraukėlės (2 pirmoje rungtynių pusėje, 3 antroje ir 1 per kiekvieną pratęsimą), kėliniai, pratęsimas ir atgal skaičiuojantis laikrodis. Nuo penktos komandos pražangos kėlinyje transliacija pažymi baudų metimus.",
+      "Įvarčiai, komandos pražangos kiekviename kėlinyje, po vieną pertraukėlę komandai per kėlinį, pratęsimas ir du 20 minučių kėliniai su atgal skaičiuojančiu laikrodžiu. Nuo šeštos pražangos transliacija pažymi baudos smūgį.",
+      "Įvarčiai, du 30 minučių kėliniai su pirmyn skaičiuojančiu laikrodžiu, pratęsimas, pertraukėlės ir dviejų minučių pašalinimai su žaidėjo numeriu.",
+      "Taškai, setai, kas paduoda ir pertraukėlės (po dvi komandai per setą). Laikrodžio nėra. Kai komanda laimi setą, sekretorius paspaudžia <b>Kitas setas</b>.",
+      "Įvarčiai, du 45 minučių kėliniai su pirmyn skaičiuojančiu laikrodžiu, teisėjo pridėtas laikas, geltonos ir raudonos kortelės su numeriu, keitimai ir rungtynių pabaiga."
+    ],
+    "elseH2": "Kur dar galima transliuoti",
+    "elsewhere": "Hallstream gali siųsti rungtynes ir į kitą RTMP serverį, pavyzdžiui, Facebook ar Twitch. Pavadinimą ir miniatiūrą nustatote toje paslaugoje."
   },
   "privacy": {
     "title": "Privatumas",

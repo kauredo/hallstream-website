@@ -57,6 +57,7 @@
       "vsSl": "Hallstream vs SL Live Stream",
       "cameras": "Diffuser avec deux ou trois caméras",
       "stramatel": "Tableau Stramatel dans OBS",
+      "youtube": "Score sur un direct YouTube",
       "language": "Langue",
       "licence": "Hallstream est gratuit et open source, sous licence AGPL-3.0."
     }
@@ -229,7 +230,7 @@
       { "h": "Marque indique « Bluetooth désactivé »", "p": ["Appuyez sur <b>Ouvrir les réglages Bluetooth</b> et activez le Bluetooth. Sous Linux, activez-le dans les réglages du système."] },
       { "h": "Le score ne bouge jamais", "p": ["Vérifiez que <b>Marque</b> est réglé sur <b>La console, via la Stream Box</b> et pas sur un téléphone, et que le <b>Mode démo</b> est désactivé dans <b>Réglages</b>.", "Activez ensuite <b>Enregistrer la console</b> dans <b>Marque</b> et joignez le fichier à votre signalement."] },
       { "h": "Les graphiques n’apparaissent pas dans OBS", "p": ["Appuyez sur <b>Réparer</b>, en haut de l’onglet Écrans, ou sur <b>Configurer OBS</b>, dans Réglages. Cela corrige l’adresse et le port de la source, et la place au-dessus de la caméra."] },
-      { "h": "Toujours pas de score ? Prenez un téléphone", "p": ["Pour tenir le score sur un téléphone, activez d’abord l’accès par téléphone dans Réglages > Téléphone et redémarrez le programme.", "Ensuite, dans <b>Marque</b>, choisissez <b>Un téléphone, à la main</b> et scannez le code QR avec le téléphone."] }
+      { "h": "Toujours pas de score ? Prenez un téléphone", "p": ["Pour tenir le score sur un téléphone, ouvrez d’abord <b>Réglages</b>, allez à <b>Téléphone</b>, activez <b>Autoriser le téléphone</b>, choisissez un code PIN à 4 chiffres, appuyez sur <b>Enregistrer les réglages</b> et redémarrez le programme.", "Ensuite, dans <b>Marque</b>, choisissez <b>Un téléphone, à la main</b>, scannez le code QR avec le téléphone et saisissez le code PIN."] }
     ],
     "report": "Signaler un problème sur GitHub",
     "otherH2": "Autres usages",
@@ -237,6 +238,47 @@
     "otherSports": "Le futsal, le handball, le volley et le football sur la console ne sont pas testés. Si vous jouez à l’un de ces sports, enregistrez un match.",
     "noBox": "Pas de Stream Box ? Tenez la marque sur un téléphone à la table de marque.",
     "noBoxLink": "D’où vient le score"
+  },
+  "youtube": {
+    "title": "Score sur un direct YouTube : comment l’installer",
+    "ogTitle": "Score sur YouTube",
+    "h1": "Comment afficher le score sur un direct YouTube",
+    "description": "Affichez le score sur le direct YouTube de votre club avec Hallstream et OBS, gratuits tous les deux. Le score vient d’un téléphone ou d’une console compatible.",
+    "answer": "Hallstream est une application gratuite et open source qui affiche le score sur le direct YouTube de votre club. Elle tourne sur un ordinateur dans la salle, dessine le score sur l’image de la caméra dans OBS, gratuit lui aussi, et crée le direct YouTube. Le score vient d’un téléphone à la table de marque, pour le basket, le futsal, le handball, le volley et le football, ou d’une console compatible. Sur une vraie console, seul le basket a été testé, avec une Stramatel. Hallstream lui-même n’a pas encore servi pendant un vrai match. La page de marque sur téléphone est nouvelle et n’a pas encore servi pendant un match.",
+    "checked": "Vérifié dans l’application le 28 décembre 2026.",
+    "needH2": "Ce qu’il faut et ce que ça coûte",
+    "need": [
+      "Un ordinateur dans la salle avec Windows 10 ou plus récent, macOS 13 ou plus récent, ou Linux 64 bits.",
+      "OBS Studio 31 ou plus récent. Pour filmer avec DroidCam sous Windows, installez OBS 32 ou plus récent, demandé par le plugin DroidCam actuel.",
+      "Une caméra : un téléphone ou une tablette avec DroidCam, le navigateur d’un téléphone via VDO.Ninja ou, sous Windows, une webcam ou une carte d’acquisition. VDO.Ninja a besoin d’internet.",
+      "Pour marquer à la main, un téléphone sur le même wifi que l’ordinateur.",
+      "Une chaîne YouTube qui peut diffuser en direct. YouTube demande de valider la chaîne et de n’avoir eu aucune restriction sur les directs depuis 90 jours. La première fois, l’activation des directs peut prendre jusqu’à 24 heures.",
+      "Internet dans la salle, pour envoyer le direct.",
+      "Hallstream et OBS ne coûtent rien, et Hallstream ne demande aucun compte. La version gratuite de DroidCam s’arrête à 480p, et la HD demande DroidCam Pro, qui est payant."
+    ],
+    "language": "Hallstream s’ouvre en portugais. Ouvrez <b>Definições</b> et, sous <b>Idioma</b>, choisissez <b>Français</b>.",
+    "phone": "Pour marquer sur un téléphone, ouvrez <b>Réglages</b>, allez à <b>Téléphone</b>, activez <b>Autoriser le téléphone</b>, choisissez un code PIN à 4 chiffres et appuyez sur <b>Enregistrer les réglages</b>.",
+    "restart": "Fermez Hallstream depuis le menu de son icône (près de l’horloge sous Windows, dans la barre des menus sur Mac) avec <b>Quitter</b>, puis rouvrez-le. Fermer l’onglet du navigateur ne suffit pas.",
+    "wizard": "Dans <b>Réglages</b>, sous <b>Première configuration</b>, appuyez sur <b>Commencer</b> et suivez les étapes.",
+    "squad": "Dans <b>Effectif</b>, sous <b>Nouvelle catégorie</b>, saisissez la catégorie de votre équipe et appuyez sur <b>Créer</b>.",
+    "test": "Avant un vrai match, appuyez sur <b>Direct de test</b> dans <b>Écrans</b>. Seul le compte de la chaîne voit ce direct. Appuyez sur <b>Terminer le test</b> pour finir.",
+    "computer": "Allumez l’ordinateur et ouvrez Hallstream. Sur le téléphone ou la tablette qui filme, ouvrez DroidCam ou le lien VDO.Ninja.",
+    "pick": "Dans <b>Match</b>, choisissez la catégorie, saisissez l’adversaire et appuyez sur <b>Enregistrer le match</b>.",
+    "qr": "Dans <b>Marque</b>, choisissez <b>Un téléphone, à la main</b>. Scannez le code QR avec le téléphone de la table, saisissez le code PIN et tournez le téléphone à l’horizontale.",
+    "ready": "Dans <b>Écrans</b>, attendez <b>OBS Prêt</b> et <b>Score à la main Connecté</b>.",
+    "go": "Quand <b>Prêt pour le direct</b> s’affiche, appuyez sur <b>Lancer le direct</b>. S’il manque quelque chose, la liste en dessous dit quoi.",
+    "unlisted": "Si YouTube est connecté dans Hallstream, la vidéo passe ensuite en non répertoriée.",
+    "sportsH2": "Ce que le téléphone enregistre, sport par sport",
+    "sportsIntro": "Chaque sport a le score des deux équipes et un bouton <b>Annuler</b>. Le reste change avec le sport.",
+    "sports": [
+      "Un, deux ou trois points à la fois, fautes d’équipe, temps morts (2 en première mi-temps, 3 en seconde et 1 par prolongation), quarts-temps, prolongation et un chrono à rebours. À partir de la cinquième faute d’équipe d’un quart-temps, le direct signale la pénalité.",
+      "Buts, fautes d’équipe par mi-temps, un temps mort par équipe et par mi-temps, prolongation et deux mi-temps de 20 minutes au chrono à rebours. À partir de la sixième faute, le direct signale le coup franc.",
+      "Buts, deux mi-temps de 30 minutes avec un chrono qui monte, prolongation, temps morts et exclusions de deux minutes avec le numéro du joueur.",
+      "Points, sets, équipe au service et temps morts (deux par équipe et par set). Pas de chrono. Quand une équipe a gagné le set, le marqueur appuie sur <b>Set suivant</b>.",
+      "Buts, deux mi-temps de 45 minutes avec un chrono qui monte, temps additionnel, cartons jaunes et rouges par numéro, remplacements et fin du match."
+    ],
+    "elseH2": "Où diffuser d’autre",
+    "elsewhere": "Hallstream peut aussi envoyer le match vers un autre serveur RTMP, par exemple Facebook ou Twitch. Le titre et la miniature se règlent sur ce service."
   },
   "privacy": {
     "title": "Confidentialité",

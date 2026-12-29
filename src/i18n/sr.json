@@ -57,6 +57,7 @@
       "vsSl": "Hallstream ili SL Live Stream",
       "cameras": "Prenos sa dve ili tri kamere",
       "stramatel": "Semafor Stramatel u OBS-u",
+      "youtube": "Rezultat u prenosu na YouTubeu",
       "language": "Jezik",
       "licence": "Hallstream je besplatan i otvorenog koda, pod licencom AGPL-3.0."
     }
@@ -229,7 +230,7 @@
       { "h": "U Rezultat piše „Bluetooth isključen“", "p": ["Pritisnite <b>Otvori Bluetooth podešavanja</b> i uključite Bluetooth. Na Linuxu ga uključite u sistemskim podešavanjima."] },
       { "h": "Rezultat se nikad ne menja", "p": ["Proverite da je u <b>Rezultat</b> izabrano <b>Konzola, preko Stream Boxa</b>, a ne telefon, i da je <b>Demo režim</b> isključen u <b>Podešavanja</b>.", "Zatim u <b>Rezultat</b> uključite <b>Snimaj konzolu</b> i priložite datoteku uz prijavu."] },
       { "h": "Grafika se ne prikazuje u OBS-u", "p": ["Pritisnite <b>Popravi</b>, na vrhu Ekrana, ili <b>Podesi OBS</b>, u Podešavanjima. To ispravlja adresu i port izvora i stavlja ga iznad kamere."] },
-      { "h": "I dalje nema rezultata? Uzmite telefon", "p": ["Da biste vodili rezultat na telefonu, prvo uključite pristup sa telefona u Podešavanja > Telefon i ponovo pokrenite program.", "Zatim u <b>Rezultat</b> izaberite <b>Jedan telefon, ručno</b> i telefonom skenirajte QR kod."] }
+      { "h": "I dalje nema rezultata? Uzmite telefon", "p": ["Da biste vodili rezultat na telefonu, prvo otvorite <b>Podešavanja</b>, idite na <b>Telefon</b>, uključite <b>Dozvoli telefon</b>, izaberite PIN od 4 cifre, pritisnite <b>Sačuvaj podešavanja</b> i ponovo pokrenite program.", "Zatim u <b>Rezultat</b> izaberite <b>Jedan telefon, ručno</b>, telefonom skenirajte QR kod i unesite PIN."] }
     ],
     "report": "Prijavite problem na GitHubu",
     "otherH2": "Drugi načini korišćenja",
@@ -237,6 +238,47 @@
     "otherSports": "Futsal, rukomet, odbojka i fudbal na konzoli nisu testirani. Ako igrate neki od tih sportova, snimite utakmicu.",
     "noBox": "Nemate Stream Box? Vodite rezultat na telefonu za zapisničkim stolom.",
     "noBoxLink": "Odakle dolazi rezultat"
+  },
+  "youtube": {
+    "title": "Rezultat u prenosu uživo na YouTubeu: kako podesiti",
+    "ogTitle": "Rezultat na YouTubeu",
+    "h1": "Kako prikazati rezultat u prenosu uživo na YouTubeu",
+    "description": "Dodajte rezultat u YouTube prenos svog kluba uz Hallstream i OBS, oba su besplatna. Rezultat stiže sa telefona za stolom ili sa podržane konzole.",
+    "answer": "Hallstream je besplatna aplikacija otvorenog koda koja prikazuje rezultat u YouTube prenosu vašeg kluba. Radi na računaru u dvorani, iscrtava rezultat preko slike kamere u programu OBS, koji je takođe besplatan, i pravi YouTube prenos. Rezultat stiže sa telefona za zapisničkim stolom, za košarku, futsal, rukomet, odbojku i fudbal, ili sa podržane konzole. Na pravoj konzoli testirana je samo košarka, na konzoli Stramatel. Sam Hallstream još nije korišćen na pravoj utakmici. Stranica za vođenje rezultata na telefonu je nova i još nije korišćena na utakmici.",
+    "checked": "Provereno u aplikaciji 28. decembra 2026.",
+    "needH2": "Šta vam treba i koliko košta",
+    "need": [
+      "Računar u dvorani sa Windowsom 10 ili novijim, macOS-om 13 ili novijim ili 64-bitnim Linuxom.",
+      "OBS Studio 31 ili noviji. Za snimanje sa DroidCamom na Windowsu instalirajte OBS 32 ili noviji, koji traži aktuelni DroidCam dodatak.",
+      "Kamera: telefon ili tablet sa aplikacijom DroidCam, pregledač telefona preko VDO.Ninja ili, na Windowsu, veb kamera ili kartica za snimanje. VDO.Ninja traži internet.",
+      "Za ručno vođenje, telefon na istoj wifi mreži kao računar.",
+      "YouTube kanal koji može da prenosi uživo. YouTube traži da kanal bude verifikovan i da u poslednjih 90 dana nije imao ograničenja za prenose uživo. Prvi put uključivanje prenosa može da potraje do 24 sata.",
+      "Internet u dvorani, za slanje prenosa.",
+      "Hallstream i OBS ne koštaju ništa, a za Hallstream se ne pravi nalog. Besplatna verzija DroidCama staje na 480p, a za HD treba DroidCam Pro, koji se plaća."
+    ],
+    "language": "Hallstream se otvara na portugalskom. Otvorite <b>Definições</b> i pod <b>Idioma</b> izaberite <b>Srpski</b>.",
+    "phone": "Za vođenje na telefonu otvorite <b>Podešavanja</b>, idite na <b>Telefon</b>, uključite <b>Dozvoli telefon</b>, izaberite PIN od 4 cifre i pritisnite <b>Sačuvaj podešavanja</b>.",
+    "restart": "Zatvorite Hallstream iz menija njegove ikone (pored sata na Windowsu, na traci menija na Macu) opcijom <b>Izađi</b>, pa ga ponovo otvorite. Zatvaranje kartice pregledača nije dovoljno.",
+    "wizard": "U <b>Podešavanja</b>, pod <b>Prvo podešavanje</b>, pritisnite <b>Počni</b> i pratite korake.",
+    "squad": "U <b>Sastav</b>, pod <b>Nova kategorija</b>, upišite kategoriju svoje ekipe i pritisnite <b>Napravi</b>.",
+    "test": "Pre prave utakmice pritisnite <b>Probni prenos</b> u <b>Ekrani</b>. Taj prenos vidi samo nalog kanala. Za kraj pritisnite <b>Završi test</b>.",
+    "computer": "Uključite računar i otvorite Hallstream. Na telefonu ili tabletu koji snima otvorite DroidCam ili VDO.Ninja link.",
+    "pick": "U <b>Utakmica</b> izaberite kategoriju, upišite protivnika i pritisnite <b>Sačuvaj utakmicu</b>.",
+    "qr": "U <b>Rezultat</b> izaberite <b>Jedan telefon, ručno</b>. Skenirajte QR kod telefonom za zapisničkim stolom, unesite PIN i okrenite telefon položeno.",
+    "ready": "U <b>Ekrani</b> sačekajte <b>OBS Spreman</b> i <b>Ručni rezultat Povezan</b>.",
+    "go": "Kada piše <b>Spremno za prenos</b>, pritisnite <b>Počni prenos</b>. Ako nešto nedostaje, lista ispod kaže šta.",
+    "unlisted": "Ako je YouTube povezan u Hallstreamu, video zatim prestaje da bude javno naveden.",
+    "sportsH2": "Šta telefon beleži po sportovima",
+    "sportsIntro": "Svaki sport ima rezultat obe ekipe i dugme <b>Opozovi</b>. Ostalo zavisi od sporta.",
+    "sports": [
+      "Jedan, dva ili tri poena odjednom, ekipni faulovi, tajm-auti (2 u prvom poluvremenu, 3 u drugom i 1 u svakom produžetku), četvrtine, produžetak i sat koji odbrojava. Od petog ekipnog faula u četvrtini prenos označava bonus.",
+      "Golovi, ekipni faulovi po poluvremenu, jedan tajm-aut po ekipi u poluvremenu, produžetak i dva poluvremena od 20 minuta sa satom koji odbrojava. Od šestog faula prenos označava slobodan udarac.",
+      "Golovi, dva poluvremena od 30 minuta sa satom koji ide naviše, produžetak, tajm-auti i isključenja od dva minuta sa brojem igrača.",
+      "Poeni, setovi, ko servira i tajm-auti (dva po ekipi u setu). Sata nema. Kada ekipa osvoji set, zapisničar pritiska <b>Sledeći set</b>.",
+      "Golovi, dva poluvremena od 45 minuta sa satom koji ide naviše, nadoknada vremena, žuti i crveni kartoni sa brojem igrača, izmene i kraj utakmice."
+    ],
+    "elseH2": "Gde još možete da prenosite",
+    "elsewhere": "Hallstream može da šalje utakmicu i na drugi RTMP server, na primer Facebook ili Twitch. Naslov i sličicu podešavate u tom servisu."
   },
   "privacy": {
     "title": "Privatnost",

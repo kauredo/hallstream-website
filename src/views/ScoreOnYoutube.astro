@@ -1,0 +1,141 @@
+---
+// The "score on a YouTube stream" guide. Every button and tab it names is the
+// app's own label in that language; the steps it shares with the Stramatel guide
+// read that guide's strings.
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import RuleHead from "@/components/RuleHead.astro";
+import { t } from "@/i18n";
+import { path, htmlLang, type Lang } from "@/i18n/routes";
+import { pageDates } from "@/data/pageDates";
+import { camerasGuide } from "@/data/links";
+import { getDownload, operatingSystem } from "@/utils/release";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t(lang).youtube;
+const st = t(lang).stramatel;
+const c = t(lang).consoles;
+const here = path("scoreYoutube", lang);
+const dates = pageDates[here];
+const dl = await getDownload();
+const home = path("home", lang);
+
+const [liveStreams, install, download, unzip, , , , setUpObs, destination] = st.once;
+const [endStream] = st.game.slice(-1);
+
+const schema = [
+  {
+    "@type": "TechArticle",
+    headline: s.h1,
+    description: s.description,
+    inLanguage: htmlLang[lang],
+    url: new URL(here, Astro.site).href,
+    datePublished: dates.published,
+    dateModified: dates.modified,
+    author: { "@type": "Person", name: "kauredo", url: "https://github.com/kauredo" },
+    about: { "@type": "SoftwareApplication", name: "Hallstream", operatingSystem: operatingSystem(dl) },
+  },
+  {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: c.crumbHome, item: new URL(home, Astro.site).href },
+      { "@type": "ListItem", position: 2, name: s.h1, item: new URL(here, Astro.site).href },
+    ],
+  },
+];
+---
+
+<BaseLayout lang={lang} route="scoreYoutube" title={s.title} description={s.description} og="youtube" type="article" schema={schema}>
+  <article class="guide">
+    <section class="dk page-top">
+      <div class="wrap">
+        <nav aria-label={c.crumbLabel}>
+          <p class="crumbs"><a href={home}>{c.crumbHome}</a> <span aria-hidden="true">/</span> {c.crumbGuides}</p>
+        </nav>
+        <div class="tt"></div>
+        <h1 class="display page-h1">{s.h1}</h1>
+        <p class="jumps">
+          <a href="#game-day">{st.gameH2}</a>
+          <a href="#sports">{s.sportsH2}</a>
+        </p>
+        <p class="answer">{s.answer}</p>
+        <p class="checked">{s.checked}</p>
+      </div>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="need">
+      <RuleHead id="need">{s.needH2}</RuleHead>
+      <ul class="lined">
+        {s.need.map((item) => <li>{item}</li>)}
+      </ul>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="first">
+      <RuleHead id="first">{st.onceH2}</RuleHead>
+      <ol class="steps">
+        <li><p set:html={liveStreams} /></li>
+        <li><p set:html={install} /></li>
+        <li>
+          <p>
+            <Fragment set:html={download} /> <a href={home}>hallstream.com</a>
+          </p>
+        </li>
+        <li>{[unzip].flat().map((line) => <p set:html={line} />)}</li>
+        {/* the app starts in Portuguese, so pt.json leaves this one empty */}
+        {s.language && <li><p set:html={s.language} /></li>}
+        <li><p set:html={s.phone} /></li>
+        <li><p set:html={s.restart} /></li>
+        <li><p set:html={s.wizard} /></li>
+        <li><p set:html={setUpObs} /></li>
+        <li><p set:html={[destination].flat()[0]} /></li>
+        <li><p set:html={s.squad} /></li>
+        <li><p set:html={s.pick} /></li>
+        <li><p set:html={s.test} /></li>
+      </ol>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="game-day">
+      <RuleHead id="game-day">{st.gameH2}</RuleHead>
+      <ol class="steps">
+        {[s.computer, s.pick, s.qr, s.ready, s.go].map((step) => <li><p set:html={step} /></li>)}
+        <li>
+          <p>
+            <Fragment set:html={endStream} /> {s.unlisted}
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="sports">
+      <RuleHead id="sports">{s.sportsH2}</RuleHead>
+      <p class="prose" set:html={s.sportsIntro} />
+      <ul class="lined">
+        {
+          s.sports.map((line, i) => (
+            <li>
+              <h3 class="h3">{c.sportsRows[i][0]}</h3>
+              <p set:html={line} />
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="wrap psec" aria-labelledby="elsewhere">
+      <RuleHead id="elsewhere">{s.elseH2}</RuleHead>
+      <p class="prose">{s.elsewhere}</p>
+      <p class="prose" set:html={[destination].flat()[1]} />
+    </section>
+
+    <section class="wrap psec" aria-labelledby="related">
+      <RuleHead id="related">{c.relatedH2}</RuleHead>
+      <ul class="lined">
+        <li><a href={path("stramatelObs", lang)}>{c.relatedStramatel}</a></li>
+        <li><a href={path("consoles", lang)}>{t(lang).common.footer.consoles}</a></li>
+        <li><a href={camerasGuide(lang)}>{t(lang).common.footer.cameras}</a></li>
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

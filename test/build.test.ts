@@ -8,6 +8,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
+import { runInNewContext } from "node:vm";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { RELEASES_URL } from "../src/utils/fallback.ts";
@@ -230,6 +231,7 @@ const titles: Record<RouteId, (s: any) => [string, string] | null> = {
   home: (s) => [s.home.title, s.home.description],
   consoles: (s) => [s.consoles.title, s.consoles.description],
   stramatelObs: (s) => [s.stramatel.title, s.stramatel.description],
+  scoreYoutube: (s) => [s.youtube.title, s.youtube.description],
   privacy: (s) => [`${s.privacy.title} | Hallstream`, s.privacy.description],
   terms: (s) => [`${s.terms.title} | Hallstream`, s.terms.description],
   notFound: (s) => [`${s.notFound.title} | Hallstream`, s.notFound.description],
@@ -278,7 +280,7 @@ for (const id of Object.keys(routes) as RouteId[]) {
 
       // The share image is the page's own when rendered, else the English one.
       const image = attr(tags(html, /<meta property="og:image"[^>]*>/g)[0] ?? "", "content") ?? "";
-      const page = id === "vsSlLiveStream" ? "vs-sl-live-stream" : id === "consoles" ? "consoles" : id === "stramatelObs" ? "stramatel" : "home";
+      const page = id === "vsSlLiveStream" ? "vs-sl-live-stream" : id === "consoles" ? "consoles" : id === "stramatelObs" ? "stramatel" : id === "scoreYoutube" ? "youtube" : "home";
       const own = `${page}-${lang}.png`;
       assert.equal(image, abs(`/og/${existsSync(join(root, "public/og", own)) ? own : `${page}-en.png`}`));
 
@@ -290,7 +292,7 @@ for (const id of Object.keys(routes) as RouteId[]) {
         assert.equal(webPage?.inLanguage, htmlLang[lang]);
         assert.equal(webPage?.url, abs(here));
       }
-      if (id === "consoles" || id === "stramatelObs") assert.equal(nodes.find((n) => n["@type"] === "TechArticle")?.inLanguage, htmlLang[lang]);
+      if (id === "consoles" || id === "stramatelObs" || id === "scoreYoutube") assert.equal(nodes.find((n) => n["@type"] === "TechArticle")?.inLanguage, htmlLang[lang]);
       if (id === "home") assert.deepEqual(software(html).inLanguage, langs.map((l) => htmlLang[l]));
     });
   }
@@ -305,8 +307,27 @@ test("guide: every in-page link lands on an id, in every language", opts, () => 
   }
 });
 
+// A new install is in Portuguese, so the other languages are told to change it
+// before any step that names a button.
+test("guide: both setup lists change the app’s language right after opening it", opts, () => {
+  for (const id of ["stramatelObs", "scoreYoutube"] as RouteId[]) {
+    for (const lang of langsOf(id)) {
+      const html = read(out.plain, fileOf(id, lang));
+      const list = html.match(/<ol class="steps"[^>]*>([\s\S]*?)<\/ol>/)?.[1] ?? "";
+      const steps = list.split(/<li[ >]/).slice(1);
+      const { language } = strings[lang].youtube;
+      if (lang === "pt") {
+        assert.equal(language, "");
+        assert.ok(!list.includes("Idioma"), `${id}: a language step in Portuguese`);
+      } else {
+        assert.ok(language && steps[4]?.includes(language), `${id} ${lang}: no language step after unzip`);
+      }
+    }
+  }
+});
+
 test("seo: the language switch links every language, marks the current one, and lists all names in the footer", opts, () => {
-  for (const id of ["home", "consoles", "stramatelObs", "vsSlLiveStream"] as RouteId[]) {
+  for (const id of ["home", "consoles", "stramatelObs", "scoreYoutube", "vsSlLiveStream"] as RouteId[]) {
     for (const lang of langsOf(id)) {
       const html = read(out.plain, fileOf(id, lang));
       const menu = html.match(/<details class="langmenu">([\s\S]*?)<\/details>/)?.[1];
@@ -356,4 +377,19 @@ test("seo: the sitemap lists every indexed page with its dates and the alternate
     }
   }
   assert.equal(entries.size, expected, "the sitemap has pages that routes.ts does not list");
+});
+
+// The download button's click handler is a separate module, so it only reaches
+// gtag through window.
+test("analytics: the head script leaves gtag on window for the download button", opts, () => {
+  const html = read(out.plain, "index.html");
+  const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).find((s) => s.includes("function gtag"));
+  assert.ok(script, "no gtag script");
+  const window: any = { document: { readyState: "loading" }, addEventListener: () => {} };
+  window.window = window;
+  runInNewContext(script, window);
+  // The page never loads here, so gtag.js isn't fetched and nothing is sent.
+  assert.equal(typeof window.gtag, "function");
+  window.gtag("event", "download", { platform: "macos" });
+  assert.deepEqual([...window.dataLayer.at(-1)].slice(0, 2), ["event", "download"]);
 });

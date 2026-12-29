@@ -45,6 +45,7 @@ export const routes = {
   home: { path: "/", indexed: true },
   consoles: { path: "/guides/supported-consoles/", indexed: true },
   stramatelObs: { path: "/guides/stramatel-obs/", indexed: true },
+  scoreYoutube: { path: "/guides/scoreboard-on-youtube/", indexed: true },
   privacy: { path: "/privacy/", indexed: true },
   terms: { path: "/terms/", indexed: true },
   vsSlLiveStream: { path: "/vs/sl-live-stream/", indexed: true, englishOnly: true },

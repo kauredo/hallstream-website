@@ -93,6 +93,8 @@ const graph = [
     <script is:inline define:vars={{ gaId: import.meta.env.PUBLIC_GA_MEASUREMENT_ID }}>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      // define:vars wraps this script in a function; the download button needs it on window.
+      window.gtag = gtag;
       gtag('consent', 'default', {
         ad_storage: 'denied',
         ad_user_data: 'denied',

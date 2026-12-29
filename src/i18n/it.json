@@ -57,6 +57,7 @@
       "vsSl": "Hallstream e SL Live Stream a confronto",
       "cameras": "Diretta con due o tre telecamere",
       "stramatel": "Tabellone Stramatel in OBS",
+      "youtube": "Punteggio in una diretta YouTube",
       "language": "Lingua",
       "licence": "Hallstream è gratuito e open source, con licenza AGPL-3.0."
     }
@@ -376,7 +377,7 @@
       { "h": "Punteggio dice «Bluetooth spento»", "p": ["Premi <b>Apri le impostazioni Bluetooth</b> e accendi il Bluetooth. Su Linux, accendilo dalle impostazioni di sistema."] },
       { "h": "Il punteggio non si muove mai", "p": ["Controlla che in <b>Punteggio</b> sia scelto <b>La console, tramite lo Stream Box</b> e non un telefono, e che <b>Modalità demo</b> sia disattivata in <b>Impostazioni</b>.", "Poi attiva <b>Registra la console</b> in <b>Punteggio</b> e allega il file alla segnalazione."] },
       { "h": "La grafica non si vede in OBS", "p": ["Premi <b>Ripara</b>, in cima a Schermate, oppure <b>Configura OBS</b>, in Impostazioni. Corregge l’indirizzo e la porta della sorgente, e la mette sopra la telecamera."] },
-      { "h": "Ancora niente punteggio? Usa un telefono", "p": ["Per tenere il punteggio su un telefono, prima attiva l’accesso dal telefono in Impostazioni > Telefono e riavvia il programma.", "Poi, in <b>Punteggio</b>, scegli <b>Un telefono, a mano</b> e inquadra il codice QR con il telefono."] }
+      { "h": "Ancora niente punteggio? Usa un telefono", "p": ["Per tenere il punteggio su un telefono, prima apri <b>Impostazioni</b>, vai a <b>Telefono</b>, attiva <b>Consenti il telefono</b>, scegli un PIN di 4 cifre, premi <b>Salva le impostazioni</b> e riavvia il programma.", "Poi, in <b>Punteggio</b>, scegli <b>Un telefono, a mano</b>, inquadra il codice QR con il telefono e inserisci il PIN."] }
     ],
     "report": "Segnala un problema su GitHub",
     "otherH2": "Altri modi di usarlo",
@@ -384,6 +385,47 @@
     "otherSports": "Calcio a 5, pallamano, pallavolo e calcio sulla console non sono testati. Se giochi a uno di questi sport, registra una partita.",
     "noBox": "Non hai la Stream Box? Tieni il punteggio su un telefono al tavolo degli ufficiali di campo.",
     "noBoxLink": "Da dove arriva il punteggio"
+  },
+  "youtube": {
+    "title": "Punteggio in una diretta YouTube: come si fa",
+    "ogTitle": "Punteggio su YouTube",
+    "h1": "Come mostrare il punteggio in una diretta YouTube",
+    "description": "Metti il punteggio nella diretta YouTube della società con Hallstream e OBS, entrambi gratuiti. Arriva da un telefono al tavolo o da una console supportata.",
+    "answer": "Hallstream è un’app gratuita e open source che mostra il punteggio nella diretta YouTube della tua società. Gira su un computer nel palazzetto, disegna il punteggio sopra l’immagine della videocamera in OBS, anch’esso gratuito, e crea la diretta YouTube. Il punteggio arriva da un telefono al tavolo del segnapunti, per basket, calcio a 5, pallamano, pallavolo e calcio, o da una console supportata. Su una console vera è stato provato solo il basket, con una Stramatel. Hallstream stesso non è ancora stato usato in una partita vera. La pagina per segnare dal telefono è nuova e non è ancora stata usata in una partita.",
+    "checked": "Verificato sull’app il 28 dicembre 2026.",
+    "needH2": "Cosa serve e quanto costa",
+    "need": [
+      "Un computer nel palazzetto con Windows 10 o successivo, macOS 13 o successivo, o Linux a 64 bit.",
+      "OBS Studio 31 o successivo. Per riprendere con DroidCam su Windows, installa OBS 32 o successivo, richiesto dal plugin DroidCam attuale.",
+      "Una videocamera: un telefono o tablet con DroidCam, il browser di un telefono con VDO.Ninja o, su Windows, una webcam o una scheda di acquisizione. VDO.Ninja richiede internet.",
+      "Per segnare a mano, un telefono sulla stessa rete wifi del computer.",
+      "Un canale YouTube abilitato alle dirette. YouTube chiede di verificare il canale e di non aver avuto limitazioni alle dirette negli ultimi 90 giorni. La prima volta, l’attivazione delle dirette può richiedere fino a 24 ore.",
+      "Internet nel palazzetto, per inviare la diretta.",
+      "Hallstream e OBS non costano nulla, e Hallstream non richiede un account. La versione gratuita di DroidCam si ferma a 480p, per l’HD serve DroidCam Pro, che è a pagamento."
+    ],
+    "language": "Hallstream si apre in portoghese. Apri <b>Definições</b> e, alla voce <b>Idioma</b>, scegli <b>Italiano</b>.",
+    "phone": "Per segnare dal telefono, apri <b>Impostazioni</b>, vai a <b>Telefono</b>, attiva <b>Consenti il telefono</b>, scegli un PIN di 4 cifre e premi <b>Salva le impostazioni</b>.",
+    "restart": "Chiudi Hallstream dal menu della sua icona (vicino all’orologio su Windows, nella barra dei menu su Mac) con <b>Esci</b>, poi riaprilo. Chiudere la scheda del browser non basta.",
+    "wizard": "In <b>Impostazioni</b>, alla voce <b>Prima configurazione</b>, premi <b>Inizia</b> e segui i passi.",
+    "squad": "In <b>Rosa</b>, alla voce <b>Nuova categoria</b>, scrivi la categoria della tua squadra e premi <b>Crea</b>.",
+    "test": "Prima di una partita vera, premi <b>Diretta di prova</b> in <b>Schermate</b>. Quella diretta la vede solo l’account del canale. Premi <b>Termina test</b> per finire.",
+    "computer": "Accendi il computer e apri Hallstream. Sul telefono o tablet che riprende, apri DroidCam o il link di VDO.Ninja.",
+    "pick": "In <b>Partita</b> scegli la categoria, scrivi l’avversario e premi <b>Salva la partita</b>.",
+    "qr": "In <b>Punteggio</b> scegli <b>Un telefono, a mano</b>. Inquadra il codice QR con il telefono del segnapunti, inserisci il PIN e gira il telefono in orizzontale.",
+    "ready": "In <b>Schermate</b> aspetta <b>OBS Pronto</b> e <b>Punteggio a mano Collegato</b>.",
+    "go": "Quando dice <b>Pronto per la diretta</b>, premi <b>Avvia la diretta</b>. Se manca qualcosa, l’elenco qui sotto dice cosa.",
+    "unlisted": "Con YouTube collegato in Hallstream, il video diventa poi non in elenco.",
+    "sportsH2": "Cosa registra il telefono, sport per sport",
+    "sportsIntro": "In ogni sport ci sono il punteggio delle due squadre e il pulsante <b>Annulla</b>. Il resto cambia con lo sport.",
+    "sports": [
+      "Uno, due o tre punti alla volta, falli di squadra, timeout (2 nel primo tempo, 3 nel secondo e 1 per ogni supplementare), quarti, supplementari e un cronometro alla rovescia. Dal quinto fallo di squadra nel quarto, la diretta segnala il bonus.",
+      "Gol, falli di squadra per tempo, un timeout per squadra per tempo, supplementari e due tempi da 20 minuti con cronometro alla rovescia. Dal sesto fallo, la diretta segnala il tiro libero.",
+      "Gol, due tempi da 30 minuti con il cronometro che sale, supplementari, timeout ed esclusioni di due minuti con il numero di maglia.",
+      "Punti, set, chi è al servizio e timeout (due per squadra per set). Non c’è cronometro. Quando una squadra vince il set, il segnapunti preme <b>Set successivo</b>.",
+      "Gol, due tempi da 45 minuti con il cronometro che sale, recupero, cartellini gialli e rossi con il numero di maglia, sostituzioni e fine partita."
+    ],
+    "elseH2": "Dove altro si può trasmettere",
+    "elsewhere": "Hallstream può anche inviare la partita a un altro server RTMP, per esempio Facebook o Twitch. Titolo e miniatura si impostano su quel servizio."
   },
   "privacy": {
     "title": "Privacy",

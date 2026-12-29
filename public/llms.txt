@@ -29,6 +29,7 @@ Hallstream is early. It scores basketball, futsal, handball, volleyball and socc
 
 - [Home](https://hallstream.com/): what Hallstream does, where the score comes from, the five on-air looks and a game-day running order.
 - [Supported consoles](https://hallstream.com/guides/supported-consoles/): which scoreboards Hallstream reads, console by console, with each one's status.
+- [Scoreboard on a YouTube live stream](https://hallstream.com/guides/scoreboard-on-youtube/): what you need, the steps and what the phone scorer records for each sport.
 - [Stramatel scoreboard in OBS](https://hallstream.com/guides/stramatel-obs/): the steps from a Stramatel console and Stream Box to the score in OBS.
 - [Privacy](https://hallstream.com/privacy/): what the site and the app collect.
 - [Hallstream vs SL Live Stream](https://hallstream.com/vs/sl-live-stream/): Hallstream next to Stramatel's own Android streaming app, fact by fact, with sources.

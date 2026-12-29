@@ -1,0 +1,8 @@
+---
+import ScoreOnYoutube from "@/views/ScoreOnYoutube.astro";
+import { langPaths } from "@/i18n";
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+---
+
+<ScoreOnYoutube lang={lang} />

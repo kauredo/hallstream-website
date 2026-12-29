@@ -57,6 +57,7 @@
       "vsSl": "Hallstream vs. SL Live Stream",
       "cameras": "Streamen mit zwei oder drei Kameras",
       "stramatel": "Stramatel-Anzeigetafel in OBS",
+      "youtube": "Spielstand im YouTube-Livestream",
       "language": "Sprache",
       "licence": "Hallstream ist kostenlos und Open Source, unter AGPL-3.0."
     }
@@ -229,7 +230,7 @@
       { "h": "Zählung meldet „Bluetooth aus“", "p": ["Klicken Sie auf <b>Bluetooth-Einstellungen öffnen</b> und schalten Sie Bluetooth ein. Unter Linux schalten Sie es in den Systemeinstellungen ein."] },
       { "h": "Der Spielstand bewegt sich nie", "p": ["Prüfen Sie, dass in <b>Zählung</b> <b>Das Bedienpult, über die Stream Box</b> gewählt ist und kein Handy, und dass der <b>Demomodus</b> in <b>Einstellungen</b> aus ist.", "Schalten Sie dann in <b>Zählung</b> <b>Bedienpult aufnehmen</b> ein und hängen Sie die Datei an Ihre Meldung."] },
       { "h": "Die Grafik erscheint nicht in OBS", "p": ["Drücke <b>Reparieren</b> oben unter „Bildschirme“ oder <b>OBS einrichten</b> in den Einstellungen. Das korrigiert Adresse und Port der Quelle und legt sie über die Kamera."] },
-      { "h": "Immer noch kein Spielstand? Nehmen Sie ein Handy", "p": ["Um auf dem Handy zu zählen, schalte zuerst den Handyzugang unter Einstellungen > Handy ein und starte das Programm neu.", "Wählen Sie dann in <b>Zählung</b> <b>Ein Handy, von Hand</b> und scannen Sie den QR-Code mit dem Handy."] }
+      { "h": "Immer noch kein Spielstand? Nehmen Sie ein Handy", "p": ["Um auf dem Handy zu zählen, öffnen Sie zuerst <b>Einstellungen</b>, dort <b>Handy</b>, aktivieren <b>Handy erlauben</b>, wählen eine 4-stellige PIN, klicken auf <b>Einstellungen speichern</b> und starten das Programm neu.", "Wählen Sie dann in <b>Zählung</b> <b>Ein Handy, von Hand</b>, scannen Sie den QR-Code mit dem Handy und geben Sie die PIN ein."] }
     ],
     "report": "Problem auf GitHub melden",
     "otherH2": "Weitere Möglichkeiten",
@@ -237,6 +238,47 @@
     "otherSports": "Futsal, Handball, Volleyball und Fußball sind am Bedienpult ungetestet. Spielen Sie eine dieser Sportarten, nehmen Sie ein Spiel auf.",
     "noBox": "Keine Stream Box? Führen Sie den Spielstand auf einem Handy am Kampfgericht.",
     "noBoxLink": "Woher der Spielstand kommt"
+  },
+  "youtube": {
+    "title": "Spielstand im YouTube-Livestream: so geht’s",
+    "ogTitle": "Spielstand auf YouTube",
+    "h1": "So zeigen Sie den Spielstand im YouTube-Livestream",
+    "description": "Zeigen Sie den Spielstand im YouTube-Livestream Ihres Vereins mit Hallstream und OBS, beide kostenlos. Er kommt vom Handy oder von einem unterstützten Pult.",
+    "answer": "Hallstream ist eine kostenlose Open-Source-App, die den Spielstand im YouTube-Livestream Ihres Vereins anzeigt. Sie läuft auf einem Computer in der Halle, zeichnet den Spielstand in OBS, das ebenfalls kostenlos ist, über das Kamerabild und legt den YouTube-Livestream an. Der Spielstand kommt von einem Handy am Kampfgericht, für Basketball, Futsal, Handball, Volleyball und Fußball, oder von einem unterstützten Bedienpult. An einem echten Pult wurde nur Basketball mit einer Stramatel-Anlage getestet. Hallstream selbst wurde noch in keinem echten Spiel eingesetzt. Die Zählseite für das Handy ist neu und wurde noch in keinem Spiel genutzt.",
+    "checked": "Am 28. Dezember 2026 mit der App abgeglichen.",
+    "needH2": "Was Sie brauchen und was es kostet",
+    "need": [
+      "Einen Computer in der Halle mit Windows 10 oder neuer, macOS 13 oder neuer oder 64-Bit-Linux.",
+      "OBS Studio 31 oder neuer. Zum Filmen mit DroidCam unter Windows installieren Sie OBS 32 oder neuer, das verlangt das aktuelle DroidCam-Plugin.",
+      "Eine Kamera: ein Handy oder Tablet mit DroidCam, den Browser eines Handys über VDO.Ninja oder unter Windows eine Webcam oder Capture-Karte. VDO.Ninja braucht Internet.",
+      "Zum Zählen von Hand ein Handy im selben WLAN wie der Computer.",
+      "Einen YouTube-Kanal, der live streamen kann. YouTube verlangt, dass der Kanal bestätigt ist und in den letzten 90 Tagen keine Einschränkungen für Livestreams hatte. Beim ersten Mal kann das Freischalten bis zu 24 Stunden dauern.",
+      "Internet in der Halle, um den Stream zu senden.",
+      "Hallstream und OBS kosten nichts, und für Hallstream braucht man kein Konto. Die kostenlose Version von DroidCam endet bei 480p, für HD braucht es das kostenpflichtige DroidCam Pro."
+    ],
+    "language": "Hallstream öffnet sich auf Portugiesisch. Öffnen Sie <b>Definições</b> und wählen Sie unter <b>Idioma</b> <b>Deutsch</b>.",
+    "phone": "Um auf dem Handy zu zählen, öffnen Sie <b>Einstellungen</b>, dort <b>Handy</b>, aktivieren <b>Handy erlauben</b>, wählen eine 4-stellige PIN und klicken auf <b>Einstellungen speichern</b>.",
+    "restart": "Schließen Sie Hallstream über das Menü seines Symbols (neben der Uhr unter Windows, in der Menüleiste am Mac) mit <b>Beenden</b> und öffnen Sie es wieder. Den Browser-Tab zu schließen reicht nicht.",
+    "wizard": "Klicken Sie in <b>Einstellungen</b> unter <b>Ersteinrichtung</b> auf <b>Starten</b> und folgen Sie den Schritten.",
+    "squad": "Geben Sie in <b>Kader</b> unter <b>Neue Altersklasse</b> die Altersklasse Ihrer Mannschaft ein und klicken Sie auf <b>Erstellen</b>.",
+    "test": "Klicken Sie vor einem echten Spiel in <b>Bildschirme</b> auf <b>Teststream</b>. Diesen Stream sieht nur das Konto des Kanals. Zum Beenden klicken Sie auf <b>Test beenden</b>.",
+    "computer": "Schalten Sie den Computer ein und öffnen Sie Hallstream. Öffnen Sie auf dem filmenden Handy oder Tablet DroidCam oder den VDO.Ninja-Link.",
+    "pick": "Wählen Sie in <b>Spiel</b> die Altersklasse, tragen Sie den Gegner ein und klicken Sie auf <b>Spiel speichern</b>.",
+    "qr": "Wählen Sie in <b>Zählung</b> die Option <b>Ein Handy, von Hand</b>. Scannen Sie den QR-Code mit dem Handy am Kampfgericht, geben Sie die PIN ein und drehen Sie das Handy quer.",
+    "ready": "Warten Sie in <b>Bildschirme</b> auf <b>OBS Bereit</b> und <b>Manuelles Zählen Verbunden</b>.",
+    "go": "Sobald dort <b>Bereit zum Streamen</b> steht, klicken Sie auf <b>Stream starten</b>. Fehlt etwas, sagt die Liste darunter, was.",
+    "unlisted": "Ist YouTube in Hallstream verbunden, wird das Video danach auf „nicht gelistet“ gestellt.",
+    "sportsH2": "Was das Handy je Sportart erfasst",
+    "sportsIntro": "Jede Sportart hat den Stand beider Teams und die Taste <b>Rückgängig</b>. Der Rest hängt von der Sportart ab.",
+    "sports": [
+      "Ein, zwei oder drei Punkte auf einmal, Teamfouls, Auszeiten (2 in der ersten Halbzeit, 3 in der zweiten und 1 je Verlängerung), Viertel, Verlängerung und eine rückwärts laufende Spieluhr. Ab dem fünften Teamfoul im Viertel zeigt der Stream den Bonus an.",
+      "Tore, Teamfouls je Halbzeit, eine Auszeit pro Team und Halbzeit, Verlängerung und zwei Halbzeiten zu 20 Minuten mit rückwärts laufender Uhr. Ab dem sechsten Foul zeigt der Stream den Freistoß an.",
+      "Tore, zwei Halbzeiten zu 30 Minuten mit vorwärts laufender Uhr, Verlängerung, Auszeiten und Zwei-Minuten-Strafen mit der Trikotnummer.",
+      "Punkte, Sätze, Aufschlagrecht und Auszeiten (zwei pro Team und Satz). Es gibt keine Uhr. Hat ein Team den Satz gewonnen, klickt der Anschreiber auf <b>Nächster Satz</b>.",
+      "Tore, zwei Halbzeiten zu 45 Minuten mit vorwärts laufender Uhr, Nachspielzeit, Gelbe und Rote Karten mit Trikotnummer, Wechsel und Spielende."
+    ],
+    "elseH2": "Wohin Sie sonst streamen können",
+    "elsewhere": "Hallstream kann das Spiel auch an einen anderen RTMP-Server senden, etwa Facebook oder Twitch. Titel und Vorschaubild legen Sie bei diesem Dienst fest."
   },
   "privacy": {
     "title": "Datenschutz",
