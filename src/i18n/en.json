@@ -24,7 +24,7 @@
       "notWindows": "Hallstream runs on Windows. macOS and Linux builds are coming.",
       "windows": "Windows",
       "other": "Also for",
-      "later": "On a Mac or Linux, USB and capture-card cameras come later. DroidCam and phones through VDO.Ninja work. The Stramatel Stream Box over Bluetooth is tested on Windows; macOS and Linux are untested.",
+      "later": "On a Mac or Linux, USB and capture-card cameras come later. DroidCam and phones through VDO.Ninja work. The Stramatel Stream Box over Bluetooth is untested on macOS and Linux.",
       "macos": {
         "button": "Download for Mac",
         "label": "Mac (Intel and Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Supported consoles",
       "vsSl": "Hallstream vs SL Live Stream",
       "cameras": "Streaming with two or three cameras",
+      "stramatel": "Stramatel scoreboard in OBS",
       "language": "Language",
       "licence": "Hallstream is free and open source, under AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: stream your club’s home games to YouTube",
     "description": "A free, open-source app for Windows, Mac and Linux, for basketball, futsal, handball, volleyball and soccer clubs. It reads the score from the hall’s Stramatel, Daktronics or Bodet console or from a phone, puts it on the stream in your club’s colours, and sets up OBS and YouTube.",
     "h1": "Your club’s home games, live on YouTube.",
-    "coverAlt": "Hallstream on air: the Classic score bug and a player lower third over a basketball court",
-    "coverCaption": "On air with the Classic look: the score bug, and a lower third for the player who just scored.",
+    "coverAlt": "Hallstream graphics: the Classic score bug and a player lower third over a basketball court",
+    "coverCaption": "The Classic look: the score bug and a player lower third.",
     "lede": "One person runs it on the hall’s PC. It reads the score from your scoreboard console, draws the graphics in your club’s colours, and sets up OBS and the YouTube broadcast. There’s no account to make, and no tracking.",
     "source": {
       "h2": "Where the score comes from",
@@ -120,7 +121,7 @@
       "intro": "A home game with a 19:00 tip-off, as one volunteer runs it from the hall’s PC.",
       "steps": [
         ["The week before", "Install", "Download Hallstream onto the PC in the hall and open it. Try demo mode once, so the panel is familiar on the night."],
-        ["18:15", "Connect OBS", "Turn on obs-websocket. Hallstream builds a scene for each camera, with the overlay on top."],
+        ["18:15", "Connect OBS", "Press Set up OBS. Hallstream builds a scene for each camera, with the overlay on top."],
         ["18:30", "Pick the game", "Choose tonight’s fixture from your list, typed in, imported or pulled from the federation."],
         ["18:55", "Go live", "Hallstream creates the YouTube broadcast. Put the opener on screen while the teams warm up."]
       ],
@@ -137,13 +138,13 @@
   "consoles": {
     "title": "Supported consoles: which scoreboards Hallstream reads",
     "ogTitle": "Supported consoles",
-    "description": "Hallstream reads Stramatel scoreboards through the Stramatel Stream Box over Bluetooth, tested on real basketball games only, and Daktronics and Bodet consoles over a serial cable, untested. Any hall can keep the score of all five sports on a phone instead.",
+    "description": "Hallstream reads Stramatel scoreboards through the Stramatel Stream Box over Bluetooth, tested on basketball only, and Daktronics and Bodet consoles over a serial cable, untested. Any hall can keep the score of all five sports on a phone instead.",
     "crumbHome": "Hallstream",
     "crumbGuides": "Guides",
     "crumbLabel": "Breadcrumb",
     "h1": "Supported consoles",
-    "answer": "Hallstream reads the score, clock, fouls and timeouts from Stramatel scoreboards through the Stramatel Stream Box, over Bluetooth, and that is tested on real basketball games. A hall without a supported console can keep the score on a phone at the scorer’s table instead; that page is new and has not been used at a game yet. It covers basketball, futsal, handball, volleyball and soccer. On the console, only basketball is tested. Futsal, handball, volleyball and soccer stay untested until someone records a real game. Hallstream also reads a Daktronics All Sport 5000 (basketball, volleyball) and a Bodet Scorepad (basketball, handball) on a serial RS-232 cable; those codes come from the manuals and no real console has been read yet. Fair-Play is wanted.",
-    "checked": "Last checked 27 November 2026.",
+    "answer": "Hallstream reads the score, clock, fouls and timeouts from Stramatel scoreboards through the Stramatel Stream Box, over Bluetooth. The console reading comes from an older tool built for one basketball club, and Hallstream itself has not been used at a real game yet. A hall without a supported console can keep the score on a phone at the scorer’s table instead; that page is new and has not been used at a game yet. It covers basketball, futsal, handball, volleyball and soccer. On the console, only basketball is tested. Futsal, handball, volleyball and soccer on the console are untested. Hallstream also reads a Daktronics All Sport 5000 (basketball, volleyball) and a Bodet Scorepad (basketball, handball) on a serial RS-232 cable; those codes come from the manuals and no real console has been read yet. Fair-Play is wanted.",
+    "checked": "Last checked 28 December 2026.",
     "tableH2": "Console by console",
     "cols": ["Console", "Connection", "Sports", "Status"],
     "rows": [
@@ -155,7 +156,7 @@
       ["Any console, or none: a phone at the scorer’s table, on the scoring page", "The phone’s browser", "Basketball, futsal, handball, volleyball, soccer", "new"]
     ],
     "status": {
-      "tested": "Tested on real games",
+      "tested": "Tested",
       "ready": "Codes read, needs a recorded game",
       "new": "New, not used at a game yet",
       "wanted": "Wanted, not started"
@@ -164,23 +165,78 @@
     "sportsIntro": "The phone scorer works for all five sports. Only basketball has been tested on a console. Help wanted: record a game for any other sport and open an issue.",
     "sportsCols": ["Sport", "Phone scorer", "Stramatel console", "Cable console"],
     "sportsRows": [
-      ["Basketball", "Yes", "Tested on real games", "Daktronics, Bodet: codes read, untested"],
+      ["Basketball", "Yes", "Tested", "Daktronics, Bodet: codes read, untested"],
       ["Futsal", "Yes", "Untested. Help wanted: record a game.", "No layout yet"],
       ["Handball", "Yes", "Codes read, untested. Help wanted: record a game.", "Bodet: codes read, untested"],
       ["Volleyball", "Yes", "Codes read, untested. Help wanted: record a game.", "Daktronics: codes read, untested"],
       ["Soccer", "Yes", "Untested. Help wanted: record a game.", "Phone only"]
     ],
     "missingH2": "Your console isn’t listed?",
-    "missing": "Hallstream learns a console by reading what it sends during a game. To add one, a contributor needs to know the make, the model and how it connects, and later a recording of a real session to test the decoder against. “Record the console”, on the app’s Scoring tab, saves a session from the Stream Box or the cable; attach the file to an issue with the details below. Futsal, handball, volleyball and soccer on the console each need one recorded game before they count as tested.",
+    "missing": "Hallstream learns a console by reading what it sends during a game. To add one, a contributor needs to know the make, the model and how it connects, and later a recording of a real session to test the decoder against. “Record the console”, on the app’s Scoring tab, saves a session from the Stream Box or the cable; attach the file to an issue with the details below. A recorded game of futsal, handball, volleyball or soccer on the console would help test them.",
     "stepsBefore": "Open an issue on",
     "stepsLink": "GitHub",
     "stepsAfter": "with the console’s make and model.",
     "steps": [
       "Say how it connects (Bluetooth, serial, or a box in between) and which sports your hall runs on it.",
-      "Later, once capture mode ships, record one game and attach the file to the issue."
+      "If it connects through the Stream Box, or the app already reads it over the cable, record one game with Record the console and attach the file. Otherwise the issue is enough to start."
     ],
     "relatedH2": "Related guides",
-    "relatedScore": "Where the score comes from: console or phone"
+    "relatedScore": "Where the score comes from: console or phone",
+    "relatedStramatel": "How to get a Stramatel scoreboard into OBS"
+  },
+  "stramatel": {
+    "title": "Stramatel scoreboard in OBS: steps for game night",
+    "ogTitle": "Stramatel in OBS",
+    "description": "Put a Stramatel console’s score into OBS with Hallstream, free and open source, through the Stramatel Stream Box over Bluetooth.",
+    "h1": "Stramatel scoreboard in OBS",
+    "answer": "Hallstream, a free and open-source app, reads the score, clock, fouls and timeouts from a Stramatel console through the Stramatel Stream Box, over Bluetooth, and draws them in OBS. It cannot read the console without the box. Only basketball is tested. The console reading comes from an older tool built for one basketball club, and Hallstream itself has not been used at a real game yet.",
+    "checked": "Checked against the app on 28 December 2026.",
+    "needH2": "What you need",
+    "need": [
+      "A Stramatel console and the Stramatel Stream Box, which you buy from Stramatel.",
+      "A computer with Bluetooth. On a PC, Hallstream needs Windows 10 or later. The box is untested on macOS and Linux.",
+      "OBS Studio 31 or later.",
+      "A camera: a phone or tablet with DroidCam, a phone’s browser through VDO.Ninja or, on Windows, a webcam or capture card."
+    ],
+    "onceH2": "Before the first game",
+    "once": [
+      "At <code>youtube.com/features</code>, turn on live streams. The first time, YouTube can take up to 24 hours.",
+      "Install OBS Studio. If a phone or tablet will film, install DroidCam on the computer and on that device. Then close OBS.",
+      "Download Hallstream for the hall’s computer from",
+      ["On Windows, unzip it to <code>C:\\Hallstream</code> and open <code>Hallstream.exe</code>. If Windows warns that the publisher is unknown, click <b>More info</b>, then <b>Run anyway</b>.", "On a Mac, drag Hallstream into Applications and open it from there.", "On Linux, extract it and run <code>Hallstream/Hallstream</code>."],
+      "Close SL Live Stream on every phone and tablet.",
+      "Turn on the scoreboard console. In Hallstream, open <b>Scoring</b> and wait for <b>Connected</b>. If it does not connect, press <b>Try</b> on the device marked <b>Likely</b>.",
+      "Open <b>Screens</b>. Where it says <b>First-time setup is missing</b>, press <b>Start</b> and follow the steps.",
+      "At the OBS step, press <b>Set up OBS</b>.",
+      ["At <b>Destination</b>, choose YouTube and press <b>Connect to YouTube</b>, with the account that manages the club’s channel.", "Not using YouTube? For another server, choose <b>Another service (RTMP)</b>, enter the server and stream key, and press <b>Save the destination</b>."]
+    ],
+    "gameH2": "On game day",
+    "game": [
+      "Close SL Live Stream on every phone and tablet.",
+      "Turn on the scoreboard console and the computer, then open Hallstream. Open DroidCam on the tablet if it is your camera.",
+      "In <b>Screens</b>, wait for <b>Box Connected</b> and <b>OBS Ready</b>, both in green. If <b>Repair</b> appears, press it.",
+      "In <b>Game</b>, choose today’s game.",
+      "Back in <b>Screens</b>, when it says <b>Ready to stream</b>, press <b>Start stream</b>. If something is missing, the list below says what.",
+      "Check that the score on screen matches the console.",
+      "After the game, press <b>End stream</b> in <b>Screens</b> and confirm."
+    ],
+    "obsH2": "What appears in OBS",
+    "obs": "<b>Set up OBS</b> adds a browser source on top of each camera. You do not have to add it by hand. If port 8765 is taken, Hallstream uses another one. Press <b>Repair</b> to update OBS.",
+    "obsRows": ["Source", "Address", "Size"],
+    "troubleH2": "If the score does not show",
+    "trouble": [
+      { "h": "The box won’t connect", "p": ["The box only accepts one connection. Close SL Live Stream everywhere, then press <b>Try</b> again in <b>Scoring</b>.", "If no device is marked <b>Likely</b>, put the computer next to the box and try the ones with the strongest signal.", "If the box never connects, attach <code>dados/bluetooth.log</code> to your report. It lists what the computer heard."] },
+      { "h": "Scoring says “Bluetooth off”", "p": ["Press <b>Open Bluetooth settings</b> and turn Bluetooth on. On Linux, turn it on in the system settings."] },
+      { "h": "The score never moves", "p": ["Check that <b>Scoring</b> is set to <b>The console, through the Stream Box</b> and not to a phone, and that <b>Demo mode</b> is off in <b>Settings</b>.", "Then turn on <b>Record the console</b> in <b>Scoring</b> and attach the file to your report."] },
+      { "h": "The graphics don’t show in OBS", "p": ["Press <b>Repair</b>, at the top of Screens, or <b>Set up OBS</b>, in Settings. It fixes the source’s address and port, and puts it above the camera."] },
+      { "h": "Still no score? Use a phone", "p": ["To keep score on a phone, first turn on phone access in Settings > Phone and restart the program.", "Then, in <b>Scoring</b>, choose <b>One phone, by hand</b> and scan the QR code with the phone."] }
+    ],
+    "report": "Report a problem on GitHub",
+    "otherH2": "Other ways to use it",
+    "textFiles": "Hallstream also writes the values to text files in its dados/score folder (on a Mac, ~/Library/Application Support/Hallstream/dados/score), so you can point OBS text sources at them:",
+    "otherSports": "Futsal, handball, volleyball and soccer on the console are untested. If you play one of these, record a game.",
+    "noBox": "No Stream Box? Keep the score on a phone at the scorer’s table instead.",
+    "noBoxLink": "Where the score comes from"
   },
   "privacy": {
     "title": "Privacy",

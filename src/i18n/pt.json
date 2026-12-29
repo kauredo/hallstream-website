@@ -24,7 +24,7 @@
       "notWindows": "O Hallstream funciona em Windows. As versões para macOS e Linux estão a caminho.",
       "windows": "Windows",
       "other": "Também para",
-      "later": "No Mac e no Linux, as câmaras USB e as placas de captura chegam mais tarde. O DroidCam e os telemóveis pelo VDO.Ninja funcionam. A Stramatel Stream Box por Bluetooth foi testada no Windows; no macOS e no Linux ainda não.",
+      "later": "No Mac e no Linux, as câmaras USB e as placas de captura chegam mais tarde. O DroidCam e os telemóveis pelo VDO.Ninja funcionam. A Stramatel Stream Box por Bluetooth está por testar no macOS e no Linux.",
       "macos": {
         "button": "Descarregar para Mac",
         "label": "Mac (Intel e Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Consolas compatíveis",
       "vsSl": "Hallstream vs SL Live Stream (em inglês)",
       "cameras": "Transmitir com duas ou três câmaras",
+      "stramatel": "Placard Stramatel no OBS",
       "language": "Língua",
       "licence": "O Hallstream é grátis e de código aberto, com licença AGPL-3.0."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: os jogos em casa do seu clube no YouTube",
     "description": "Uma aplicação grátis e de código aberto para Windows, Mac e Linux, para clubes de basquetebol, futsal, andebol, voleibol e futebol. Lê o resultado da consola Stramatel, Daktronics ou Bodet do pavilhão ou de um telemóvel, põe-no na transmissão com as cores do clube e prepara o OBS e o YouTube.",
     "h1": "Os jogos em casa do seu clube, em direto no YouTube.",
-    "coverAlt": "O Hallstream no ar: o marcador Clássico e o rodapé de um jogador sobre um campo de basquetebol",
-    "coverCaption": "No ar com o estilo Clássico: o marcador e o rodapé do jogador que acabou de marcar.",
+    "coverAlt": "Grafismos do Hallstream: o marcador Clássico e o rodapé de um jogador sobre um campo de basquetebol",
+    "coverCaption": "O estilo Clássico: o marcador e o rodapé de um jogador.",
     "lede": "Uma pessoa trata de tudo no computador do pavilhão. O Hallstream lê o resultado da consola do marcador, desenha o grafismo com as cores do clube e prepara o OBS e o direto no YouTube. Não é preciso criar conta e não há rastreio.",
     "source": {
       "h2": "De onde vem o resultado",
@@ -120,7 +121,7 @@
       "intro": "Um jogo em casa com início às 19:00, como um voluntário o faz no computador do pavilhão.",
       "steps": [
         ["Na semana anterior", "Instalar", "Descarregue o Hallstream para o computador do pavilhão e abra-o. Experimente o modo demonstração uma vez, para conhecer o painel antes do dia."],
-        ["18:15", "Ligar o OBS", "Ligue o obs‑websocket. O Hallstream monta uma cena por câmara, com o grafismo por cima."],
+        ["18:15", "Ligar o OBS", "Carregue em «Configurar OBS». O Hallstream monta uma cena por câmara, com o grafismo por cima."],
         ["18:30", "Escolher o jogo", "Escolha o jogo de hoje na sua lista, escrito à mão, importado ou trazido da federação."],
         ["18:55", "Entrar em direto", "O Hallstream cria o direto no YouTube. Ponha a abertura no ecrã enquanto as equipas aquecem."]
       ],
@@ -137,13 +138,13 @@
   "consoles": {
     "title": "Consolas compatíveis: que placards o Hallstream lê",
     "ogTitle": "Consolas compatíveis",
-    "description": "O Hallstream lê os placards Stramatel através da Stramatel Stream Box, por Bluetooth, testado só em jogos de basquetebol a sério, e as consolas Daktronics e Bodet por um cabo série, por testar. Qualquer pavilhão pode marcar o resultado das cinco modalidades num telemóvel.",
+    "description": "O Hallstream lê os placards Stramatel através da Stramatel Stream Box, por Bluetooth, testado só em basquetebol, e as consolas Daktronics e Bodet por um cabo série, por testar. Qualquer pavilhão pode marcar o resultado das cinco modalidades num telemóvel.",
     "crumbHome": "Hallstream",
     "crumbGuides": "Guias",
     "crumbLabel": "Caminho até esta página",
     "h1": "Consolas compatíveis",
-    "answer": "O Hallstream lê o resultado, o relógio, as faltas e os descontos de tempo dos placards Stramatel através da Stramatel Stream Box, por Bluetooth, e isso está testado em jogos de basquetebol a sério. Um pavilhão sem consola compatível pode marcar o resultado num telemóvel na mesa de marcação; essa página é nova e ainda não foi usada num jogo. Serve basquetebol, futsal, andebol, voleibol e futebol. Na consola, só o basquetebol está testado. O futsal, o andebol, o voleibol e o futebol ficam por testar até alguém gravar um jogo a sério. O Hallstream também lê uma Daktronics All Sport 5000 (basquetebol, voleibol) e uma Bodet Scorepad (basquetebol, andebol) por um cabo série RS-232; esses códigos vêm dos manuais e ainda não se leu nenhuma consola a sério. A Fair-Play está pedida.",
-    "checked": "Verificado a 27 de novembro de 2026.",
+    "answer": "O Hallstream lê o resultado, o relógio, as faltas e os descontos de tempo dos placards Stramatel através da Stramatel Stream Box, por Bluetooth. A leitura da consola vem de uma ferramenta anterior, feita para um clube de basquetebol, e o próprio Hallstream ainda não foi usado num jogo a sério. Um pavilhão sem consola compatível pode marcar o resultado num telemóvel na mesa de marcação; essa página é nova e ainda não foi usada num jogo. Serve basquetebol, futsal, andebol, voleibol e futebol. Na consola, só o basquetebol está testado. O futsal, o andebol, o voleibol e o futebol na consola estão por testar. O Hallstream também lê uma Daktronics All Sport 5000 (basquetebol, voleibol) e uma Bodet Scorepad (basquetebol, andebol) por um cabo série RS-232; esses códigos vêm dos manuais e ainda não se leu nenhuma consola a sério. A Fair-Play está pedida.",
+    "checked": "Verificado a 28 de dezembro de 2026.",
     "tableH2": "Consola a consola",
     "cols": ["Consola", "Ligação", "Modalidades", "Estado"],
     "rows": [
@@ -155,7 +156,7 @@
       ["Qualquer consola, ou nenhuma: um telemóvel na mesa de marcação, na página de marcação", "O browser do telemóvel", "Basquetebol, futsal, andebol, voleibol, futebol", "new"]
     ],
     "status": {
-      "tested": "Testado em jogos a sério",
+      "tested": "Testado",
       "ready": "Códigos lidos, falta um jogo gravado",
       "new": "Nova, ainda não usada num jogo",
       "wanted": "Pedido, ainda não começado"
@@ -164,23 +165,78 @@
     "sportsIntro": "A marcação pelo telemóvel serve as cinco modalidades. Só o basquetebol foi testado numa consola. Precisamos de ajuda: grave um jogo de outra modalidade e abra um pedido no GitHub.",
     "sportsCols": ["Modalidade", "Marcação pelo telemóvel", "Consola Stramatel", "Consola por cabo"],
     "sportsRows": [
-      ["Basquetebol", "Sim", "Testada em jogos a sério", "Daktronics, Bodet: códigos lidos, por testar"],
+      ["Basquetebol", "Sim", "Testada", "Daktronics, Bodet: códigos lidos, por testar"],
       ["Futsal", "Sim", "Por testar. Precisamos de ajuda: grave um jogo.", "Ainda sem códigos"],
       ["Andebol", "Sim", "Códigos lidos, por testar. Precisamos de ajuda: grave um jogo.", "Bodet: códigos lidos, por testar"],
       ["Voleibol", "Sim", "Códigos lidos, por testar. Precisamos de ajuda: grave um jogo.", "Daktronics: códigos lidos, por testar"],
       ["Futebol", "Sim", "Por testar. Precisamos de ajuda: grave um jogo.", "Só pelo telemóvel"]
     ],
     "missingH2": "A sua consola não está na lista?",
-    "missing": "O Hallstream aprende uma consola lendo o que ela envia durante um jogo. Para acrescentar uma, quem contribui precisa de saber a marca, o modelo e como se liga, e mais tarde de uma gravação de uma sessão real para testar o descodificador. «Gravar a consola», no separador Marcação da aplicação, grava uma sessão da Stream Box ou do cabo; junte o ficheiro a um pedido com os dados abaixo. O futsal, o andebol, o voleibol e o futebol na consola precisam cada um de um jogo gravado antes de contarem como testados.",
+    "missing": "O Hallstream aprende uma consola lendo o que ela envia durante um jogo. Para acrescentar uma, quem contribui precisa de saber a marca, o modelo e como se liga, e mais tarde de uma gravação de uma sessão real para testar o descodificador. «Gravar a consola», no separador Marcação da aplicação, grava uma sessão da Stream Box ou do cabo; junte o ficheiro a um pedido com os dados abaixo. Um jogo gravado de futsal, andebol, voleibol ou futebol na consola ajudaria a testá-los.",
     "stepsBefore": "Abra um pedido no",
     "stepsLink": "GitHub",
     "stepsAfter": "com a marca e o modelo da consola.",
     "steps": [
       "Diga como se liga (Bluetooth, porta série, ou uma caixa pelo meio) e que modalidades o seu pavilhão usa nela.",
-      "Mais tarde, quando o modo de captura sair, grave um jogo e junte o ficheiro ao pedido."
+      "Se ligar pela Stream Box, ou se a aplicação já a ler pelo cabo, grave um jogo com «Gravar a consola» e junte o ficheiro ao pedido. Se não, o pedido chega para começar."
     ],
     "relatedH2": "Guias relacionados",
-    "relatedScore": "De onde vem o resultado: consola ou telemóvel"
+    "relatedScore": "De onde vem o resultado: consola ou telemóvel",
+    "relatedStramatel": "Como pôr um placard Stramatel no OBS"
+  },
+  "stramatel": {
+    "title": "Placard Stramatel no OBS: passos para o dia do jogo",
+    "ogTitle": "Stramatel no OBS",
+    "description": "Ponha o resultado de uma consola Stramatel no OBS com o Hallstream, grátis e de código aberto, pela Stramatel Stream Box e Bluetooth.",
+    "h1": "Placard Stramatel no OBS",
+    "answer": "O Hallstream, uma aplicação grátis e de código aberto, lê o resultado, o relógio, as faltas e os descontos de tempo de uma consola Stramatel através da Stramatel Stream Box, por Bluetooth, e mostra-os no OBS. Sem a caixa não lê a consola. Só o basquetebol está testado. A leitura da consola vem de uma ferramenta anterior, feita para um clube de basquetebol, e o próprio Hallstream ainda não foi usado num jogo a sério.",
+    "checked": "Confirmado na aplicação a 28 de dezembro de 2026.",
+    "needH2": "O que é preciso",
+    "need": [
+      "Uma consola Stramatel e a Stramatel Stream Box, que se compra à Stramatel.",
+      "Um computador com Bluetooth. Num PC, o Hallstream precisa do Windows 10 ou mais recente. A caixa está por testar em macOS e Linux.",
+      "OBS Studio 31 ou mais recente.",
+      "Uma câmara: um telemóvel ou tablet com o DroidCam, o browser de um telemóvel pelo VDO.Ninja ou, no Windows, uma webcam ou placa de captura."
+    ],
+    "onceH2": "Antes do primeiro jogo",
+    "once": [
+      "Em <code>youtube.com/features</code>, ligue os diretos. Na primeira vez, o YouTube pode demorar até 24 horas.",
+      "Instale o OBS Studio. Se for um telemóvel ou tablet a filmar, instale o DroidCam no computador e nesse aparelho. Depois feche o OBS.",
+      "Descarregue o Hallstream para o computador do pavilhão em",
+      ["No Windows, descomprima-o para <code>C:\\Hallstream</code> e abra o <code>Hallstream.exe</code>. Se o Windows avisar que o editor é desconhecido, clique em <b>Mais informações</b> e depois em <b>Executar mesmo assim</b>.", "No Mac, arraste o Hallstream para as Aplicações e abra-o a partir de lá.", "No Linux, extraia-o e execute <code>Hallstream/Hallstream</code>."],
+      "Feche o SL Live Stream em todos os telemóveis e tablets.",
+      "Ligue a consola do placard. No Hallstream, abra <b>Marcação</b> e espere por <b>Ligada</b>. Se não ligar, carregue em <b>Experimentar</b> no dispositivo marcado como <b>Provável</b>.",
+      "Abra <b>Ecrãs</b>. Onde diz <b>Falta a configuração inicial</b>, carregue em <b>Começar</b> e siga os passos.",
+      "No passo do OBS, carregue em <b>Configurar OBS</b>.",
+      ["Em <b>Destino</b>, escolha YouTube e carregue em <b>Ligar ao YouTube</b>, com a conta que gere o canal do clube.", "Não usa o YouTube? Para outro servidor, escolha <b>Outro serviço (RTMP)</b>, escreva o servidor e a chave de transmissão e carregue em <b>Guardar o destino</b>."]
+    ],
+    "gameH2": "No dia do jogo",
+    "game": [
+      "Feche o SL Live Stream em todos os telemóveis e tablets.",
+      "Ligue a consola do placard e o computador e abra o Hallstream. Abra o DroidCam no tablet, se for essa a câmara.",
+      "Em <b>Ecrãs</b>, espere por <b>Caixa Ligado</b> e <b>OBS Pronto</b>, ambos a verde. Se aparecer <b>Reparar</b>, carregue.",
+      "Em <b>Jogo</b>, escolha o jogo de hoje.",
+      "De volta a <b>Ecrãs</b>, quando disser <b>Pronto para transmitir</b>, carregue em <b>Iniciar transmissão</b>. Se faltar alguma coisa, a lista por baixo diz o quê.",
+      "Confirme que o resultado no ecrã é igual ao da consola.",
+      "No fim do jogo, carregue em <b>Terminar transmissão</b> em <b>Ecrãs</b> e confirme."
+    ],
+    "obsH2": "O que aparece no OBS",
+    "obs": "O botão <b>Configurar OBS</b> acrescenta uma fonte de browser por cima de cada câmara. Não é preciso criá-la à mão. Se a porta 8765 estiver ocupada, o Hallstream usa outra. Carregue em <b>Reparar</b> para atualizar o OBS.",
+    "obsRows": ["Fonte", "Endereço", "Tamanho"],
+    "troubleH2": "Se o resultado não aparecer",
+    "trouble": [
+      { "h": "A caixa não liga", "p": ["A caixa só aceita uma ligação. Feche o SL Live Stream em todo o lado e volte a carregar em <b>Experimentar</b> em <b>Marcação</b>.", "Se nenhum dispositivo estiver marcado como <b>Provável</b>, encoste o computador à caixa e experimente os de sinal mais forte.", "Se a caixa nunca ligar, junte o ficheiro <code>dados/bluetooth.log</code> ao pedido. Tem o que o computador ouviu."] },
+      { "h": "A Marcação diz «Bluetooth desligado»", "p": ["Carregue em <b>Abrir definições de Bluetooth</b> e ligue o Bluetooth. No Linux, ligue-o nas definições do sistema."] },
+      { "h": "O resultado nunca mexe", "p": ["Confirme que em <b>Marcação</b> está escolhido <b>A consola, pela Stream Box</b> e não um telemóvel, e que o <b>Modo demonstração</b> está desligado em <b>Definições</b>.", "Depois ligue <b>Gravar a consola</b> em <b>Marcação</b> e junte o ficheiro ao pedido."] },
+      { "h": "Os grafismos não aparecem no OBS", "p": ["Carregue em <b>Reparar</b>, no topo de Ecrãs, ou em <b>Configurar OBS</b>, em Definições. Corrige o endereço e a porta da fonte, e põe-na por cima da câmara."] },
+      { "h": "Continua sem resultado? Use um telemóvel", "p": ["Para marcar no telemóvel, ligue primeiro o acesso pelo telemóvel em Definições > Telemóvel e reinicie o programa.", "Depois, em <b>Marcação</b>, escolha <b>Um telemóvel, à mão</b> e leia o código QR com o telemóvel."] }
+    ],
+    "report": "Comunicar um problema no GitHub",
+    "otherH2": "Outras formas de usar",
+    "textFiles": "O Hallstream também escreve os valores em ficheiros de texto na pasta dados/score (num Mac, ~/Library/Application Support/Hallstream/dados/score), para os usar em fontes de texto do OBS:",
+    "otherSports": "O futsal, o andebol, o voleibol e o futebol na consola estão por testar. Se o seu clube joga uma destas modalidades, grave um jogo.",
+    "noBox": "Não tem a Stream Box? Marque o resultado num telemóvel na mesa de marcação.",
+    "noBoxLink": "De onde vem o resultado"
   },
   "privacy": {
     "title": "Privacidade",

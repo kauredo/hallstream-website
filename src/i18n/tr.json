@@ -24,7 +24,7 @@
       "notWindows": "Hallstream Windows’ta çalışır. macOS ve Linux sürümleri geliyor.",
       "windows": "Windows",
       "other": "Diğer sistemler",
-      "later": "Mac veya Linux’ta USB ve yakalama kartı kameraları daha sonra gelecek. DroidCam ve VDO.Ninja üzerinden telefonlar çalışıyor. Bluetooth ile Stramatel Stream Box Windows’ta test edildi; macOS ve Linux’ta test edilmedi.",
+      "later": "Mac veya Linux’ta USB ve yakalama kartı kameraları daha sonra gelecek. DroidCam ve VDO.Ninja üzerinden telefonlar çalışıyor. Bluetooth ile Stramatel Stream Box, macOS ve Linux’ta test edilmedi.",
       "macos": {
         "button": "Mac için indir",
         "label": "Mac (Intel ve Apple)",
@@ -56,6 +56,7 @@
       "consoles": "Desteklenen konsollar",
       "vsSl": "Hallstream ve SL Live Stream karşılaştırması",
       "cameras": "İki veya üç kamerayla yayın",
+      "stramatel": "OBS’de Stramatel skor tabelası",
       "language": "Dil",
       "licence": "Hallstream, AGPL-3.0 lisansıyla ücretsiz ve açık kaynaktır."
     }
@@ -64,8 +65,8 @@
     "title": "Hallstream: iç saha maçlarını YouTube’da canlı yayınlayın",
     "description": "Kulüpler için ücretsiz, açık kaynak canlı yayın uygulaması: skoru tabeladan veya telefondan okur, kulüp renklerinde yayına koyar, OBS ve YouTube’u kurar.",
     "h1": "Kulübünüzün iç saha maçları, YouTube’da canlı.",
-    "coverAlt": "Yayında Hallstream: basketbol sahasının üzerinde Klasik skor kutusu ve oyuncu alt bandı",
-    "coverCaption": "Klasik görünümle yayında: skor kutusu ve az önce sayı atan oyuncunun alt bandı.",
+    "coverAlt": "Hallstream grafikleri: basketbol sahasının üzerinde Klasik skor kutusu ve oyuncu alt bandı",
+    "coverCaption": "Klasik görünüm: skor kutusu ve oyuncu alt bandı.",
     "lede": "Salonun bilgisayarında tek bir kişi yönetir. Skoru skor tabelası konsolunuzdan okur, grafikleri kulübünüzün renklerinde çizer, OBS’yi ve YouTube yayınını kurar. Hesap açmanız gerekmez, takip de yok.",
     "source": {
       "h2": "Skor nereden geliyor",
@@ -190,7 +191,7 @@
         [
           "18:15",
           "OBS’yi bağlayın",
-          "obs-websocket’i açın. Hallstream her kamera için üstünde overlay olan bir sahne kurar."
+          "“OBS’yi kur” düğmesine basın. Hallstream her kamera için, grafikler üstte olacak şekilde bir sahne kurar."
         ],
         [
           "18:30",
@@ -224,8 +225,8 @@
     "crumbGuides": "Kılavuzlar",
     "crumbLabel": "Gezinti yolu",
     "h1": "Desteklenen konsollar",
-    "answer": "Hallstream skoru, saati, faulleri ve molaları Stramatel skor tabelalarından Stramatel Stream Box aracılığıyla Bluetooth ile okur ve bu, gerçek basketbol maçlarında test edildi. Desteklenen bir konsolu olmayan salonlar skoru skor masasındaki bir telefonla tutabilir; bu sayfa yeni ve henüz bir maçta kullanılmadı. Basketbol, futsal, hentbol, voleybol ve futbolu kapsar. Konsolda yalnızca basketbol test edildi. Futsal, hentbol, voleybol ve futbol, biri gerçek bir maç kaydedene kadar test edilmemiş sayılır. Hallstream ayrıca seri RS-232 kabloyla bir Daktronics All Sport 5000 (basketbol, voleybol) ve bir Bodet Scorepad (basketbol, hentbol) okur; bu kodlar kılavuzlardan alındı ve henüz gerçek bir konsol okunmadı. Fair-Play için yardım aranıyor.",
-    "checked": "Son kontrol: 27 Kasım 2026.",
+    "answer": "Hallstream skoru, saati, faulleri ve molaları Stramatel skor tabelalarından Stramatel Stream Box aracılığıyla Bluetooth ile okur. Konsol okuma, bir basketbol kulübü için yapılmış daha eski bir araçtan geliyor; Hallstream’in kendisi ise henüz gerçek bir maçta kullanılmadı. Desteklenen bir konsolu olmayan salonlar skoru skor masasındaki bir telefonla tutabilir; bu sayfa yeni ve henüz bir maçta kullanılmadı. Basketbol, futsal, hentbol, voleybol ve futbolu kapsar. Konsolda yalnızca basketbol test edildi. Futsal, hentbol, voleybol ve futbol konsolda test edilmedi. Hallstream ayrıca seri RS-232 kabloyla bir Daktronics All Sport 5000 (basketbol, voleybol) ve bir Bodet Scorepad (basketbol, hentbol) okur; bu kodlar kılavuzlardan alındı ve henüz gerçek bir konsol okunmadı. Fair-Play için yardım aranıyor.",
+    "checked": "Son kontrol: 28 Aralık 2026.",
     "tableH2": "Konsol konsol",
     "cols": [
       "Konsol",
@@ -272,7 +273,7 @@
       ]
     ],
     "status": {
-      "tested": "Gerçek maçlarda test edildi",
+      "tested": "Test edildi",
       "ready": "Kodlar okundu, kayıtlı bir maç gerekiyor",
       "new": "Yeni, henüz bir maçta kullanılmadı",
       "wanted": "Aranıyor, başlanmadı"
@@ -289,7 +290,7 @@
       [
         "Basketbol",
         "Evet",
-        "Gerçek maçlarda test edildi",
+        "Test edildi",
         "Daktronics, Bodet: kodlar okundu, test edilmedi"
       ],
       [
@@ -318,16 +319,71 @@
       ]
     ],
     "missingH2": "Konsolunuz listede yok mu?",
-    "missing": "Hallstream bir konsolu, maç sırasında gönderdiklerini okuyarak öğrenir. Yeni bir konsol eklemek için katkıda bulunacak kişinin markayı, modeli ve bağlantı şeklini, daha sonra da çözücüyü test etmek için gerçek bir oturumun kaydını bilmesi gerekir. Uygulamanın Skor kaynağı sekmesindeki “Konsolu kaydet”, Stream Box’tan veya kablodan gelen bir oturumu kaydeder; dosyayı aşağıdaki bilgilerle birlikte bir konuya ekleyin. Konsolda futsal, hentbol, voleybol ve futbolun test edilmiş sayılması için her biri kayıtlı bir maç gerektirir.",
+    "missing": "Hallstream bir konsolu, maç sırasında gönderdiklerini okuyarak öğrenir. Yeni bir konsol eklemek için katkıda bulunacak kişinin markayı, modeli ve bağlantı şeklini, daha sonra da çözücüyü test etmek için gerçek bir oturumun kaydını bilmesi gerekir. Uygulamanın Skor kaynağı sekmesindeki “Konsolu kaydet”, Stream Box’tan veya kablodan gelen bir oturumu kaydeder; dosyayı aşağıdaki bilgilerle birlikte bir konuya ekleyin. Konsolda kaydedilmiş bir futsal, hentbol, voleybol veya futbol maçı, bunların test edilmesine yardımcı olur.",
     "stepsBefore": "Konsolun markası ve modeliyle",
     "stepsLink": "GitHub",
     "stepsAfter": "üzerinde bir konu açın.",
     "steps": [
       "Nasıl bağlandığını (Bluetooth, seri veya araya giren bir kutu) ve salonunuzda hangi sporlar için kullanıldığını yazın.",
-      "Daha sonra, kayıt modu çıkınca bir maç kaydedin ve dosyayı konuya ekleyin."
+      "Stream Box üzerinden bağlanıyorsa ya da uygulama onu kabloyla zaten okuyorsa “Konsolu kaydet” ile bir maç kaydedin ve dosyayı ekleyin. Değilse başlamak için bildirim yeterli."
     ],
     "relatedH2": "İlgili kılavuzlar",
-    "relatedScore": "Skor nereden gelir: konsol veya telefon"
+    "relatedScore": "Skor nereden gelir: konsol veya telefon",
+    "relatedStramatel": "Stramatel skor tabelası OBS’ye nasıl aktarılır"
+  },
+  "stramatel": {
+    "title": "OBS’de Stramatel skor tabelası: maç günü adımları",
+    "ogTitle": "OBS’de Stramatel",
+    "description": "Stramatel konsolunun skorunu ücretsiz ve açık kaynaklı Hallstream ile, Stramatel Stream Box ve Bluetooth üzerinden OBS’ye aktarın.",
+    "h1": "OBS’de Stramatel skor tabelası",
+    "answer": "Ücretsiz ve açık kaynaklı bir uygulama olan Hallstream, Stramatel konsolundaki skoru, süreyi, faulleri ve molaları Stramatel Stream Box üzerinden Bluetooth ile okur ve OBS’de gösterir. Kutu olmadan konsolu okuyamaz. Yalnızca basketbol test edildi. Konsol okuma, bir basketbol kulübü için yapılmış daha eski bir araçtan geliyor; Hallstream’in kendisi ise henüz gerçek bir maçta kullanılmadı.",
+    "checked": "28 Aralık 2026’da uygulamayla karşılaştırıldı.",
+    "needH2": "Gerekenler",
+    "need": [
+      "Bir Stramatel konsolu ve Stramatel’den satın alınan Stramatel Stream Box.",
+      "Bluetooth’lu bir bilgisayar. PC’de Hallstream için Windows 10 veya sonrası gerekir. Kutu macOS ve Linux’ta test edilmedi.",
+      "OBS Studio 31 veya sonrası.",
+      "Bir kamera: DroidCam kurulu telefon ya da tablet, VDO.Ninja üzerinden bir telefonun tarayıcısı veya Windows’ta web kamerası ya da yakalama kartı."
+    ],
+    "onceH2": "İlk maçtan önce",
+    "once": [
+      "<code>youtube.com/features</code> adresinde canlı yayınları açın. İlk seferde YouTube’un açması 24 saate kadar sürebilir.",
+      "OBS Studio’yu kurun. Çekimi telefon ya da tablet yapacaksa bilgisayara ve o cihaza DroidCam kurun. Sonra OBS’yi kapatın.",
+      "Salondaki bilgisayar için Hallstream’i şu adresten indirin:",
+      ["Windows’ta <code>C:\\Hallstream</code> klasörüne çıkarıp <code>Hallstream.exe</code> dosyasını açın. Windows yayımcının bilinmediğini söylerse <b>Ek bilgi</b>’ye, sonra <b>Yine de çalıştır</b>’a tıklayın.", "Mac’te Hallstream’i Uygulamalar’a sürükleyip oradan açın.", "Linux’ta arşivi açıp <code>Hallstream/Hallstream</code> dosyasını çalıştırın."],
+      "Tüm telefon ve tabletlerde SL Live Stream’i kapatın.",
+      "Skor tabelasının konsolunu açın. Hallstream’de <b>Skor kaynağı</b> bölümüne girip <b>Bağlı</b> yazısını bekleyin. Bağlanmazsa <b>Muhtemel</b> işaretli cihazda <b>Dene</b> düğmesine basın.",
+      "<b>Ekranlar</b> bölümünü açın. <b>İlk kurulum yapılmamış</b> yazan yerde <b>Başla</b> düğmesine basıp adımları izleyin.",
+      "OBS adımında <b>OBS’yi kur</b> düğmesine basın.",
+      ["<b>Hedef</b> adımında YouTube’u seçip kulüp kanalını yöneten hesapla <b>YouTube’a bağlan</b> düğmesine basın.", "YouTube kullanmıyor musunuz? Başka bir sunucu için <b>Başka bir servis (RTMP)</b> seçeneğini seçin, sunucuyu ve yayın anahtarını yazıp <b>Hedefi kaydet</b> düğmesine basın."]
+    ],
+    "gameH2": "Maç günü",
+    "game": [
+      "Tüm telefon ve tabletlerde SL Live Stream’i kapatın.",
+      "Skor tabelasının konsolunu ve bilgisayarı açın, sonra Hallstream’i çalıştırın. Kameranız tabletse tablette DroidCam’i açın.",
+      "<b>Ekranlar</b> bölümünde <b>Kutu Bağlı</b> ve <b>OBS Hazır</b> yazılarının yeşil olmasını bekleyin. <b>Onar</b> çıkarsa basın.",
+      "<b>Maç</b> bölümünde bugünün maçını seçin.",
+      "<b>Ekranlar</b> bölümüne dönün; <b>Yayına hazır</b> yazınca <b>Yayını başlat</b> düğmesine basın. Bir şey eksikse aşağıdaki liste neyin eksik olduğunu söyler.",
+      "Ekrandaki skorun konsolla aynı olduğunu kontrol edin.",
+      "Maçtan sonra <b>Ekranlar</b> bölümünde <b>Yayını bitir</b> düğmesine basıp onaylayın."
+    ],
+    "obsH2": "OBS’de neler görünür",
+    "obs": "<b>OBS’yi kur</b> her kameranın üstüne bir tarayıcı kaynağı ekler. Elle eklemeniz gerekmez. 8765 portu doluysa Hallstream başka bir port kullanır. OBS’yi güncellemek için <b>Onar</b> düğmesine basın.",
+    "obsRows": ["Kaynak", "Adres", "Boyut"],
+    "troubleH2": "Skor görünmüyorsa",
+    "trouble": [
+      { "h": "Kutu bağlanmıyor", "p": ["Kutu yalnızca tek bir bağlantı kabul eder. SL Live Stream’i her yerde kapatın, sonra <b>Skor kaynağı</b> bölümünde <b>Dene</b> düğmesine yeniden basın.", "Hiçbir cihaz <b>Muhtemel</b> olarak işaretli değilse bilgisayarı kutunun yanına koyun ve sinyali en güçlü olanları deneyin.", "Kutu hiç bağlanmıyorsa bildiriminize <code>dados/bluetooth.log</code> dosyasını ekleyin. Bilgisayarın duyduğu cihazlar orada yazar."] },
+      { "h": "Skor kaynağı “Bluetooth kapalı” diyor", "p": ["<b>Bluetooth ayarlarını aç</b> düğmesine basıp Bluetooth’u açın. Linux’ta sistem ayarlarından açın."] },
+      { "h": "Skor hiç değişmiyor", "p": ["<b>Skor kaynağı</b> bölümünde telefonun değil <b>Konsol, Stream Box üzerinden</b> seçeneğinin seçili olduğunu ve <b>Ayarlar</b> bölümünde <b>Demo modu</b>nun kapalı olduğunu kontrol edin.", "Sonra <b>Skor kaynağı</b> bölümünde <b>Konsolu kaydet</b> seçeneğini açın ve dosyayı bildiriminize ekleyin."] },
+      { "h": "Grafikler OBS’de görünmüyor", "p": ["Ekranlar’ın üstündeki <b>Onar</b> düğmesine veya Ayarlar’daki <b>OBS’yi kur</b> düğmesine basın. Kaynağın adresini ve portunu düzeltir, kaynağı kameranın üstüne koyar."] },
+      { "h": "Skor hâlâ yok mu? Telefon kullanın", "p": ["Telefonda skor tutmak için önce Ayarlar > Telefon bölümünde telefon erişimini açın ve programı yeniden başlatın.", "Sonra <b>Skor kaynağı</b> bölümünde <b>Bir telefon, elle</b> seçeneğini seçip QR kodunu telefonla okutun."] }
+    ],
+    "report": "Sorunu GitHub’da bildirin",
+    "otherH2": "Başka kullanım yolları",
+    "textFiles": "Hallstream değerleri dados/score klasöründeki metin dosyalarına da yazar (Mac’te klasör: ~/Library/Application Support/Hallstream/dados/score); bunları OBS metin kaynaklarında kullanabilirsiniz:",
+    "otherSports": "Futsal, hentbol, voleybol ve futbol konsolda test edilmedi. Bu sporlardan birini oynuyorsanız bir maç kaydedin.",
+    "noBox": "Stream Box’ınız yok mu? Skoru yazı masasında bir telefonla tutun.",
+    "noBoxLink": "Skor nereden gelir"
   },
   "privacy": {
     "title": "Gizlilik",

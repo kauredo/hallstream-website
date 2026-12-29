@@ -229,6 +229,7 @@ const abs = (p: string) => `${site}${p}`;
 const titles: Record<RouteId, (s: any) => [string, string] | null> = {
   home: (s) => [s.home.title, s.home.description],
   consoles: (s) => [s.consoles.title, s.consoles.description],
+  stramatelObs: (s) => [s.stramatel.title, s.stramatel.description],
   privacy: (s) => [`${s.privacy.title} | Hallstream`, s.privacy.description],
   terms: (s) => [`${s.terms.title} | Hallstream`, s.terms.description],
   notFound: (s) => [`${s.notFound.title} | Hallstream`, s.notFound.description],
@@ -277,7 +278,7 @@ for (const id of Object.keys(routes) as RouteId[]) {
 
       // The share image is the page's own when rendered, else the English one.
       const image = attr(tags(html, /<meta property="og:image"[^>]*>/g)[0] ?? "", "content") ?? "";
-      const page = id === "vsSlLiveStream" ? "vs-sl-live-stream" : id === "consoles" ? "consoles" : "home";
+      const page = id === "vsSlLiveStream" ? "vs-sl-live-stream" : id === "consoles" ? "consoles" : id === "stramatelObs" ? "stramatel" : "home";
       const own = `${page}-${lang}.png`;
       assert.equal(image, abs(`/og/${existsSync(join(root, "public/og", own)) ? own : `${page}-en.png`}`));
 
@@ -289,14 +290,23 @@ for (const id of Object.keys(routes) as RouteId[]) {
         assert.equal(webPage?.inLanguage, htmlLang[lang]);
         assert.equal(webPage?.url, abs(here));
       }
-      if (id === "consoles") assert.equal(nodes.find((n) => n["@type"] === "TechArticle")?.inLanguage, htmlLang[lang]);
+      if (id === "consoles" || id === "stramatelObs") assert.equal(nodes.find((n) => n["@type"] === "TechArticle")?.inLanguage, htmlLang[lang]);
       if (id === "home") assert.deepEqual(software(html).inLanguage, langs.map((l) => htmlLang[l]));
     });
   }
 }
 
+test("guide: every in-page link lands on an id, in every language", opts, () => {
+  for (const lang of langsOf("stramatelObs")) {
+    const html = read(out.plain, fileOf("stramatelObs", lang));
+    const links = [...html.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
+    assert.ok(links.includes("fix-score"), lang);
+    for (const id of links) assert.ok(html.includes(`id="${id}"`), `${lang} #${id}`);
+  }
+});
+
 test("seo: the language switch links every language, marks the current one, and lists all names in the footer", opts, () => {
-  for (const id of ["home", "consoles", "vsSlLiveStream"] as RouteId[]) {
+  for (const id of ["home", "consoles", "stramatelObs", "vsSlLiveStream"] as RouteId[]) {
     for (const lang of langsOf(id)) {
       const html = read(out.plain, fileOf(id, lang));
       const menu = html.match(/<details class="langmenu">([\s\S]*?)<\/details>/)?.[1];

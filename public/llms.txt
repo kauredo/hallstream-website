@@ -6,7 +6,8 @@ Hallstream is early. It scores basketball, futsal, handball, volleyball and socc
 
 ## What it does today
 
-- Reads the score, clock, fouls and timeouts from a Stramatel scoreboard through the Stramatel Stream Box, over Bluetooth. Tested on real basketball games.
+- Reads the score, clock, fouls and timeouts from a Stramatel scoreboard through the Stramatel Stream Box, over Bluetooth. Tested on basketball only. The console reading comes from an older tool built for one basketball club, and Hallstream itself has not been used at a real game yet.
+- Reads a Daktronics All Sport 5000 (basketball, volleyball) and a Bodet Scorepad (basketball, handball) over a serial RS-232 cable. The codes come from the manuals and are untested on a real console.
 - Lets someone keep the score on a phone held sideways at the scorer's table, on its scoring page, when the hall has no supported console, or when the console drops out mid-game.
 - Draws the graphics as an OBS browser source: score bug, player and commentator lower thirds, opener, time-out, half-time, final result, sponsors, next game and "we'll be right back", in the club's colours.
 - Five looks for the score bug: Classic, Spine, Club Colour, Enamel Plate and Hall Floor (in Portuguese: Clássico, Lombada, Cor do Clube, Placa Esmaltada and Chão do Pavilhão). Six positions, 85% to 125% size.
@@ -21,13 +22,14 @@ Hallstream is early. It scores basketball, futsal, handball, volleyball and socc
 
 ## Not shipped yet
 
-- More consoles over serial RS-232 (Daktronics AllSport, Fair-Play, Bodet)
+- Fair-Play and other consoles over serial RS-232
 - Signed releases, so Windows stops warning when you open it
 
 ## Pages
 
 - [Home](https://hallstream.com/): what Hallstream does, where the score comes from, the five on-air looks and a game-day running order.
 - [Supported consoles](https://hallstream.com/guides/supported-consoles/): which scoreboards Hallstream reads, console by console, with each one's status.
+- [Stramatel scoreboard in OBS](https://hallstream.com/guides/stramatel-obs/): the steps from a Stramatel console and Stream Box to the score in OBS.
 - [Privacy](https://hallstream.com/privacy/): what the site and the app collect.
 - [Hallstream vs SL Live Stream](https://hallstream.com/vs/sl-live-stream/): Hallstream next to Stramatel's own Android streaming app, fact by fact, with sources.
 - The same pages, except the SL Live Stream comparison, under a language prefix: /pt/ (European Portuguese, for example https://hallstream.com/pt/ and https://hallstream.com/pt/guides/supported-consoles/), /es/, /fr/, /de/, /it/, /sl/, /sr/, /lt/, /tr/ and /el/.
